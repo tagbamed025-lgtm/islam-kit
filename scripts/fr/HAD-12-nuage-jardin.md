@@ -1,0 +1,22 @@
+# HAD-12-nuage-jardin — La voix dans le nuage
+Statut : proposition — en attente de validation de Mo (lot de 15 reels hadith, 24/12/2026).
+**Source :** Sahîh Muslim 2984a, Abû Hurayra, vérifiée sur sunnah.com/muslim:2984a.
+**Titre suggéré :** Une voix dans le nuage a dit : « Arrose le jardin d'un tel »
+**Description :** Un homme entend une voix venue d'un nuage qui désigne le jardin d'un fermier. Il le suit… et découvre ce que ce fermier fait de sa récolte. Source : Sahîh Muslim 2984a. Une histoire chaque vendredi sur @sabilnour #islam #hadith #sabilnour #shorts
+**Miniature :** nuage sombre au-dessus d'un désert avec un rayon de pluie sur un jardin, « UNE VOIX DANS LE NUAGE… ». Étiquette « HADITHS · 12 ».
+
+## Voix off
+Un homme marchait dans une terre désertique. Soudain, il entendit une voix dans un nuage : « Arrose le jardin d'un tel. » Le nuage s'éloigna et déversa son eau sur un sol de pierres noires. Un ruisseau se forma. L'homme le suivit… jusqu'à un jardin. Là, un fermier dirigeait l'eau avec sa pelle. « Comment t'appelles-tu ? » Le fermier donna son nom : c'était celui que la voix avait prononcé. « Pourquoi me demandes-tu cela ? » L'homme lui raconta la voix. « Qu'est-ce que tu fais de ce jardin ? » Le fermier répondit : « Je regarde ce qu'il produit. J'en donne un tiers en aumône, j'en mange un tiers avec ma famille, et j'en remets un tiers dans la terre. »
+
+## Montage (rendu cinéma)
+Une image par scène, dans l'ordre de la liste ci-dessous ; sous-titres courts, mots clés dorés ; sons discrets sur les mots clés, riser + impact sur la phrase clé, silence avant la chute ; carte finale arabe + source ; écran Abonne-toi. Pauses ajoutées au montage (bible §5). Modèle : references/videos/HAD-02-natte.mp4.
+
+## Images (prompts anglais)
+HAD-12-nuage-jardin_S01_nuage-jardin_1 a lone traveler silhouette walking in a vast barren desert, from behind, cinematic photo, vertical 9:16 portrait orientation, warm desert and candlelight tones, emerald and gold accents, no visible faces, no depiction of people's faces, respectful and non-figurative imagery, shallow depth of field, film grain
+HAD-12-nuage-jardin_S02_nuage-jardin_1 a dark heavy cloud drifting over the desert, mysterious light, cinematic photo, vertical 9:16 portrait orientation, warm desert and candlelight tones, emerald and gold accents, no visible faces, no depiction of people's faces, respectful and non-figurative imagery, shallow depth of field, film grain
+HAD-12-nuage-jardin_S03_nuage-jardin_1 rain pouring from a single cloud onto black volcanic rocks, cinematic photo, vertical 9:16 portrait orientation, warm desert and candlelight tones, emerald and gold accents, no visible faces, no depiction of people's faces, respectful and non-figurative imagery, shallow depth of field, film grain
+HAD-12-nuage-jardin_S04_nuage-jardin_1 a small stream of water flowing between stones in the desert, cinematic photo, vertical 9:16 portrait orientation, warm desert and candlelight tones, emerald and gold accents, no visible faces, no depiction of people's faces, respectful and non-figurative imagery, shallow depth of field, film grain
+HAD-12-nuage-jardin_S05_nuage-jardin_1 a traveler silhouette following a stream toward green trees, cinematic photo, vertical 9:16 portrait orientation, warm desert and candlelight tones, emerald and gold accents, no visible faces, no depiction of people's faces, respectful and non-figurative imagery, shallow depth of field, film grain
+HAD-12-nuage-jardin_S06_nuage-jardin_1 a farmer silhouette from behind guiding water with a spade in a lush garden, cinematic photo, vertical 9:16 portrait orientation, warm desert and candlelight tones, emerald and gold accents, no visible faces, no depiction of people's faces, respectful and non-figurative imagery, shallow depth of field, film grain
+HAD-12-nuage-jardin_S07_nuage-jardin_1 harvest divided into three baskets of dates and grain, warm light, cinematic photo, vertical 9:16 portrait orientation, warm desert and candlelight tones, emerald and gold accents, no visible faces, no depiction of people's faces, respectful and non-figurative imagery, shallow depth of field, film grain
+HAD-12-nuage-jardin_S08_nuage-jardin_1 a green garden in the middle of the desert under golden light, cinematic photo, vertical 9:16 portrait orientation, warm desert and candlelight tones, emerald and gold accents, no visible faces, no depiction of people's faces, respectful and non-figurative imagery, shallow depth of field, film grain
