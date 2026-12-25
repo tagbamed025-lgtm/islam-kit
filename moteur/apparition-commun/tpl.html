@@ -29,6 +29,7 @@ img.obj{filter:var(--sh)}
 .night{position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 40%,#14151c 0%,#07080c 70%)}
 .chip{font-family:Inter;font-weight:600;text-transform:uppercase;letter-spacing:.28em;background:#141414;color:#F4F1EA;padding:.5em .95em;white-space:nowrap;font-size:24px}
 .src{font-family:Inter;font-weight:600;letter-spacing:.24em;color:var(--mut);white-space:nowrap;font-size:22px;text-transform:uppercase}
+.incard.corm{width:830px}
 .card{background:#FBFAF6;box-shadow:0 40px 80px rgba(40,30,10,.22),0 6px 18px rgba(40,30,10,.12)}
 #grain{position:absolute;inset:-200px;background:url(img/grain.png);background-size:600px 600px;pointer-events:none;opacity:.9;mix-blend-mode:multiply}
 #vig{position:absolute;inset:0;pointer-events:none;background:
@@ -67,14 +68,14 @@ document.getElementById('tag').innerHTML=D.TAG;
 const S=[];
 D.scenes.forEach((sc,i)=>{const d=document.createElement('div');d.className='scene'+(sc.kind==='night'?' dk':'');let h='';
  const im=sc.img?(sc.cut?`img/cut_${sc.img}.png`:`img/${sc.img}.jpg`):null;
- if(sc.kind==='night'){h+=`<div class="night"></div>`;if(im)h+=`<img id="v" class="a" src="${im}" style="width:${sc.cut?760:1080}px;filter:brightness(.5) saturate(.6);-webkit-mask-image:radial-gradient(ellipse 50% 46% at 50% 50%,#000 30%,transparent 72%)">`;}
- else if(sc.kind==='card'){if(im)h+=`<img id="v" class="photo" src="${im}" style="opacity:.45;filter:blur(7px) saturate(.6);-webkit-mask-image:none">`;h+=`<div id="card" class="a card" style="width:960px"></div><div id="qm" class="a corm acc" style="font-size:240px;line-height:1;width:auto">“</div>`;}
+ if(sc.kind==='night'){h+=`<div class="night"></div>`;if(im)h+=`<img id="v" class="a" src="${im}" style="width:${sc.cut?760:1080}px;filter:brightness(${sc.br||.5}) saturate(${sc.br?1:.6});-webkit-mask-image:radial-gradient(ellipse 50% 46% at 50% 50%,#000 30%,transparent 72%)">`;}
+ else if(sc.kind==='card'){if(im&&!sc.cut)h+=`<img id="v" class="photo" src="${im}" style="opacity:.45;filter:blur(7px) saturate(.6);-webkit-mask-image:none">`;h+=`<div id="card" class="a card" style="width:960px"></div><div id="qm" class="a corm acc" style="font-size:240px;line-height:1;width:auto">“</div>`;if(im&&sc.cut)h+=`<img id="v2" class="a obj" src="${im}">`;}
  else if(im){h+=sc.cut?`<img id="v" class="a obj" src="${im}">`:`<img id="v" class="photo" src="${im}">`;}
  if(sc.kind==='retient')h+=`<div id="chip" class="a chip">CE QU'ON RETIENT</div>`;
  if(sc.chip&&sc.kind!=='retient')h+=`<div id="chip" class="a chip">${sc.chip}</div>`;
  if(sc.flash)h+=`<div id="fl" class="full" style="background:radial-gradient(circle at 50% 30%,#FFFDF5 0%,#FFF3D6 45%,#F4F1EA 100%)"></div>`;
  sc.blocks.forEach((b,j)=>{const cls=b.st==='c'||b.st==='q'?'corm':b.st==='i'?'inter':'anton';const ac=(b.st==='A')?' acc':(b.st==='G')?' gold':'';
-  h+=`<div id="b${j}" class="a ${cls}${ac}" style="font-size:${b.size||SZ[b.st]}px">${WD(b.w)}</div>`;});
+  h+=`<div id="b${j}" class="a ${cls}${ac}${sc.kind==='card'?' incard':''}" style="font-size:${b.size||SZ[b.st]}px">${WD(b.w)}</div>`;});
  if(sc.src)h+=`<div id="src" class="a src">${sc.src}</div>`;
  d.innerHTML=h;document.getElementById('scenes').appendChild(d);S.push({sc,d,$:id=>d.querySelector('#'+id),y:[]});});
 /* abonne-toi */
@@ -87,14 +88,14 @@ D.scenes.forEach((sc,i)=>{const d=document.createElement('div');d.className='sce
  document.getElementById('scenes').appendChild(d);S.push({sc:{s:D.H,e:DUR,kind:'sub',blocks:[]},d,$:id=>d.querySelector('#'+id),sub:true});})();
 
 function layout(){S.forEach(o=>{if(o.sub)return;const sc=o.sc;o.d.style.display='block';const bs=sc.blocks.map((b,j)=>o.$('b'+j));
- bs.forEach(el=>{if(el.classList.contains('anton')||el.classList.contains('inter')){const w=el.offsetWidth;if(w>980){const f=parseFloat(el.style.fontSize);el.style.fontSize=(f*980/w)+'px';}}});
- const gap=b=>b.classList.contains('corm')?18:b.classList.contains('inter')?26:14;
+ bs.forEach(el=>{if(el.classList.contains('anton')||el.classList.contains('inter')){const w=el.offsetWidth;const mx=sc.kind==='card'?860:980;if(w>mx){const f=parseFloat(el.style.fontSize);el.style.fontSize=(f*mx/w)+'px';}}});
+ const gap=b=>b.classList.contains('corm')?18:b.classList.contains('inter')?26:30;
  const hs=bs.map(b=>b.offsetHeight);let tot=hs.reduce((a,b)=>a+b,0)+bs.reduce((a,b,i)=>a+(i?gap(b):0),0);
- const v=o.$('v');if(v&&v.classList.contains('obj')){const r=v.naturalWidth/v.naturalHeight;const mh=sc.vh||(sc.kind==='retient'?520:760),mw=sc.vw||(sc.kind==='retient'?620:820);let w=mw,h=w/r;if(h>mh){h=mh;w=h*r;}v.style.width=w+'px';v.style.height=h+'px';o.vh=h;}
+ const v=o.$('v');if(v&&v.classList.contains('obj')){const r=v.naturalWidth/v.naturalHeight;const mh=sc.vh||(sc.kind==='retient'?460:740),mw=sc.vw||(sc.kind==='retient'?620:820);let w=mw,h=w/r;if(h>mh){h=mh;w=h*r;}v.style.width=w+'px';v.style.height=h+'px';o.vh=h;}
  let top;const k=sc.kind||'obj';
  if(k==='text')top=960-tot/2-(sc.src?40:0);
- else if(k==='card'){top=960-tot/2-(sc.src?40:0);const ch=tot+(sc.src?90:0)+360;o.card=[960,ch];o.$('card').style.height=ch+'px';o.qy=960-ch/2+150;top=Math.max(top,o.qy+110);}
- else if(k==='retient'){const vy=o.vh?380:0;o.vy=vy;o.chipY=o.vh?vy+o.vh/2+90:700;top=o.chipY+70;}
+ else if(k==='card'){const v2=o.$('v2');const ch=tot+(sc.src?90:0)+(v2?250:360);const cy=v2?1190:960;o.cy=cy;top=cy-tot/2-(sc.src?40:0)+(v2?20:0);o.card=[960,ch];o.$('card').style.height=ch+'px';o.qy=cy-ch/2+(v2?95:150);if(v2){const r=v2.naturalWidth/v2.naturalHeight;let h=430,w=h*r;if(w>640){w=640;h=w/r;}v2.style.width=w+'px';v2.style.height=h+'px';o.vy2=cy-ch/2-h/2+10;o.$('qm').style.fontSize='150px';}top=Math.max(top,o.qy+(o.$('v2')?55:110));}
+ else if(k==='retient'){const vy=o.vh?500:0;o.vy=vy;o.chipY=o.vh?vy+o.vh/2+80:700;top=o.chipY+70;}
  else if(k==='night'){top=sc.img?1180:960-tot/2;}
  else top=sc.ty||(sc.cut?1260:1250);
  if(o.$('chip')&&k!=='retient'){o.chipY=top-60;top+=10;}
@@ -108,7 +109,8 @@ function upd(o,T){const sc=o.sc,$=o.$,lt=T-sc.s,dur=sc.e-sc.s;const [sx,sy]=shk(
  if(v){if(v.classList.contains('photo')){const s=sc.zin===false?1.1-.08*eio(cl(lt/dur)):1.0+.09*eio(cl(lt/dur));v.style.transformOrigin=`${f[0]*100}% ${f[1]*100}%`;v.style.transform=`scale(${s})`;v.style.opacity=P(T,sc.s,.45)*(k==='card'?.45:1);}
   else if(k==='night'){tf(v,CX,sc.cut?600:780,{s:1.04+.05*lt/dur,o:P(T,sc.s+.15,1.0)});}
   else{const vy=k==='retient'?o.vy:(sc.vy||640);const p=P(T,sc.s+.03,.7,eo5);if(p>0)mark(v,'pop');tf(v,CX+sx*.5,vy-lt*6+(1-p)*50+sy*.5,{o:p,s:(sc.pop?lerp(.85,1,P(T,sc.s+.03,.5,bk)):1)*(1+.03*lt/dur)});}}
- if(o.card){tf($('card'),CX,960,{s:P(T,sc.s,.5,bk),o:P(T,sc.s,.2)});const q=P(T,sc.s+.1,.5,eo5);tf($('qm'),CX,o.qy+(1-q)*20,{o:q});}
+ if(o.card){tf($('card'),CX,o.cy,{s:P(T,sc.s,.5,bk),o:P(T,sc.s,.2)});const q=P(T,sc.s+.1,.5,eo5);tf($('qm'),CX,o.qy+(1-q)*20,{o:q});}
+ if($('v2')){const p=P(T,sc.s+.12,.7,eo5);if(p>0)mark($('v2'),'pop');tf($('v2'),CX,o.vy2-lt*4+(1-p)*40,{o:p,s:1+.03*lt/dur});}
  if($('fl')){const p=1-P(T,sc.s+.1,1.1,eo);$('fl').style.opacity=p;if(T>sc.s+.05)mark($('fl'),'flash');}
  if($('chip')){const p=P(T,sc.s+.1,.45,eo5);if(p>0)mark($('chip'),'fade');$('chip').style.clipPath=`inset(0 ${100-p*100}% 0 0)`;tf($('chip'),CX,o.chipY,{o:T<sc.s+.1?0:1});}
  sc.blocks.forEach((b,j)=>{const el=$('b'+j),y=o.y[j];
@@ -116,7 +118,7 @@ function upd(o,T){const sc=o.sc,$=o.$,lt=T-sc.s,dur=sc.e-sc.s;const [sx,sy]=shk(
    tf(el,CX+sx,y+sy,{s:lerp(1.75,1,p),o:T<t0?0:cl((T-t0)/.07)});const g=T-t0;el.style.textShadow=(g>0&&g<.2)?`${-10*(1-g/.2)}px 0 rgba(15,91,70,.75),${10*(1-g/.2)}px 0 rgba(190,50,40,.45)`:'none';
    el.querySelectorAll('.wi').forEach(s=>s.style.transform='none');}
   else if(b.st==='i'){const p=P(T,b.w[0][1],.5,eo5);tf(el,CX,y+(1-p)*18,{o:p});}
-  else{tf(el,CX+sx*.4,y+sy*.4,{});el.querySelectorAll('.wi').forEach((s,i)=>{const t0=b.w[Math.min(i,b.w.length-1)][1];const p=P(T,t0,.45,eo5);if(p>0)mark(s,'word');s.style.transform=`translateY(${(1-p)*115}%)`;});}});
+  else{tf(el,CX+sx*.4,y+sy*.4,{});el.querySelectorAll('.wi').forEach((s,i)=>{const t0=b.w[Math.min(i,b.w.length-1)][1];const p=P(T,t0,.45,eo5);if(p>0)mark(s,'word');s.style.visibility=p>0?'visible':'hidden';s.style.transform=`translateY(${(1-p)*115}%)`;});}});
  if($('src')){const p=P(T,sc.srcT??(sc.s+dur*.55),.6,eo5);tf($('src'),CX,o.srcY+(1-p)*16,{o:p});}}
 
 function render(T){CUR=T;let dark=false;

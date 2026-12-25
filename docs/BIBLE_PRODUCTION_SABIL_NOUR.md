@@ -210,6 +210,21 @@ Script sourcé → texte voix off → (Claude) voix ElevenLabs v3 → calcul des
 | COMP-04-julaybib | Personne ne voulait de lui… le Prophète ﷺ l'a porté dans ses bras – Julaybîb | monté (11/10, apparition, 84,8 s) — relecture (Muslim 2472) |
 | COMP-05-abu-ayyub | Sa chamelle s'est arrêtée devant cette maison… par hasard – Abû Ayyûb al-Ansârî | monté (11/10, apparition, 70,6 s) — relecture (Sîra) |
 | COMP-06-zayd | Son père est venu le libérer… il a choisi de rester esclave – Zayd ibn Hârithah | monté (11/10, apparition, 80,2 s) — relecture (Sîra d'Ibn Hishâm) |
+| COMP-07-sad-muadh | À sa mort, le Trône d'Allah a tremblé – Sa'd ibn Mu'âdh | monté (25/12, 35.7 s) — à valider (Sahîh al-Bukhârî 3803 et 463) |
+| COMP-08-abderrahman | On lui offre la moitié d'une fortune… il refuse – 'Abd ar-Rahmân ibn 'Awf | monté (25/12, 45.0 s) — à valider (Sahîh al-Bukhârî 3780) |
+| COMP-09-talha | Il a protégé le Prophète ﷺ avec sa propre main – Talha | monté (25/12, 38.2 s) — à valider (Sahîh al-Bukhârî 4063 et 3724) |
+| COMP-10-khubayb | Avant d'être exécuté, il demande deux rak'as – Khubayb ibn 'Adî | monté (25/12, 40.6 s) — à valider (Sahîh al-Bukhârî 3045) |
+| COMP-11-hudhayfa | Seul vers le camp ennemi, une nuit glaciale – Hudhayfa | monté (25/12, 39.0 s) — à valider (Sahîh Muslim 1788) |
+| COMP-12-usayd | Il récite le Coran la nuit… et son cheval s'affole – Usayd ibn Hudayr | monté (25/12, 39.8 s) — à valider (Sahîh al-Bukhârî 5018) |
+| COMP-13-ubayy | Allah l'a cité par son nom… et il a pleuré – Ubayy ibn Ka'b | monté (25/12, 36.3 s) — à valider (Sahîh al-Bukhârî 3809) |
+| COMP-14-ukkacha | 70 000 entreront au Paradis sans compte… il a osé demander – 'Ukkâcha | monté (25/12, 42.3 s) — à valider (Sahîh al-Bukhârî 5705) |
+| COMP-15-rabia | « Demande. » Il pouvait tout demander – Rabî'a ibn Ka'b | monté (25/12, 40.5 s) — à valider (Sahîh Muslim 489) |
+| COMP-16-umayr | Il jette ses dattes : la vie est trop longue – 'Umayr ibn al-Humâm | monté (25/12, 43.2 s) — à valider (Sahîh Muslim 1901) |
+| COMP-17-abu-talha | Il donne le jardin qu'il aime le plus – Abû Talha | monté (25/12, 36.3 s) — à valider (Sahîh al-Bukhârî 1461 ; Coran 3:92 (trad. Hamidullah)) |
+| COMP-18-khadija | Allah lui a envoyé Son salut – Khadîja | monté (25/12, 38.4 s) — à valider (Sahîh al-Bukhârî 3820) |
+| COMP-19-asma | Elle coupe sa ceinture en deux pour l'Hégire – Asmâ' bint Abî Bakr | monté (25/12, 40.8 s) — à valider (Sahîh al-Bukhârî 2979) |
+| COMP-20-thabit | Il s'enferme chez lui, persuadé d'être perdu – Thâbit ibn Qays | monté (25/12, 35.7 s) — à valider (Sahîh al-Bukhârî 4846) |
+| COMP-21-fatima | Elle demande un serviteur… et reçoit bien mieux – Fâtima | monté (25/12, 42.3 s) — à valider (Sahîh al-Bukhârî 5361) |
 | REC-01-hadid-57-20 | La vie d'ici-bas n'est qu'un jeu… \| Sourate Al-Hadîd 57:20 | livré |
 | REC-02-kahf-18-46 | Tes biens, tes enfants… et ce qui dure vraiment \| Sourate Al-Kahf 18:46 | livré |
 | PHO-S1 (×5) | Photos semaine 1 + invocation 2721 + richesse 6446 + verset 33:23 | livrées |
@@ -321,3 +336,4 @@ Deux extraits de Mus'ab en reel : faits puis mis de côté (décision du 30/09).
 - 25/12/2026 : **15 Rappels RAP-06 à RAP-20** montés avec `moteur/rappel-commun/` (scripts et voix validés par Mo, 2 286 crédits, 22 images ChatGPT + objets de la banque réutilisés). Arabe copié de sunnah.com et quran.com (texte uthmani). RAP-19 cite Bukhârî **7563** et non 6406 : c'est la version où les deux paroles sont dans l'ordre dit par la voix. Moteur modifié : fondus de 12 ms aux raccords ; jamais de pause insérée hors d'un vrai silence ; marges de l'arche élargies ; `final.sh` (tout en une commande) ; Whisper **sans** `chunk_length_s` pour les voix de moins de 30 s (sinon les temps de fin sont faux). Durées 26 à 35 s.
 - 25/12/2026 : **décision de Mo — nouvelle stratégie jusqu'à 1 000 abonnés** (381 ce jour) : plus de photos, uniquement des vidéos ; tout ce qui était sur l'ordinateur avant ce lot est déjà publié ; nouveau départ avec 15 reels hadith (HAD-11 à 25), 15 rappels (RAP-06 à 20), puis 15 reels compagnons et 15 récitations, vidéos du vendredi en plus. Hadith un jour sur deux, les autres formats dans les intervalles. Dossier de Mo : `01 SABIL NOUR\3 mois a venir\FR\<format>\<ID>\` (MP4 + miniature 9:16 + `Titre et description.txt`).
 - 25/12/2026 : lot de **15 reels compagnons COMP-07 à COMP-21** : scripts écrits (sources Bukhârî/Muslim vérifiées sur sunnah.com, Coran 3:92 sur quran.com), voix lancées sur ordre direct de Mo (1 prise chacune, 3 107 crédits, flow ElevenLabs « Reels compagnons COMP-07 a COMP-21 »), 43 images à fournir par Mo. Durée maximale demandée par Mo : 40–45 s. Les vidéos du vendredi VID-09 et suivantes sont produites dans une autre discussion. Ensuite : récitations du Coran.
+- 25/12/2026 : **COMP-07 à COMP-21 montés** en apparition (35 à 45 s, 43 images ChatGPT détourées + objets de la banque). Moteur `apparition-commun` amélioré : `align.py` cale chaque phrase sur les vrais silences de la voix (comparé aux temps ElevenLabs : écart < 0,1 s) ; fondus de 12 ms aux raccords, jamais de pause insérée dans la parole ; option `coran=True` sur une scène = aucun son sous le verset ; `LEAD`, `RETAIN_HOLD`, `SUB_CARD` réglables dans `cfg.py` ; miniatures ajustées à la largeur ; interlignes élargis pour les accents. Whisper en deux morceaux < 30 s (`asr3.mjs`).

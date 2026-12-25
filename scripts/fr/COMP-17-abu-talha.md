@@ -16,3 +16,5 @@ Apparition (`moteur/apparition-commun/`, modèle COMP-02-lampe-ansar) : objets d
 - `COMP-17-abu-talha_S02_puits_01` : an old stone well with a wooden bucket of clear water. Minimalist cutout object photography, single subject centered on a plain seamless light-grey or white background for easy background removal, whole subject visible and not touching the edges, soft warm natural lighting, no people, no faces, no text, no logo, realistic photographic style, high detail, vertical 9:16 framing.
 - `COMP-17-abu-talha_S03_regime-dattes_01` : a heavy cluster of ripe golden dates on its branch. Minimalist cutout object photography, single subject centered on a plain seamless light-grey or white background for easy background removal, whole subject visible and not touching the edges, soft warm natural lighting, no people, no faces, no text, no logo, realistic photographic style, high detail, vertical 9:16 framing.
 - réutilisée : `images/par_contenu/RAP-03-pardon/cut_RAP-03-pardon_S03_main-ouverte_01.png`
+
+Note montage : la voix ne prononce pas « (vraie) », précision du traducteur ; le mot est affiché à l'écran.

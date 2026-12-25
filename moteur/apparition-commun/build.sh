@@ -11,9 +11,9 @@ for sc in SCENES+[{'img':THUMB['img'],'cut':THUMB.get('cut')}]:
     k=sc.get('img')
     if not k: continue
     if sc.get('cut'):
-        f=glob.glob(f'$R/images/par_contenu/COMP-*/*_cut_{k}.png')[0]; shutil.copy(f,f'img/cut_{k}.png')
+        f=(glob.glob(f'$R/images/par_contenu/{ID}/*_cut_{k}.png')+glob.glob(f'$R/images/par_contenu/COMP-*/*_cut_{k}.png')+glob.glob(f'$R/images/par_contenu/RAP-*/cut_*_{k}_01.png'))[0]; shutil.copy(f,f'img/cut_{k}.png')
     elif not os.path.exists(f'img/{k}.jpg'):
-        f=glob.glob(f'$R/images/par_contenu/COMP-*/*_{k}.png')[0]
+        f=(glob.glob(f'$R/images/par_contenu/COMP-*/*_{k}.png')+glob.glob(f'$R/images/par_contenu/COMP-*/*_{k}_01.png'))[0]
         Image.open(f).convert('RGB').resize((1080,1919),Image.LANCZOS).save(f'img/{k}.jpg',quality=92)
 P
 python3 $E/align.py > align.log; python3 $E/timeline.py; python3 $E/build_html.py

@@ -5,7 +5,7 @@ LINES = json.load(open('align_lines.json'))
 v, SR = sf.read('voix_t.wav')
 if v.ndim > 1: v = v.mean(1)
 VLEN = len(v) / SR
-LEAD = 0.35; FINAL_SIL = 1.2; RETAIN_HOLD = 3.4; SUB_CARD = 3.0
+LEAD = globals().get('LEAD', 0.35); FINAL_SIL = 1.2; RETAIN_HOLD = globals().get('RETAIN_HOLD', 3.4); SUB_CARD = globals().get('SUB_CARD', 3.0)  # réglables dans cfg.py
 
 r = subprocess.run(['ffmpeg', '-i', 'voix_t.wav', '-af', 'silencedetect=noise=-38dB:d=0.05', '-f', 'null', '-'], capture_output=True, text=True).stderr
 S = [float(x) for x in re.findall(r'silence_start: ([\d.]+)', r)]
@@ -44,14 +44,20 @@ for i in range(len(FLAT) - 1):
         if dist < bd: bd, best = dist, j
     if best is not None and bd < 0.6:
         used.add(best); s, e = SIL[best]; nat = e - s; at = (s + e) / 2
-    else: nat = 0.0; at = g
+    else: continue            # parole continue : jamais de coupe dans un mot (25/12/2026)
     CUTS.append((at, max(0.0, tg - nat), FLAT[i][0], FLAT[i][1], nat))
 CUTS.sort()
+# raccords sans clic : fondu de 12 ms de part et d'autre de chaque silence inséré (25/12/2026)
+CUTS = [c for c in CUTS if c[1] > 0.01]
+def fade(seg):
+    seg = seg.copy(); n = min(int(.012 * SR), len(seg) // 2)
+    if n: r = np.linspace(0, 1, n); seg[:n] *= r; seg[-n:] *= r[::-1]
+    return seg
 def NT(t): return LEAD + t + sum(d for c, d, *_ in CUTS if c < t)
 parts = [np.zeros(int(LEAD * SR))]; prev = 0
 for c, d, *_ in CUTS:
-    ci = int(c * SR); parts.append(v[prev:ci]); parts.append(np.zeros(int(d * SR))); prev = ci
-parts.append(v[prev:]); voice = np.concatenate(parts)
+    ci = int(c * SR); parts.append(fade(v[prev:ci])); parts.append(np.zeros(int(d * SR))); prev = ci
+parts.append(fade(v[prev:])); voice = np.concatenate(parts)
 VEND = (np.nonzero(np.abs(voice) > 10 ** (-45 / 20))[0][-1]) / SR
 HSTART = VEND + FINAL_SIL + RETAIN_HOLD; DUR = HSTART + SUB_CARD
 voice = np.concatenate([voice, np.zeros(int(DUR * SR) + SR)])[:int(DUR * SR)]
@@ -93,9 +99,12 @@ for sc in SC:
             toks.append(tok)
         for tok in toks:
             n = norm(tok); t = None
-            if 'ﷺ' in tok and k < len(pool) and norm(pool[k][0]) in ('paix', 'que'):
-                for j in range(k, min(k + 11, len(pool))):
-                    if norm(pool[j][0]) == 'lui': t = pool[k][1]; k = j + 1; break
+            if 'ﷺ' in tok and k < len(pool) and norm(pool[k][0]) in ('paix', 'que', 'sallallahou'):
+                F = {'sallallahou', 'alayhi', 'wa', 'sallam', 'que', 'la', 'paix', 'et', 'le', 'salut', "d'allah", 'soient', 'sur', 'lui'}
+                t = pool[k][1]
+                while k < len(pool) and norm(pool[k][0]) in F:
+                    k += 1
+                    if norm(pool[k - 1][0]) == 'lui': break
                 if t is not None: last = t; ws.append([tok, round(t, 3)]); continue
             for j in range(k, min(k + 6, len(pool))):
                 if n and (norm(pool[j][0]) == n or norm(pool[j][0]).split("'")[-1] == n.split("'")[-1]):

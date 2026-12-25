@@ -19,3 +19,10 @@ Une scène = `dict(at=…, kind=…, img=…, cut=…, blocks=[…], …)` :
 ## Chaîne
 `build.sh <dossier>` : images → `align.py` → `timeline.py` (pauses minimales bible §3, jamais de raccourcissement ; scènes → `data.json`) → `build_html.py` (`tpl.html`) → `render.py ev` → `sfx.py` + `pad.py` (fond vocal sans instrument) → `mix.sh` (−14 LUFS).
 `check.sh` (dans le dossier) : planche, une image par scène. `final.sh <dossier> 2` : rendu → `out/<titre>.mp4` + miniatures 1080×1920 et 1280×720 (`thumb.py`). Machine à 2 cœurs : rendre les reels l'un après l'autre (`run_all.sh`).
+
+## Ajouts du 25/12/2026 (lot COMP-07 à 21)
+- Images : clé = nom court (`tente`), fichier `<ID>_cut_<nom>.png` ; les `cut_*` des RAP sont aussi trouvés.
+- `coran=True` sur une scène : vent, effets et fond coupés sous le verset.
+- `LEAD`, `RETAIN_HOLD`, `SUB_CARD` dans `cfg.py` pour tenir 45 s.
+- Transcription : `asr3.mjs` (deux morceaux coupés dans un silence, `cut.json`), puis `align.py` recale sur les silences.
+- Détourage : `outils/cutcomp.py`, et `outils/cutcomp2.py` pour sable, blé et farine.

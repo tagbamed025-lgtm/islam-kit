@@ -40,4 +40,8 @@ st=np.stack([.55*mix+.45*wetL,.55*mix+.45*wetR],1)
 # global envelope: fade in, out before verse (66.3->66.9), back for outro 73.4
 g=np.clip(t/3,0,1)*np.clip((DUR-t)/1.5,0,1)
 st*=g[:,None]; st/=np.max(np.abs(st))
+D=json.load(open('data.json'))
+for sc in D['scenes']:   # verset du Coran : fond coupé
+    if sc.get('coran'):
+        a,b=int((sc['s']-.15)*SR),int((sc['e']+.05)*SR); f=int(.45*SR); st[a:b]=0; st[a-f:a]*=np.linspace(1,0,f)[:,None]; st[b:b+f]*=np.linspace(0,1,f)[:,None]
 sf.write('pad.wav',st,SR); print('pad ok')

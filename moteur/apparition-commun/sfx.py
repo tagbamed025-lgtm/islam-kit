@@ -28,4 +28,13 @@ for k,t in sorted(json.load(open('events.json')),key=lambda e:e[1]):
 for sc in D['scenes']:
     if sc.get('kind')=='night': put(sc['s']+.02,B('best_sudden_suspense',6000),-20)
 put(D['VEND']-.05,B('best_boom',2500),-22)
+# verset du Coran : aucun son dessous (ni vent, ni effet, ni transition)
+def verse_env(n,sr):
+    g=np.ones(n)
+    for sc in D['scenes']:
+        if sc.get('coran'):
+            a,b=int((sc['s']-.15)*sr),int((sc['e']+.05)*sr); f=int(.45*sr); g[a:b]=0
+            g[max(0,a-f):a]=np.minimum(g[max(0,a-f):a],np.linspace(1,0,f)[-len(g[max(0,a-f):a]):]); g[b:b+f]=np.minimum(g[b:b+f],np.linspace(0,1,f)[:len(g[b:b+f])])
+    return g
+out*=verse_env(len(out),SR)[:,None]
 sf.write('sfx.wav',out[:int(DUR*SR)],SR); print('sfx ok')
