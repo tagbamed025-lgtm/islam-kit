@@ -1,0 +1,7 @@
+exec(open('cfg.py',encoding='utf-8').read().split('# ---- plans ----')[0])
+s=open('/home/claude/travail/engine/thumb_tpl.html',encoding='utf-8').read()
+for k,v in TH.items(): s=s.replace('{'+k+'}',v)
+s=s.replace('{NAME}',H['NAME'])
+n1,n2=len(TH['L1']),len(TH['L2'])
+for k,v in {'FS1':min(150,int(1120/(.46*n1))),'FS2':min(110,int(800/(.46*n2))),'FV1':min(170,int(1000/(.46*n1))),'FV2':min(160,int(1020/(.46*n2)))}.items(): s=s.replace('{'+k+'}',str(v))
+open('thumb.html','w',encoding='utf-8').write(s)

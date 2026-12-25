@@ -2,9 +2,9 @@
 set -e
 python3 ev.py && python3 sfx.py && python3 pad.py && bash mix.sh
 DUR=$(python3 -c "import json;print(json.load(open('data.json'))['DUR'])")
-bash part.sh 0 $DUR F 2
+python3 rend.py ${WK:-1}
 OUT=$(python3 -c "exec(open('cfg.py',encoding='utf-8').read().split('# ---- plans ----')[0]);print(TITLE_TXT)").mp4
-ffmpeg -v error -y -i vid_F.mp4 -i audio/mix.wav -map 0:v -map 1:a -c:v libx264 -preset medium -crf 20 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart -shortest "$OUT"
+ffmpeg -v error -y -i vid_F.mp4 -i audio/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -movflags +faststart -shortest "$OUT"
 python3 - <<'P'
 exec(open('cfg.py',encoding='utf-8').read().split('# ---- plans ----')[0])
 s=open('/home/claude/travail/engine/thumb_tpl.html',encoding='utf-8').read()

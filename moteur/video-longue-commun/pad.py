@@ -45,5 +45,6 @@ for q in D['pauses']: P.setdefault(q[2],[]).append((q[0],q[1],q[3]))
 a,d=D['hook']; g*=dip(a-.2,a+d+.3,.85)   # silence avant le nom
 R=D.get('rec')
 if R: g*=dip(R['t0']-.3,R['t1']+.3,1.0,.5)                  # aucun son sous le Coran
+for a,b in D.get('mute',[]): g*=dip(a-.5,b+.5,1.0,.5)
 st*=g[:,None]; st/=np.max(np.abs(st))
 sf.write('audio/pad.wav',st,SR); print('pad ok',DUR)

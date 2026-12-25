@@ -63,4 +63,6 @@ R=D.get('rec')
 if R:
     t=np.arange(len(out))/SR; m=np.clip(np.minimum((t-R['t0']+.4)/.4,(R['t1']+.2-t)/.4),0,1)
     out*= (1-m)[:,None]                       # aucun son sous le Coran
+for a,b in D.get('mute',[]):
+    t=np.arange(len(out))/SR; out*=(1-np.clip(np.minimum((t-a+.35)/.35,(b+.35-t)/.35),0,1))[:,None]
 sf.write('audio/sfx.wav',out[:int(DUR*SR)],SR); print('sfx ok')

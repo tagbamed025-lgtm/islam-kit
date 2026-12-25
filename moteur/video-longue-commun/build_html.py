@@ -11,8 +11,8 @@ def rep(a, b, n=1):
     s = s.replace(a, b) if n == 0 else s.replace(a, b, n)
 
 # photos : J1…J18
-rep("if(/^M\\d/.test(s.img)){", "if(/^(J|U|SA|K|SD)\\d/.test(s.img)){")
-rep("if(/^M\\d/.test(s.img)){renderPhoto", "if(/^(J|U|SA|K|SD)\\d/.test(s.img)){renderPhoto")
+rep("if(/^M\\d/.test(s.img)){", "if(/^(J|U|SA|K|SD|V)\\d/.test(s.img)){")
+rep("if(/^M\\d/.test(s.img)){renderPhoto", "if(/^(J|U|SA|K|SD|V)\\d/.test(s.img)){renderPhoto")
 # étiquette de série
 rep('COMPAGNONS · <b>03</b>', 'COMPAGNONS · <b>'+H['TAG']+'</b>')
 # titre
@@ -23,7 +23,7 @@ rep('>مُصْعَبُ بْنُ عُمَيْرٍ</div>', '>'+H['AR']+'</div>')
 rep("s.fx.route==='abyssinie'?'615 · PREMIÈRE HÉGIRE'", "s.fx.route==='abyssinie'?'HÉGIRE VERS L\\'ABYSSINIE'")
 # carte de fin
 rep('src="hd/M26_golden_rays.jpg"', 'src="hd/'+H['END_BG']+'.jpg"')
-rep('>مُصْعَبُ بْنُ عُمَيْرٍ رَضِيَ اللهُ عَنْهُ</div>', '>'+H['AR']+' رَضِيَ اللهُ عَنْهُ</div>')
+rep('>مُصْعَبُ بْنُ عُمَيْرٍ رَضِيَ اللهُ عَنْهُ</div>', '>'+H['AR']+' '+H.get('RA','رَضِيَ اللهُ عَنْهُ')+'</div>')
 rep('Sahîh al-Bukhârî · 3925 · 1276 · 1274<br>Ibn Sa\'d, <span style="color:var(--gold)">aṭ-Ṭabaqât al-Kubrâ</span><br>Ibn Hishâm, <span style="color:var(--gold)">as-Sîra an-Nabawiyya</span>',
     H['SOURCES'])
 
@@ -72,5 +72,40 @@ rep("function renderCaps(T){const hid=capsHidden(T);", "function renderCaps(T){c
 rep("c.el.style.display=vis?'flex':'none';if(!vis)return;", "c.el.style.display=vis?'flex':'none';if(!vis)return;c.el.classList.toggle('ink',!!ink);")
 # pas de sous-titres pendant la récitation ; marqueur pour couper le son
 rep("function capsHidden(T){const t=D.title;", "function capsHidden(T){const t=D.title;if(D.rec&&T>D.rec.t0-.1&&T<D.rec.t1)return true;")
+
+# ---------- carte CORAN muette (émeraude + arche dorée), étiquettes de source ----------
+QUR_JS = r"""
+/* ================= CORAN (aucun son) ================= */
+const ARCH='M560 1000 V520 C560 330 700 215 960 96 C1220 215 1360 330 1360 520 V1000';
+function qurCard(s){const q=D.qur[s.fx.q];const n=q.ar.length,f=q.fr.length;
+  return `<div class="ov" style="background:radial-gradient(ellipse 60% 75% at 50% 48%,#17705a 0%,#0c4636 45%,#04211a 100%)"></div>
+  <div class="ov qh" style="background:radial-gradient(ellipse 32% 48% at 50% 42%,rgba(237,203,133,.26) 0%,rgba(237,203,133,0) 100%)"></div>
+  <svg width="1920" height="1080" style="position:absolute;left:0;top:0"><path class="qa" d="${ARCH}" fill="rgba(2,24,18,.30)" stroke="#EDCB85" stroke-width="3.5"/><path class="qa" d="${ARCH}" fill="none" stroke="rgba(237,203,133,.35)" stroke-width="1.5" transform="translate(960 560) scale(1.055 1.04) translate(-960 -560)"/></svg>
+  <div class="qc" style="position:absolute;left:0;right:0;top:252px;text-align:center;font-family:Inter;font-weight:800;font-size:19px;letter-spacing:.34em;color:var(--gold)">${q.ref}</div>
+  <div style="position:absolute;left:610px;width:700px;top:300px;height:690px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center">
+   <div class="ar qr" style="font-size:${n>170?42:n>110?50:n>60?60:76}px;line-height:1.75;color:#F3E2B6;white-space:normal;text-shadow:0 6px 26px rgba(0,0,0,.5)">${q.ar}</div>
+   <div class="ql" style="margin:22px 0;width:170px;height:2px;background:rgba(237,203,133,.75)"></div>
+   <div class="corm qf" style="font-size:${f>190?33:f>120?38:46}px;line-height:1.28;color:var(--cream);text-shadow:0 4px 18px rgba(0,0,0,.6)">${q.fr}</div></div>`;}
+function renderQur(s,T){const e=s.el,h=T-s.t;if(!s.qa){s.qa=[...e.querySelectorAll('.qa')];s.qa.forEach(p=>{p.L=p.getTotalLength();p.style.strokeDasharray=p.L;});s.q=c=>e.querySelector(c);}
+  const p=eio(cl(h/1.3));s.qa.forEach(x=>{x.style.strokeDashoffset=x.L*(1-p);x.style.fillOpacity=p;});
+  s.q('.qh').style.opacity=.75+.25*Math.sin(T*1.1);s.q('.qc').style.opacity=P(h,.4,.6);
+  const a=P(h,.55,.8);s.q('.qr').style.opacity=a;s.q('.qr').style.transform=`translateY(${(1-a)*16}px)`;s.q('.ql').style.transform=`scaleX(${P(h,1.0,.6)})`;
+  const f=P(h,1.15,.8);s.q('.qf').style.opacity=f;s.q('.qf').style.transform=`translateY(${(1-f)*16}px)`;}
+function renderSrc(T){let el=$('srcchip');if(!el){el=document.createElement('div');el.id='srcchip';el.style.cssText='position:absolute;left:70px;top:122px;font-family:Inter;font-weight:600;font-size:17px;letter-spacing:.16em;color:#FBF6EA;background:rgba(12,12,10,.62);padding:9px 16px 9px 22px;white-space:nowrap';$('stage').insertBefore(el,$('fade'));}
+  let o=0;(D.src||[]).forEach(([a,b,t])=>{const x=Math.min(cl((T-a)/.4),cl((b-T)/.4));if(x>o){o=x;if(el.textContent!==t)el.textContent=t;}});if(capsHidden(T))o=0;el.style.opacity=o;}
+"""
+rep("/* ================= FIN : SOURCES & ABONNE-TOI ================= */", QUR_JS + "\n/* ================= FIN : SOURCES & ABONNE-TOI ================= */")
+rep("else if(s.img==='CUT'){d.innerHTML=cutCard(s);}", "else if(s.img==='CUT'){d.innerHTML=cutCard(s);}\n  else if(s.img==='QUR'){d.innerHTML=qurCard(s);}")
+rep("else if(s.img==='CUT')renderCut(s,T);", "else if(s.img==='CUT')renderCut(s,T);else if(s.img==='QUR'){renderQur(s,T);dust=Math.max(dust,.8*op);}")
+rep("function capsHidden(T){const t=D.title;", "function capsHidden(T){const t=D.title;if((D.qur||[]).some(q=>T>q.t0-.1&&T<q.t1+.2))return true;")
+rep("renderCaps(T);renderChap(T);", "renderCaps(T);renderChap(T);renderSrc(T);")
+# même image à la suite : coupe franche (sinon la silhouette se dédouble)
+rep('const i=s.t<=0?1:cl((T-s.t)/XF);','const i=(s.t<=0||s.same)?1:cl((T-s.t)/XF);')
+rep('SH.forEach((s,i)=>{s.end=i<SH.length-1?SH[i+1].t:DUR;','SH.forEach((s,i)=>{s.end=i<SH.length-1?SH[i+1].t:DUR;s.same=i>0&&SH[i-1].img===s.img&&/^V/.test(s.img);')
+# contraste/saturation cuits dans les images (rendu 40 % plus rapide)
+if __import__('os').path.exists('hd/.cuit'): rep("else s.im.style.filter='contrast(1.06) saturate(1.04)';", '')
+# surtitre et nom de l'écran titre, quand « L'histoire de » ne convient pas (ex. « L'histoire du » + « Père de Jâbir »)
+if H.get('SURTITRE'): rep(">L'HISTOIRE DE</div>", '>' + H['SURTITRE'] + '</div>')
+if H.get('NOM_TITRE'): rep('>' + H['NAME'] + '</div>', '>' + H['NOM_TITRE'] + '</div>')
 open('index.html', 'w', encoding='utf-8').write(s)
 print('index.html', len(s))
