@@ -2170,19 +2170,9 @@
       "publication": "19/01/2027",
       "sources": "Sahîh al-Bukhârî 1968 (Abû Juhayfa)",
       "script": "scripts/fr/COMP-22-abu-darda.md",
-      "statut": "voix FR générée (25/12/2026, 1 prise, flow ElevenLabs ygPfgDL5KFvRZe4oU8BJ) ; MP3 et images à déposer",
-      "lot": "Ramadan 2027"
-    },
-    {
-      "id": "COMP-23-aicha-chaban",
-      "type": "COMP",
-      "titre": "Elle rattrapait ses jours juste avant le Ramadan – 'Â'icha",
-      "date": "2026-12-25",
-      "publication": "02/02/2027",
-      "sources": "Sahîh al-Bukhârî 1950 ('Â'icha)",
-      "script": "scripts/fr/COMP-23-aicha-chaban.md",
-      "statut": "voix FR générée (25/12/2026, 1 prise, flow ElevenLabs ygPfgDL5KFvRZe4oU8BJ) ; MP3 et images à déposer",
-      "lot": "Ramadan 2027"
+      "statut": "voix FR déposée ; images en attente",
+      "lot": "Ramadan 2027",
+      "voix": "voix/fr/COMP-22-abu-darda.mp3"
     },
     {
       "id": "COMP-24-adi-fils",
@@ -2192,8 +2182,9 @@
       "publication": "11/02/2027",
       "sources": "Sahîh al-Bukhârî 1916 ('Adî ibn Hâtim) ; Coran 2:187",
       "script": "scripts/fr/COMP-24-adi-fils.md",
-      "statut": "voix FR générée (25/12/2026, 1 prise, flow ElevenLabs ygPfgDL5KFvRZe4oU8BJ) ; MP3 et images à déposer",
-      "lot": "Ramadan 2027"
+      "statut": "voix FR déposée ; images en attente",
+      "lot": "Ramadan 2027",
+      "voix": "voix/fr/COMP-24-adi-fils.mp3"
     },
     {
       "id": "COMP-25-qays-sirma",
@@ -2203,8 +2194,9 @@
       "publication": "17/02/2027",
       "sources": "Sahîh al-Bukhârî 1915 (al-Barâ' ibn 'Âzib) ; Coran 2:187",
       "script": "scripts/fr/COMP-25-qays-sirma.md",
-      "statut": "voix FR générée (25/12/2026, 1 prise, flow ElevenLabs ygPfgDL5KFvRZe4oU8BJ) ; MP3 et images à déposer",
-      "lot": "Ramadan 2027"
+      "statut": "voix FR déposée ; images en attente",
+      "lot": "Ramadan 2027",
+      "voix": "voix/fr/COMP-25-qays-sirma.mp3"
     },
     {
       "id": "COMP-26-abu-musa",
@@ -2214,8 +2206,9 @@
       "publication": "24/02/2027",
       "sources": "Sahîh al-Bukhârî 5048 (Abû Mûsâ al-Ash'arî)",
       "script": "scripts/fr/COMP-26-abu-musa.md",
-      "statut": "voix FR générée (25/12/2026, 1 prise, flow ElevenLabs ygPfgDL5KFvRZe4oU8BJ) ; MP3 et images à déposer",
-      "lot": "Ramadan 2027"
+      "statut": "voix FR déposée ; images en attente",
+      "lot": "Ramadan 2027",
+      "voix": "voix/fr/COMP-26-abu-musa.mp3"
     },
     {
       "id": "COMP-27-ibn-umar-reve",
@@ -2229,17 +2222,6 @@
       "lot": "Ramadan 2027"
     },
     {
-      "id": "COMP-28-aicha-qadr",
-      "type": "COMP",
-      "titre": "Si tu trouves la Nuit du Destin, que dire ? – 'Â'icha",
-      "date": "2026-12-25",
-      "publication": "07/03/2027",
-      "sources": "Jâmi' at-Tirmidhî 3513 ('Â'icha), sahîh (Darussalam)",
-      "script": "scripts/fr/COMP-28-aicha-qadr.md",
-      "statut": "voix FR générée (25/12/2026, 1 prise, flow ElevenLabs ygPfgDL5KFvRZe4oU8BJ) ; MP3 et images à déposer",
-      "lot": "Ramadan 2027"
-    },
-    {
       "id": "COMP-29-abu-bakr-tout",
       "type": "COMP",
       "titre": "Il voulait le dépasser… l'autre a tout donné – Abû Bakr",
@@ -2247,8 +2229,9 @@
       "publication": "13/03/2027",
       "sources": "Sunan Abî Dâwud 1678 ('Umar ibn al-Khattâb), hasan (al-Albânî)",
       "script": "scripts/fr/COMP-29-abu-bakr-tout.md",
-      "statut": "voix FR générée (25/12/2026, 1 prise, flow ElevenLabs ygPfgDL5KFvRZe4oU8BJ) ; MP3 et images à déposer",
-      "lot": "Ramadan 2027"
+      "statut": "voix FR déposée ; images en attente",
+      "lot": "Ramadan 2027",
+      "voix": "voix/fr/COMP-29-abu-bakr-tout.mp3"
     },
     {
       "id": "COMP-30-abu-hurayra",
@@ -2258,8 +2241,9 @@
       "publication": "18/03/2027",
       "sources": "Sahîh al-Bukhârî 1981 (Abû Hurayra)",
       "script": "scripts/fr/COMP-30-abu-hurayra.md",
-      "statut": "voix FR générée (25/12/2026, 1 prise, flow ElevenLabs ygPfgDL5KFvRZe4oU8BJ) ; MP3 et images à déposer",
-      "lot": "Ramadan 2027"
+      "statut": "voix FR déposée ; images en attente",
+      "lot": "Ramadan 2027",
+      "voix": "voix/fr/COMP-30-abu-hurayra.mp3"
     },
     {
       "id": "REC-27-baqarah-2-183",
@@ -2540,6 +2524,28 @@
       "miniatures": "miniatures/REC-40-hijr-15-98-99/",
       "moteur": "moteur/recitation-commun/",
       "mp4_nom": "Le Ramadan est fini… et maintenant – Sourate Al-Hijr 15.98-99.mp4"
+    },
+    {
+      "id": "COMP-23-abdullah-amr",
+      "type": "COMP",
+      "titre": "Il voulait tout faire… vieux, il a regretté – 'Abdullâh ibn 'Amr",
+      "date": "2026-12-25",
+      "publication": "02/02/2027",
+      "sources": "Sahîh al-Bukhârî 5052 ('Abdullâh ibn 'Amr ibn al-'Âs)",
+      "script": "scripts/fr/COMP-23-abdullah-amr.md",
+      "statut": "script écrit, voix en attente du « ok voix »",
+      "lot": "Ramadan 2027"
+    },
+    {
+      "id": "COMP-28-juwayriya",
+      "type": "COMP",
+      "titre": "Assise depuis l'aube… quatre phrases ont pesé plus lourd – Juwayriya",
+      "date": "2026-12-25",
+      "publication": "07/03/2027",
+      "sources": "Sahîh Muslim 2726a (Juwayriya bint al-Hârith)",
+      "script": "scripts/fr/COMP-28-juwayriya.md",
+      "statut": "script écrit, voix en attente du « ok voix »",
+      "lot": "Ramadan 2027"
     }
   ]
 }

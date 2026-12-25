@@ -58,15 +58,15 @@ Ramadan prévu le lundi 8 février 2027 (à un jour près), Aïd le 9 ou 10 mars
 
 ### Compagnons (validés par Mo le 25/12/2026)
 - COMP-22-abu-darda (19/01/2027) — Il jeûnait chaque jour… son frère l'a arrêté – Abû ad-Dardâ' — Sahîh al-Bukhârî 1968 (Abû Juhayfa)
-- COMP-23-aicha-chaban (02/02/2027) — Elle rattrapait ses jours juste avant le Ramadan – 'Â'icha — Sahîh al-Bukhârî 1950 ('Â'icha)
+- COMP-23-abdullah-amr (02/02/2027) — Il voulait tout faire… vieux, il a regretté – 'Abdullâh ibn 'Amr — Sahîh al-Bukhârî 5052 (remplace 'Â'icha/1950, pris par HAD-29)
 - COMP-24-adi-fils (11/02/2027) — Un fil blanc, un fil noir… il a attendu toute la nuit – 'Adî ibn Hâtim — Sahîh al-Bukhârî 1916 ('Adî ibn Hâtim) ; Coran 2:187
 - COMP-25-qays-sirma (17/02/2027) — Il s'est évanoui en jeûnant… et un verset est descendu – Qays ibn Sirma — Sahîh al-Bukhârî 1915 (al-Barâ' ibn 'Âzib) ; Coran 2:187
 - COMP-26-abu-musa (24/02/2027) — Sa voix rappelait celle de la famille de Dâwûd – Abû Mûsâ — Sahîh al-Bukhârî 5048 (Abû Mûsâ al-Ash'arî)
 - COMP-27-ibn-umar-reve (01/03/2027) — Un rêve l'a effrayé… depuis, il dormait peu la nuit – Ibn 'Umar — Sahîh al-Bukhârî 1121-1122 ('Abdullâh ibn 'Umar)
-- COMP-28-aicha-qadr (07/03/2027) — Si tu trouves la Nuit du Destin, que dire ? – 'Â'icha — Jâmi' at-Tirmidhî 3513 ('Â'icha), sahîh (Darussalam)
+- COMP-28-juwayriya (07/03/2027) — Assise depuis l'aube… quatre phrases ont pesé plus lourd – Juwayriya — Sahîh Muslim 2726a (remplace Tirmidhî 3513, pris par HAD-36)
 - COMP-29-abu-bakr-tout (13/03/2027) — Il voulait le dépasser… l'autre a tout donné – Abû Bakr — Sunan Abî Dâwud 1678 ('Umar ibn al-Khattâb), hasan (al-Albânî)
 - COMP-30-abu-hurayra (18/03/2027) — Trois choses qu'il n'a jamais laissées – Abû Hurayra — Sahîh al-Bukhârî 1981 (Abû Hurayra)
-- ⚠️ COMP-24 et COMP-25 racontent les mêmes histoires que VID-28-qays (Bukhârî 1915, 1916) : à trancher par Mo.
+- Décision de Mo (25/12/2026) : COMP-24 et COMP-25 sont gardés (même sujet que VID-28-qays).
 
 ### Rappels (RAP-21 à RAP-34) — PROPOSÉS le 25/12/2026, à valider par Mo
 - 16/01 intention (Bukhârî 1) · 20/01 une lettre du Coran (Tirmidhî 2910) · 23/01 lire avec difficulté (Muslim 798a) · 26/01 le meilleur des pécheurs (Ibn Mâjah 4251) · 31/01 un mot dit sans réfléchir (Bukhârî 6478) · 03/02 rancune (Muslim 2565a) · 07/02 ne faiblis pas (Muslim 2664)
