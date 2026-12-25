@@ -85,7 +85,7 @@ if TITLE_CFG['mode'] == 'words':
 for li, wp, val in EXTRA:                           # (ligne, préfixe du mot ou None = fin de ligne, pause totale)
     SPECIAL[(li, last(li) if wp is None else widx(li, wp))] = val
 QURAN = globals().get('QURAN', []); AFTER_QURAN = globals().get('AFTER_QURAN', [])                   # cartes Coran muettes : {'line','word'?,'dur','ref','ar','fr'}
-for c in QURAN: SPECIAL[(c['line'], last(c['line']) if not c.get('word') else widx(c['line'], c['word']))] = c['dur'] + .9 + (CHAP_GAP if c['line'] in CHAP_AFTER and not c.get('word') else 0)
+for c in QURAN: SPECIAL[(c['line'], last(c['line']) if not c.get('word') else widx(c['line'], c['word']))] = c['dur'] + c.get('gap', .9) + (CHAP_GAP if c['line'] in CHAP_AFTER and not c.get('word') else 0)
 SPECIAL.setdefault((len(LINES) - 2, last(len(LINES) - 2)), 1.2)   # avant la dernière phrase
 
 def target(i):

@@ -83,9 +83,9 @@ function qurCard(s){const q=D.qur[s.fx.q];const n=q.ar.length,f=q.fr.length;
   <svg width="1920" height="1080" style="position:absolute;left:0;top:0"><path class="qa" d="${ARCH}" fill="rgba(2,24,18,.30)" stroke="#EDCB85" stroke-width="3.5"/><path class="qa" d="${ARCH}" fill="none" stroke="rgba(237,203,133,.35)" stroke-width="1.5" transform="translate(960 560) scale(1.055 1.04) translate(-960 -560)"/></svg>
   <div class="qc" style="position:absolute;left:0;right:0;top:252px;text-align:center;font-family:Inter;font-weight:800;font-size:19px;letter-spacing:.34em;color:var(--gold)">${q.ref}</div>
   <div style="position:absolute;left:610px;width:700px;top:300px;height:690px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center">
-   <div class="ar qr" style="font-size:${n>170?42:n>110?50:n>60?60:76}px;line-height:1.75;color:#F3E2B6;white-space:normal;text-shadow:0 6px 26px rgba(0,0,0,.5)">${q.ar}</div>
+   <div class="ar qr" style="font-size:${n>230?37:n>170?42:n>110?50:n>60?60:76}px;line-height:1.75;color:#F3E2B6;white-space:normal;text-shadow:0 6px 26px rgba(0,0,0,.5)">${q.ar}</div>
    <div class="ql" style="margin:22px 0;width:170px;height:2px;background:rgba(237,203,133,.75)"></div>
-   <div class="corm qf" style="font-size:${f>190?33:f>120?38:46}px;line-height:1.28;color:var(--cream);text-shadow:0 4px 18px rgba(0,0,0,.6)">${q.fr}</div></div>`;}
+   <div class="corm qf" style="font-size:${f>280?29:f>190?33:f>120?38:46}px;line-height:1.28;color:var(--cream);text-shadow:0 4px 18px rgba(0,0,0,.6)">${q.fr}</div></div>`;}
 function renderQur(s,T){const e=s.el,h=T-s.t;if(!s.qa){s.qa=[...e.querySelectorAll('.qa')];s.qa.forEach(p=>{p.L=p.getTotalLength();p.style.strokeDasharray=p.L;});s.q=c=>e.querySelector(c);}
   const p=eio(cl(h/1.3));s.qa.forEach(x=>{x.style.strokeDashoffset=x.L*(1-p);x.style.fillOpacity=p;});
   s.q('.qh').style.opacity=.75+.25*Math.sin(T*1.1);s.q('.qc').style.opacity=P(h,.4,.6);
