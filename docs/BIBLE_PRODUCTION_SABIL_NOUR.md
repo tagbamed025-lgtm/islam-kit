@@ -111,6 +111,23 @@ Total : 2 vidéos du vendredi, 2 reels compagnons, 2 reels hadith, 2 récitation
 
 **Format Rappel — règles** : un seul message ; appuyé sur un hadith authentique ou un verset avec source affichée ; aucun jugement sur des personnes ou des catégories ; aucun avis personnel, fiqh, fatwa ; pas de récit sans source ; ouverture par une phrase d'accroche. Premier Rappel validé par Mo (09/10/2026) : « Tout le monde commet des péchés… » (voir `scripts/fr/RAP-01-peches.md`).
 
+### Plan Ramadan 2027 (demandé par Mo le 25/12/2026) — À NE PAS OUBLIER
+- **Dates prévues** : début lundi 8 février 2027 (à un jour près, selon le croissant) ; Aïd el-Fitr le 9 ou 10 mars. À confirmer début février.
+- **Décision de Mo** : pendant tout le Ramadan, des reels sur le Ramadan : motivation à jeûner, Coran, zikr, invocations.
+- **Où** : dans le lot 2 (prévu à partir du vendredi 01/01/2027). **Tout doit être monté et relu avant le 31 janvier.**
+- **Proposition de Claude (à valider par Mo)** : environ 26 reels, un par jour du 8 février au 9 mars, sauf les vendredis (vidéo longue maintenue). Les reels du lot 1 datés du 8 février au 4 mars sont décalés après l'Aïd, pas supprimés. Quelques reels « préparation » la semaine d'avant.
+- **Contenu** : mêmes règles que §8. Pas de fiqh (ce qui annule le jeûne, cas particuliers) ni d'avis. Beaucoup de hadiths faibles circulent pendant le Ramadan : vérifier chaque texte et son degré sur sunnah.com avant d'écrire.
+- **Application de Mo (Kalima Adhkar, rappels de zikr)** : Mo veut la finaliser et la relancer avant le Ramadan, et en faire la publicité pendant ce mois. Forme de la publicité : à décider avec Mo ; jamais pendant une récitation du Coran.
+
+### Sixième format : Récits 3D (demandé par Mo le 25/12/2026)
+- Formats de la chaîne : hadith, rappel, compagnon, récitation, vidéo du vendredi, **récit 3D**.
+- **Quoi** : histoires tirées de hadiths authentiques, avec personnages, animaux et villes en 3D, vertical, environ 1 à 2 min. Vidéos longues en 3D plus tard, si le temps le permet.
+- **Modèle validé** : épisode 01 « Le Nuage » (Muslim 2984, 72 s, étiquette « RÉCITS · 01 »), sur le PC de Mo : `01 SABIL NOUR\Recits 3D\01 Le Nuage\` (vidéo, miniatures, textes, `Sources\Le Nuage V9 sources.zip`). Épisode 02 « Les mille dinars » (Bukhârî 2291) : script de tournage prêt dans `Recits 3D\02 Les mille dinars\`.
+- **Méthode** : Claude écrit le script sourcé et le découpage à la seconde → ChatGPT fait la scène 3D en partant des sources de l'épisode précédent → Claude finit (décors, voix, son, charte, miniature).
+- **Rythme annoncé par Mo** : format plus lent, 4 ou 5 vidéos en 2 jours.
+- **Personnages** : seulement des anonymes. Jamais le Prophète ﷺ, un prophète, un ange ni un compagnon reconnaissable (§8). Coller au hadith, rien ajouter.
+- **Doublons à éviter** : HAD-12 raconte la même histoire que l'épisode 01, HAD-11 la même que l'épisode 02.
+
 ## 6. Code couleur des scripts (validé le 09/10/2026)
 Dans les scripts remis par Claude :
 - noir : texte de la voix off (le seul qui part à ElevenLabs) ;
@@ -344,6 +361,9 @@ Deux extraits de Mus'ab en reel : faits puis mis de côté (décision du 30/09).
 - Rappel RAP-01 : avec les seuls minimums du §3, la voix ne passe que de 24,7 s à 25,6 s (+0,94 s) ; si Mo la trouve encore rapide, proposer `atempo` −4/5 % ou des minimums plus longs.
 - Format quiz YouTube : proposé (1 par cycle, à la place d'une photo, une seule bonne réponse, explication sourcée) — en attente du « go » de Mo.
 - Horaires de publication : à tester 2 semaines.
+- **Récits 3D** : visages des personnages anonymes, nets ou flous ? À décider avec Mo (« Le Nuage » a des visages nets, validé par lui). Identifiant du format à fixer (proposé : `R3D-01-nuage`).
+- **Récits 3D / hadiths en double** : quelle version publier pour Le Nuage et Les mille dinars ?
+- **Ramadan** : valider le nombre de reels et le décalage du lot 1.
 - Le reel Anas fait 56 s pour un objectif de 45 s : à trancher.
 
 ## 14. Historique
@@ -402,3 +422,4 @@ Deux extraits de Mus'ab en reel : faits puis mis de côté (décision du 30/09).
 - 25/12/2026 : **mise en ligne YouTube** : Claude peut piloter YouTube Studio dans le Chrome de Mo (titres, descriptions, dates), mais ne peut pas envoyer les MP4 (limite d'envoi 3,8 Mo) : Mo les sélectionne lui-même. Toujours vérifier que la chaîne active est **Sabil Nour** : le même Chrome contient aussi PMI Sénégal et Ohlefoot ENG.
 - 25/12/2026 : **récitations ajoutées aux 5 vidéos du vendredi dont le verset était muet** (demande de Mo) : VID-09 (9:40), VID-10 (9:118), VID-18 (3:169), VID-19 (3:64), VID-20 (2:156), récitateur Mishary Alafasy, audios everyayah.com rangés dans `audio/recitations/<ID>.mp3`. Avec VID-15, toutes les cartes Coran de VID-09 à VID-23 sont récitées. Coupe seulement au début d'un mot ; le texte affiché correspond exactement à ce qui est récité.
 - 25/12/2026 : moteur vidéo longue : dans `QURAN`, `audio` (récitation, posée seule 0,9 s après la carte par `mix.sh`), `rec` (nom du récitateur sous l'arche) et `parts` (verset long affiché en plusieurs parties calées sur la récitation). Durée de carte = récitation + 1,9 s.
+- 25/12/2026 : Mo prévoit un nouveau lot chaque vendredi, pour programmer au moins 6 mois. Mélange conseillé par Claude : 60 reels + 10 vidéos longues par lot (70 jours) ; le lot 2 n'a besoin que de 5 vidéos longues, 5 restent en réserve. Plan Ramadan et sixième format « Récits 3D » ajoutés au §5.
