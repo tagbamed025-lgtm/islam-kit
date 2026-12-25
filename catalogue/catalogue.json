@@ -2170,9 +2170,12 @@
       "publication": "19/01/2027",
       "sources": "Sahîh al-Bukhârî 1968 (Abû Juhayfa)",
       "script": "scripts/fr/COMP-22-abu-darda.md",
-      "statut": "voix FR déposée ; images en attente",
+      "statut": "monté (25/12/2026, apparition, 49.7 s) — relecture par une personne de confiance avant publication",
       "lot": "Ramadan 2027",
-      "voix": "voix/fr/COMP-22-abu-darda.mp3"
+      "voix": "voix/fr/COMP-22-abu-darda.mp3",
+      "duree_s": 49.7,
+      "images": "images/par_contenu/COMP-22-abu-darda/",
+      "miniatures": "miniatures/COMP-22-abu-darda/"
     },
     {
       "id": "COMP-24-adi-fils",
@@ -2182,9 +2185,12 @@
       "publication": "11/02/2027",
       "sources": "Sahîh al-Bukhârî 1916 ('Adî ibn Hâtim) ; Coran 2:187",
       "script": "scripts/fr/COMP-24-adi-fils.md",
-      "statut": "voix FR déposée ; images en attente",
+      "statut": "monté (25/12/2026, apparition, 38.2 s) — relecture par une personne de confiance avant publication",
       "lot": "Ramadan 2027",
-      "voix": "voix/fr/COMP-24-adi-fils.mp3"
+      "voix": "voix/fr/COMP-24-adi-fils.mp3",
+      "duree_s": 38.2,
+      "images": "images/par_contenu/COMP-24-adi-fils/",
+      "miniatures": "miniatures/COMP-24-adi-fils/"
     },
     {
       "id": "COMP-25-qays-sirma",
@@ -2194,9 +2200,12 @@
       "publication": "17/02/2027",
       "sources": "Sahîh al-Bukhârî 1915 (al-Barâ' ibn 'Âzib) ; Coran 2:187",
       "script": "scripts/fr/COMP-25-qays-sirma.md",
-      "statut": "voix FR déposée ; images en attente",
+      "statut": "monté (25/12/2026, apparition, 39.6 s) — relecture par une personne de confiance avant publication",
       "lot": "Ramadan 2027",
-      "voix": "voix/fr/COMP-25-qays-sirma.mp3"
+      "voix": "voix/fr/COMP-25-qays-sirma.mp3",
+      "duree_s": 39.6,
+      "images": "images/par_contenu/COMP-25-qays-sirma/",
+      "miniatures": "miniatures/COMP-25-qays-sirma/"
     },
     {
       "id": "COMP-26-abu-musa",
@@ -2206,9 +2215,12 @@
       "publication": "24/02/2027",
       "sources": "Sahîh al-Bukhârî 5048 (Abû Mûsâ al-Ash'arî)",
       "script": "scripts/fr/COMP-26-abu-musa.md",
-      "statut": "voix FR déposée ; images en attente",
+      "statut": "monté (25/12/2026, apparition, 34.5 s) — relecture par une personne de confiance avant publication",
       "lot": "Ramadan 2027",
-      "voix": "voix/fr/COMP-26-abu-musa.mp3"
+      "voix": "voix/fr/COMP-26-abu-musa.mp3",
+      "duree_s": 34.5,
+      "images": "images/par_contenu/COMP-26-abu-musa/",
+      "miniatures": "miniatures/COMP-26-abu-musa/"
     },
     {
       "id": "COMP-27-ibn-umar-reve",
@@ -2218,9 +2230,12 @@
       "publication": "01/03/2027",
       "sources": "Sahîh al-Bukhârî 1121-1122 ('Abdullâh ibn 'Umar)",
       "script": "scripts/fr/COMP-27-ibn-umar-reve.md",
-      "statut": "voix FR déposée ; images en attente",
+      "statut": "monté (25/12/2026, apparition, 36.7 s) — relecture par une personne de confiance avant publication",
       "lot": "Ramadan 2027",
-      "voix": "voix/fr/COMP-27-ibn-umar-reve.mp3"
+      "voix": "voix/fr/COMP-27-ibn-umar-reve.mp3",
+      "duree_s": 36.7,
+      "images": "images/par_contenu/COMP-27-ibn-umar-reve/",
+      "miniatures": "miniatures/COMP-27-ibn-umar-reve/"
     },
     {
       "id": "COMP-29-abu-bakr-tout",
@@ -2230,9 +2245,12 @@
       "publication": "13/03/2027",
       "sources": "Sunan Abî Dâwud 1678 ('Umar ibn al-Khattâb), hasan (al-Albânî)",
       "script": "scripts/fr/COMP-29-abu-bakr-tout.md",
-      "statut": "voix FR déposée ; images en attente",
+      "statut": "monté (25/12/2026, apparition, 42.1 s) — relecture par une personne de confiance avant publication",
       "lot": "Ramadan 2027",
-      "voix": "voix/fr/COMP-29-abu-bakr-tout.mp3"
+      "voix": "voix/fr/COMP-29-abu-bakr-tout.mp3",
+      "duree_s": 42.1,
+      "images": "images/par_contenu/COMP-29-abu-bakr-tout/",
+      "miniatures": "miniatures/COMP-29-abu-bakr-tout/"
     },
     {
       "id": "COMP-30-abu-hurayra",
@@ -2242,9 +2260,12 @@
       "publication": "18/03/2027",
       "sources": "Sahîh al-Bukhârî 1981 (Abû Hurayra)",
       "script": "scripts/fr/COMP-30-abu-hurayra.md",
-      "statut": "voix FR déposée ; images en attente",
+      "statut": "monté (25/12/2026, apparition, 34.9 s) — relecture par une personne de confiance avant publication",
       "lot": "Ramadan 2027",
-      "voix": "voix/fr/COMP-30-abu-hurayra.mp3"
+      "voix": "voix/fr/COMP-30-abu-hurayra.mp3",
+      "duree_s": 34.9,
+      "images": "images/par_contenu/COMP-30-abu-hurayra/",
+      "miniatures": "miniatures/COMP-30-abu-hurayra/"
     },
     {
       "id": "REC-27-baqarah-2-183",
@@ -2534,9 +2555,12 @@
       "publication": "02/02/2027",
       "sources": "Sahîh al-Bukhârî 5052 ('Abdullâh ibn 'Amr ibn al-'Âs)",
       "script": "scripts/fr/COMP-23-abdullah-amr.md",
-      "statut": "voix FR déposée ; images en attente",
+      "statut": "monté (25/12/2026, apparition, 45.7 s) — relecture par une personne de confiance avant publication",
       "lot": "Ramadan 2027",
-      "voix": "voix/fr/COMP-23-abdullah-amr.mp3"
+      "voix": "voix/fr/COMP-23-abdullah-amr.mp3",
+      "duree_s": 45.7,
+      "images": "images/par_contenu/COMP-23-abdullah-amr/",
+      "miniatures": "miniatures/COMP-23-abdullah-amr/"
     },
     {
       "id": "COMP-28-juwayriya",
@@ -2546,9 +2570,12 @@
       "publication": "07/03/2027",
       "sources": "Sahîh Muslim 2726a (Juwayriya bint al-Hârith)",
       "script": "scripts/fr/COMP-28-juwayriya.md",
-      "statut": "voix FR déposée ; images en attente",
+      "statut": "monté (25/12/2026, apparition, 43.7 s) — relecture par une personne de confiance avant publication",
       "lot": "Ramadan 2027",
-      "voix": "voix/fr/COMP-28-juwayriya.mp3"
+      "voix": "voix/fr/COMP-28-juwayriya.mp3",
+      "duree_s": 43.7,
+      "images": "images/par_contenu/COMP-28-juwayriya/",
+      "miniatures": "miniatures/COMP-28-juwayriya/"
     },
     {
       "id": "RAP-21-intention",
