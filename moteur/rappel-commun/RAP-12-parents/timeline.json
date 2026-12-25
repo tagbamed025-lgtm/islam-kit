@@ -1,0 +1,419 @@
+{
+ "ID": "RAP-12-parents",
+ "TAG": "12",
+ "DUR": 28.76,
+ "END1": 23.36,
+ "END2": 25.96,
+ "VOICE_END": 23.36,
+ "S": [
+  {
+   "kind": "c",
+   "obj": "canne",
+   "anim": "drop",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "UN",
+       0.46,
+       false
+      ],
+      [
+       "SEUL",
+       0.62,
+       false
+      ],
+      [
+       "MOT",
+       0.84,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "PEUT",
+       1.1,
+       false
+      ],
+      [
+       "BLESSER",
+       1.52,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "UN",
+       1.86,
+       false
+      ],
+      [
+       "PARENT.",
+       2.0,
+       false
+      ]
+     ]
+    }
+   ],
+   "t0": 0.2,
+   "last": 2.0,
+   "t1": 3.09
+  },
+  {
+   "kind": "q",
+   "chip": "CORAN · 17:23",
+   "ar": "إِمَّا يَبْلُغَنَّ عِندَكَ ٱلْكِبَرَ<br>أَحَدُهُمَآ أَوْ كِلَاهُمَا",
+   "quran": true,
+   "lines": [
+    {
+     "small": true,
+     "w": [
+      [
+       "Allah",
+       3.24,
+       false
+      ],
+      [
+       "dit",
+       3.42,
+       false
+      ],
+      [
+       "dans",
+       3.58,
+       false
+      ],
+      [
+       "le",
+       3.7,
+       false
+      ],
+      [
+       "Coran :",
+       3.8,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "« …si",
+       5.21,
+       false
+      ],
+      [
+       "l'un",
+       5.4,
+       false
+      ],
+      [
+       "d'eux",
+       5.58,
+       false
+      ],
+      [
+       "ou",
+       5.97,
+       false
+      ],
+      [
+       "tous",
+       6.1,
+       false
+      ],
+      [
+       "deux",
+       6.22,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "doivent",
+       6.8,
+       false
+      ],
+      [
+       "atteindre",
+       6.98,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "la",
+       7.32,
+       false
+      ],
+      [
+       "vieillesse",
+       7.52,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "auprès",
+       7.92,
+       false
+      ],
+      [
+       "de",
+       8.16,
+       false
+      ],
+      [
+       "toi,",
+       8.3,
+       false
+      ]
+     ]
+    }
+   ],
+   "t0": 3.09,
+   "last": 8.3,
+   "t1": 9.15
+  },
+  {
+   "kind": "q",
+   "chip": "CORAN · 17:23",
+   "ar": "فَلَا تَقُل لَّهُمَآ أُفٍّ<br>وَلَا تَنْهَرْهُمَا<br>وَقُل لَّهُمَا قَوْلًا كَرِيمًا",
+   "src": "Coran · Al-Isrâ 17:23<br>trad. Hamidullah",
+   "quran": true,
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "alors",
+       9.3,
+       false
+      ],
+      [
+       "ne",
+       9.46,
+       false
+      ],
+      [
+       "leur",
+       9.64,
+       false
+      ],
+      [
+       "dis",
+       9.76,
+       false
+      ],
+      [
+       "point :",
+       9.9,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "“Fi !”",
+       11.06,
+       true
+      ],
+      [
+       "Et",
+       11.96,
+       false
+      ],
+      [
+       "ne",
+       12.04,
+       false
+      ],
+      [
+       "les",
+       12.14,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "brusque",
+       12.24,
+       true
+      ],
+      [
+       "pas,",
+       12.6,
+       false
+      ],
+      [
+       "mais",
+       13.41,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "adresse-leur",
+       13.52,
+       false
+      ],
+      [
+       "des",
+       14.0,
+       false
+      ],
+      [
+       "paroles",
+       14.16,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "affectueuses. »",
+       14.4,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 9.15,
+   "last": 14.4,
+   "t1": 15.72
+  },
+  {
+   "kind": "c",
+   "obj": "canne",
+   "anim": "rise",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "MÊME",
+       15.87,
+       false
+      ],
+      [
+       "PAS",
+       16.1,
+       false
+      ],
+      [
+       "UN",
+       16.34,
+       false
+      ],
+      [
+       "SOUPIR",
+       16.44,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "D'AGACEMENT.",
+       16.8,
+       false
+      ]
+     ]
+    }
+   ],
+   "t0": 15.72,
+   "last": 16.8,
+   "t1": 18.21
+  },
+  {
+   "kind": "c",
+   "obj": "tel",
+   "anim": "pop",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "AUJOURD'HUI,",
+       18.36,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "APPELLE-LES.",
+       19.34,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "DIS-LEUR",
+       21.02,
+       false
+      ],
+      [
+       "UNE",
+       21.3,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "PAROLE",
+       21.42,
+       false
+      ],
+      [
+       "DOUCE.",
+       21.6,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 18.21,
+   "last": 21.6,
+   "t1": 23.36
+  }
+ ],
+ "SOURCES": "Coran, Al-Isrâ 17:23<br><span style='font-size:42px;opacity:.8'>traduction Hamidullah</span>"
+}

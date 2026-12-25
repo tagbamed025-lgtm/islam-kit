@@ -1,0 +1,7 @@
+ID = 'RAP-07-coeurs'
+TAG = '07'
+TITLE = 'Allah ne regarde pas ton apparence… Il regarde ceci – Rappel'
+VOICE = "On juge souvent les gens sur leur visage, leurs vêtements, leur argent. Mais le Prophète que la paix et le salut d'Allah soient sur lui a dit : « Allah ne regarde pas vos visages ni vos biens, mais Il regarde vos cœurs et vos actes. » Ce qui compte auprès d'Allah ne se voit pas dans un miroir. Alors, avant de soigner ton apparence… prends soin de ton cœur."
+SCENES = [{'kind': 'c', 'obj': 'miroir', 'anim': 'pop', 'lines': ['ON JUGE SOUVENT LES GENS', 'SUR LEUR *VISAGE,', 'LEURS VÊTEMENTS,', 'LEUR *ARGENT.']}, {'kind': 'q', 'chip': 'HADITH', 'ar': 'إِنَّ اللَّهَ لاَ يَنْظُرُ<br>إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ<br>وَلَكِنْ يَنْظُرُ<br>إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ', 'lines': ['~Mais le Prophète ﷺ|paix a|a dit\xa0:', '«\xa0Allah ne regarde pas', 'vos *visages ni vos *biens,', 'mais Il regarde', 'vos *cœurs et vos *actes.\xa0»'], 'src': 'Sahîh Muslim 2564'}, {'kind': 'c', 'obj': 'miroir', 'anim': 'open', 'lines': ['CE QUI COMPTE', "AUPRÈS D'ALLAH", 'NE SE VOIT PAS', 'DANS UN *MIROIR.']}, {'kind': 'c', 'obj': 'lampe', 'anim': 'pop', 'lines': ['ALORS, AVANT DE SOIGNER', 'TON APPARENCE…', 'PRENDS SOIN', 'DE TON *CŒUR.'], 'glow': 'CŒUR.'}]
+SOURCES = "Sahîh Muslim 2564<br><span style='font-size:42px;opacity:.8'>rapporté par Abû Hurayra</span>"
+THUMB = {'obj': 'miroir', 'l1': 'IL NE REGARDE PAS', 'l2': 'TON APPARENCE', 'l3': 'IL REGARDE TON CŒUR'}

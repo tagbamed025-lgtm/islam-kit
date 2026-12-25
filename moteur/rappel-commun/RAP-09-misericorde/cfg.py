@@ -1,0 +1,7 @@
+ID = 'RAP-09-misericorde'
+TAG = '09'
+TITLE = 'Fais miséricorde… et Allah te fera miséricorde – Rappel'
+VOICE = "Tu veux la miséricorde d'Allah ? Le Prophète que la paix et le salut d'Allah soient sur lui a dit : « Ceux qui font miséricorde, le Tout-Miséricordieux leur fera miséricorde. Faites miséricorde à ceux qui sont sur terre, Celui qui est au ciel vous fera miséricorde. » Un mot doux. Un pardon. Un geste pour plus faible que toi. La miséricorde commence par toi."
+SCENES = [{'kind': 'c', 'obj': 'ciel', 'anim': 'rise', 'lines': ['TU VEUX', 'LA *MISÉRICORDE', "D'ALLAH\xa0?"]}, {'kind': 'q', 'chip': 'HADITH', 'ar': 'الرَّاحِمُونَ يَرْحَمُهُمُ الرَّحْمَنُ', 'lines': ['~Le Prophète ﷺ|paix a|a dit\xa0:', '«\xa0Ceux qui font *miséricorde,', 'le Tout-Miséricordieux', 'leur fera *miséricorde.']}, {'kind': 'q', 'chip': 'HADITH', 'ar': 'ارْحَمُوا مَنْ فِي الأَرْضِ<br>يَرْحَمْكُمْ مَنْ فِي السَّمَاءِ', 'lines': ['Faites miséricorde à ceux', 'qui sont sur *terre,', 'Celui qui est au *ciel', 'vous fera miséricorde.\xa0»'], 'src': "Jâmi' at-Tirmidhî 1924"}, {'kind': 'c', 'obj': 'oisillon', 'anim': 'rise', 'lines': ['UN MOT DOUX.', 'UN PARDON.', 'UN GESTE POUR', 'PLUS *FAIBLE QUE TOI.']}, {'kind': 'c', 'obj': 'main', 'anim': 'open', 'lines': ['LA *MISÉRICORDE', 'COMMENCE', 'PAR *TOI.']}]
+SOURCES = "Jâmi' at-Tirmidhî 1924<br><span style='font-size:42px;opacity:.8'>rapporté par 'Abdullâh ibn 'Amr · hasan sahîh</span>"
+THUMB = {'obj': 'oisillon', 'l1': 'FAIS', 'l2': 'MISÉRICORDE', 'l3': 'ET ALLAH TE FERA MISÉRICORDE'}

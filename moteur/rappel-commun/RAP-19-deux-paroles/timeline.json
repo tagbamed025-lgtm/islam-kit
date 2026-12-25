@@ -1,0 +1,372 @@
+{
+ "ID": "RAP-19-deux-paroles",
+ "TAG": "19",
+ "DUR": 33.5,
+ "END1": 28.1,
+ "END2": 30.700000000000003,
+ "VOICE_END": 28.1,
+ "S": [
+  {
+   "kind": "c",
+   "obj": "plume",
+   "anim": "float",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "DEUX",
+       0.4,
+       false
+      ],
+      [
+       "PAROLES.",
+       0.66,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "QUELQUES",
+       2.3,
+       false
+      ],
+      [
+       "SECONDES.",
+       2.44,
+       false
+      ]
+     ]
+    }
+   ],
+   "t0": 0.2,
+   "last": 2.44,
+   "t1": 4.15
+  },
+  {
+   "kind": "q",
+   "chip": "HADITH",
+   "ar": "كَلِمَتَانِ حَبِيبَتَانِ<br>إِلَى الرَّحْمَنِ،<br>خَفِيفَتَانِ عَلَى اللِّسَانِ،<br>ثَقِيلَتَانِ فِي الْمِيزَانِ",
+   "lines": [
+    {
+     "small": true,
+     "w": [
+      [
+       "Le",
+       4.3,
+       false
+      ],
+      [
+       "Prophète",
+       4.38,
+       false
+      ],
+      [
+       "ﷺ",
+       4.94,
+       false
+      ],
+      [
+       "a",
+       6.32,
+       false
+      ],
+      [
+       "dit",
+       6.84,
+       false
+      ],
+      [
+       "qu'il",
+       7.04,
+       false
+      ],
+      [
+       "y",
+       8.2,
+       false
+      ],
+      [
+       "a",
+       8.32,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "deux",
+       8.32,
+       false
+      ],
+      [
+       "paroles",
+       8.5,
+       false
+      ],
+      [
+       "légères",
+       8.9,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "sur",
+       9.16,
+       false
+      ],
+      [
+       "la",
+       9.4,
+       false
+      ],
+      [
+       "langue,",
+       9.54,
+       false
+      ],
+      [
+       "lourdes",
+       10.53,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "dans",
+       10.94,
+       false
+      ],
+      [
+       "la",
+       11.12,
+       false
+      ],
+      [
+       "balance,",
+       11.24,
+       false
+      ],
+      [
+       "et",
+       11.58,
+       false
+      ],
+      [
+       "aimées",
+       12.71,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "du",
+       13.03,
+       false
+      ],
+      [
+       "Tout-Miséricordieux :",
+       13.29,
+       false
+      ]
+     ]
+    }
+   ],
+   "t0": 4.15,
+   "last": 13.29,
+   "t1": 15.02
+  },
+  {
+   "kind": "q",
+   "chip": "HADITH",
+   "ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ،<br>سُبْحَانَ اللَّهِ الْعَظِيمِ",
+   "src": "Sahîh al-Bukhârî 7563",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "« Soubhân",
+       15.17,
+       true
+      ],
+      [
+       "Allâh",
+       15.68,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "wa",
+       16.05,
+       true
+      ],
+      [
+       "bi",
+       16.19,
+       true
+      ],
+      [
+       "hamdih.",
+       16.34,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "Soubhân",
+       17.87,
+       true
+      ],
+      [
+       "Allâh",
+       18.41,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "al-'Azîm. »",
+       18.79,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 15.02,
+   "last": 18.79,
+   "t1": 20.62
+  },
+  {
+   "kind": "c",
+   "obj": "balance",
+   "anim": "pop",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "DANS",
+       20.77,
+       false
+      ],
+      [
+       "LA",
+       20.99,
+       false
+      ],
+      [
+       "FILE",
+       21.1,
+       false
+      ],
+      [
+       "D'ATTENTE,",
+       21.31,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "DANS",
+       22.29,
+       false
+      ],
+      [
+       "LES",
+       22.49,
+       false
+      ],
+      [
+       "EMBOUTEILLAGES,",
+       22.65,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "AVANT",
+       24.05,
+       false
+      ],
+      [
+       "DE",
+       24.39,
+       false
+      ],
+      [
+       "DORMIR…",
+       24.53,
+       false
+      ]
+     ]
+    }
+   ],
+   "t0": 20.62,
+   "last": 24.53,
+   "t1": 25.98
+  },
+  {
+   "kind": "c",
+   "obj": "chapelet",
+   "anim": "drop",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "DIS-LES",
+       26.13,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "MAINTENANT.",
+       26.44,
+       false
+      ]
+     ]
+    }
+   ],
+   "t0": 25.98,
+   "last": 26.44,
+   "t1": 28.1
+  }
+ ],
+ "SOURCES": "Sahîh al-Bukhârî 7563<br><span style='font-size:42px;opacity:.8'>rapporté par Abû Hurayra</span>"
+}

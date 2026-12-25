@@ -1,0 +1,428 @@
+{
+ "ID": "RAP-07-coeurs",
+ "TAG": "07",
+ "DUR": 30.78,
+ "END1": 25.38,
+ "END2": 27.98,
+ "VOICE_END": 25.38,
+ "S": [
+  {
+   "kind": "c",
+   "obj": "miroir",
+   "anim": "pop",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "ON",
+       0.46,
+       false
+      ],
+      [
+       "JUGE",
+       0.56,
+       false
+      ],
+      [
+       "SOUVENT",
+       0.72,
+       false
+      ],
+      [
+       "LES",
+       1.0,
+       false
+      ],
+      [
+       "GENS",
+       1.14,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "SUR",
+       1.32,
+       false
+      ],
+      [
+       "LEUR",
+       1.92,
+       false
+      ],
+      [
+       "VISAGE,",
+       2.04,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "LEURS",
+       3.04,
+       false
+      ],
+      [
+       "VÊTEMENTS,",
+       3.14,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "LEUR",
+       3.97,
+       false
+      ],
+      [
+       "ARGENT.",
+       4.05,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 0.2,
+   "last": 4.05,
+   "t1": 5.64
+  },
+  {
+   "kind": "q",
+   "chip": "HADITH",
+   "ar": "إِنَّ اللَّهَ لاَ يَنْظُرُ<br>إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ<br>وَلَكِنْ يَنْظُرُ<br>إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ",
+   "src": "Sahîh Muslim 2564",
+   "lines": [
+    {
+     "small": true,
+     "w": [
+      [
+       "Mais",
+       5.79,
+       false
+      ],
+      [
+       "le",
+       5.89,
+       false
+      ],
+      [
+       "Prophète",
+       5.97,
+       false
+      ],
+      [
+       "ﷺ",
+       7.21,
+       false
+      ],
+      [
+       "a",
+       8.43,
+       false
+      ],
+      [
+       "dit :",
+       8.89,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "« Allah",
+       10.24,
+       false
+      ],
+      [
+       "ne",
+       10.41,
+       false
+      ],
+      [
+       "regarde",
+       10.61,
+       false
+      ],
+      [
+       "pas",
+       10.77,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "vos",
+       11.07,
+       false
+      ],
+      [
+       "visages",
+       11.21,
+       true
+      ],
+      [
+       "ni",
+       11.98,
+       false
+      ],
+      [
+       "vos",
+       12.17,
+       false
+      ],
+      [
+       "biens,",
+       12.27,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "mais",
+       13.44,
+       false
+      ],
+      [
+       "Il",
+       13.55,
+       false
+      ],
+      [
+       "regarde",
+       13.63,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "vos",
+       13.89,
+       false
+      ],
+      [
+       "cœurs",
+       14.15,
+       true
+      ],
+      [
+       "et",
+       14.86,
+       false
+      ],
+      [
+       "vos",
+       14.95,
+       false
+      ],
+      [
+       "actes. »",
+       15.11,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 5.64,
+   "last": 15.11,
+   "t1": 16.68
+  },
+  {
+   "kind": "c",
+   "obj": "miroir",
+   "anim": "open",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "CE",
+       16.83,
+       false
+      ],
+      [
+       "QUI",
+       16.93,
+       false
+      ],
+      [
+       "COMPTE",
+       17.07,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "AUPRÈS",
+       17.25,
+       false
+      ],
+      [
+       "D'ALLAH",
+       17.43,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "NE",
+       17.77,
+       false
+      ],
+      [
+       "SE",
+       18.21,
+       false
+      ],
+      [
+       "VOIT",
+       18.33,
+       false
+      ],
+      [
+       "PAS",
+       18.47,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "DANS",
+       18.61,
+       false
+      ],
+      [
+       "UN",
+       18.75,
+       false
+      ],
+      [
+       "MIROIR.",
+       18.89,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 16.68,
+   "last": 18.89,
+   "t1": 20.35
+  },
+  {
+   "kind": "c",
+   "obj": "lampe",
+   "anim": "pop",
+   "glow": "CŒUR.",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "ALORS,",
+       20.5,
+       false
+      ],
+      [
+       "AVANT",
+       20.64,
+       false
+      ],
+      [
+       "DE",
+       20.86,
+       false
+      ],
+      [
+       "SOIGNER",
+       21.0,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "TON",
+       21.24,
+       false
+      ],
+      [
+       "APPARENCE…",
+       21.4,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "PRENDS",
+       23.23,
+       false
+      ],
+      [
+       "SOIN",
+       23.38,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "DE",
+       23.58,
+       false
+      ],
+      [
+       "TON",
+       23.68,
+       false
+      ],
+      [
+       "CŒUR.",
+       23.8,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 20.35,
+   "last": 23.8,
+   "t1": 25.38
+  }
+ ],
+ "SOURCES": "Sahîh Muslim 2564<br><span style='font-size:42px;opacity:.8'>rapporté par Abû Hurayra</span>"
+}

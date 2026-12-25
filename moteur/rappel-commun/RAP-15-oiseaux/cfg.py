@@ -1,0 +1,7 @@
+ID = 'RAP-15-oiseaux'
+TAG = '15'
+TITLE = 'Regarde les oiseaux… et apprends – Rappel'
+VOICE = "Regarde les oiseaux. Ils partent le matin le ventre vide… et reviennent le soir rassasiés. Le Prophète que la paix et le salut d'Allah soient sur lui a dit que si vous placiez votre confiance en Allah comme il se doit, Il vous nourrirait comme Il nourrit les oiseaux. Ils ne restent pas dans le nid : ils sortent. Fais ta part… et remets-t'en à Allah."
+SCENES = [{'kind': 'c', 'obj': 'oiseau', 'anim': 'float', 'lines': ['REGARDE LES *OISEAUX.', 'ILS PARTENT LE MATIN', 'LE VENTRE *VIDE…']}, {'kind': 'c', 'obj': 'nid', 'anim': 'drop', 'lines': ['ET REVIENNENT', 'LE SOIR', '*RASSASIÉS.']}, {'kind': 'q', 'chip': 'HADITH', 'ar': 'لَوْ أَنَّكُمْ كُنْتُمْ تَوَكَّلُونَ<br>عَلَى اللَّهِ حَقَّ تَوَكُّلِهِ', 'lines': ['~Le Prophète ﷺ|paix a|a dit que', 'si vous placiez votre', '*confiance en Allah', 'comme il se doit,']}, {'kind': 'q', 'chip': 'HADITH', 'ar': 'لَرُزِقْتُمْ كَمَا تُرْزَقُ الطَّيْرُ<br>تَغْدُو خِمَاصًا<br>وَتَرُوحُ بِطَانًا', 'lines': ['Il vous *nourrirait', 'comme Il nourrit', 'les *oiseaux.'], 'src': "Jâmi' at-Tirmidhî 2344"}, {'kind': 'c', 'obj': 'nid', 'anim': 'pop', 'lines': ['ILS NE RESTENT PAS', 'DANS LE NID\xa0:', 'ILS *SORTENT.']}, {'kind': 'c', 'obj': 'oiseau', 'anim': 'float', 'lines': ['FAIS TA *PART…', "ET REMETS-T'EN", 'À *ALLAH.']}]
+SOURCES = "Jâmi' at-Tirmidhî 2344<br><span style='font-size:42px;opacity:.8'>rapporté par 'Umar · hasan sahîh</span>"
+THUMB = {'obj': 'oiseau', 'l1': 'REGARDE', 'l2': 'LES OISEAUX', 'l3': 'ET APPRENDS'}

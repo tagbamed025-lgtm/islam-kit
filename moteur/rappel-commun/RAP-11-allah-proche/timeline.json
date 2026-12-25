@@ -1,0 +1,384 @@
+{
+ "ID": "RAP-11-allah-proche",
+ "TAG": "11",
+ "DUR": 29.3,
+ "END1": 23.9,
+ "END2": 26.5,
+ "VOICE_END": 23.9,
+ "S": [
+  {
+   "kind": "c",
+   "obj": "ciel",
+   "anim": "rise",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "TU",
+       0.45,
+       false
+      ],
+      [
+       "AS",
+       0.58,
+       false
+      ],
+      [
+       "L'IMPRESSION",
+       0.66,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "QUE",
+       1.02,
+       false
+      ],
+      [
+       "PERSONNE",
+       1.28,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "NE",
+       1.6,
+       false
+      ],
+      [
+       "T'ENTEND ?",
+       1.84,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 0.2,
+   "last": 1.84,
+   "t1": 3.12
+  },
+  {
+   "kind": "q",
+   "chip": "CORAN · 2:186",
+   "ar": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى<br>فَإِنِّى قَرِيبٌ",
+   "quran": true,
+   "lines": [
+    {
+     "small": true,
+     "w": [
+      [
+       "Allah",
+       3.27,
+       false
+      ],
+      [
+       "dit",
+       3.5,
+       false
+      ],
+      [
+       "dans",
+       3.74,
+       false
+      ],
+      [
+       "le",
+       3.86,
+       false
+      ],
+      [
+       "Coran :",
+       3.96,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "« Et",
+       5.47,
+       false
+      ],
+      [
+       "quand",
+       5.58,
+       false
+      ],
+      [
+       "Mes",
+       5.8,
+       false
+      ],
+      [
+       "serviteurs",
+       5.92,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "t'interrogent",
+       6.44,
+       false
+      ],
+      [
+       "sur",
+       6.98,
+       false
+      ],
+      [
+       "Moi,",
+       7.18,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "alors",
+       8.5,
+       false
+      ],
+      [
+       "Je",
+       8.7,
+       false
+      ],
+      [
+       "suis",
+       8.98,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "tout",
+       9.14,
+       false
+      ],
+      [
+       "proche :",
+       9.26,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 3.12,
+   "last": 9.26,
+   "t1": 10.49
+  },
+  {
+   "kind": "q",
+   "chip": "CORAN · 2:186",
+   "ar": "أُجِيبُ دَعْوَةَ ٱلدَّاعِ<br>إِذَا دَعَانِ",
+   "src": "Coran · Al-Baqara 2:186<br>trad. Hamidullah",
+   "quran": true,
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "Je",
+       10.64,
+       false
+      ],
+      [
+       "réponds",
+       10.84,
+       false
+      ],
+      [
+       "à",
+       11.2,
+       false
+      ],
+      [
+       "l'appel",
+       11.32,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "de",
+       11.66,
+       false
+      ],
+      [
+       "celui",
+       12.4,
+       false
+      ],
+      [
+       "qui",
+       12.7,
+       false
+      ],
+      [
+       "M'invoque",
+       12.9,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "quand",
+       13.94,
+       false
+      ],
+      [
+       "il",
+       14.06,
+       false
+      ],
+      [
+       "M'invoque. »",
+       14.24,
+       false
+      ]
+     ]
+    }
+   ],
+   "t0": 10.49,
+   "last": 14.24,
+   "t1": 15.9
+  },
+  {
+   "kind": "c",
+   "obj": "chapelet",
+   "anim": "drop",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "PAS",
+       16.05,
+       false
+      ],
+      [
+       "BESOIN",
+       16.16,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "D'INTERMÉDIAIRE.",
+       16.44,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "PAS",
+       18.08,
+       false
+      ],
+      [
+       "BESOIN",
+       18.19,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "DE",
+       18.49,
+       false
+      ],
+      [
+       "CRIER.",
+       18.67,
+       false
+      ]
+     ]
+    }
+   ],
+   "t0": 15.9,
+   "last": 18.67,
+   "t1": 19.75
+  },
+  {
+   "kind": "c",
+   "obj": "mains",
+   "anim": "rise",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "IL",
+       19.9,
+       false
+      ],
+      [
+       "EST",
+       20.05,
+       false
+      ],
+      [
+       "TOUT",
+       20.17,
+       false
+      ],
+      [
+       "PROCHE…",
+       20.33,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "PARLE-LUI.",
+       22.14,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 19.75,
+   "last": 22.14,
+   "t1": 23.9
+  }
+ ],
+ "SOURCES": "Coran, Al-Baqara 2:186<br><span style='font-size:42px;opacity:.8'>traduction Hamidullah</span>"
+}

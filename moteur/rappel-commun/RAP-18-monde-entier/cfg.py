@@ -1,0 +1,7 @@
+ID = 'RAP-18-monde-entier'
+TAG = '18'
+TITLE = 'Tu as peut-être déjà le monde entier – Rappel'
+VOICE = "Ce matin, tu t'es réveillé en sécurité chez toi ? En bonne santé ? Avec de quoi manger aujourd'hui ? Le Prophète que la paix et le salut d'Allah soient sur lui a dit que celui qui se réveille ainsi, c'est comme si le monde entier lui avait été donné. Tu as peut-être déjà… le monde entier. Dis simplement : Al-hamdoulillah."
+SCENES = [{'kind': 'c', 'obj': 'porte', 'anim': 'door', 'lines': ["CE MATIN, TU T'ES", 'RÉVEILLÉ EN *SÉCURITÉ', 'CHEZ TOI\xa0?']}, {'kind': 'c', 'obj': 'pain', 'anim': 'drop', 'lines': ['EN BONNE *SANTÉ\xa0?', 'AVEC DE QUOI *MANGER', "AUJOURD'HUI\xa0?"]}, {'kind': 'q', 'chip': 'HADITH', 'ar': 'مَنْ أَصْبَحَ مِنْكُمْ<br>آمِنًا فِي سِرْبِهِ مُعَافًى<br>فِي جَسَدِهِ عِنْدَهُ قُوتُ<br>يَوْمِهِ فَكَأَنَّمَا حِيزَتْ لَهُ الدُّنْيَا', 'lines': ['~Le Prophète ﷺ|paix a|a dit que', 'celui qui se réveille ainsi,', "c'est comme si le monde", '*entier lui avait', 'été *donné.'], 'src': "Jâmi' at-Tirmidhî 2346"}, {'kind': 'c', 'obj': 'globe', 'anim': 'pop', 'lines': ['TU AS PEUT-ÊTRE DÉJÀ…', 'LE MONDE *ENTIER.']}, {'kind': 'c', 'obj': 'ciel', 'anim': 'rise', 'lines': ['DIS SIMPLEMENT\xa0:', '*AL-HAMDOULILLAH.']}]
+SOURCES = "Jâmi' at-Tirmidhî 2346<br><span style='font-size:42px;opacity:.8'>rapporté par 'Ubaydullâh ibn Mihsan · hasan</span>"
+THUMB = {'obj': 'globe', 'l1': 'TU AS DÉJÀ', 'l2': 'LE MONDE ENTIER', 'l3': 'ET TU NE LE VOIS PAS'}

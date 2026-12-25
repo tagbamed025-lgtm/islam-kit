@@ -1,0 +1,7 @@
+ID = 'RAP-12-parents'
+TAG = '12'
+TITLE = 'Un seul mot peut blesser tes parents – Rappel'
+VOICE = "Un seul mot peut blesser un parent. Allah dit dans le Coran : « si l'un d'eux ou tous deux doivent atteindre la vieillesse auprès de toi, alors ne leur dis point : “Fi !” Et ne les brusque pas, mais adresse-leur des paroles affectueuses. » Même pas un soupir d'agacement. Aujourd'hui, appelle-les. Dis-leur une parole douce."
+SCENES = [{'kind': 'c', 'obj': 'canne', 'anim': 'drop', 'lines': ['UN SEUL *MOT', 'PEUT *BLESSER', 'UN PARENT.']}, {'kind': 'q', 'chip': 'CORAN · 17:23', 'ar': 'إِمَّا يَبْلُغَنَّ عِندَكَ ٱلْكِبَرَ<br>أَحَدُهُمَآ أَوْ كِلَاهُمَا', 'lines': ['~Allah dit dans le Coran\xa0:', "«\xa0…si|si l'un d'eux ou tous deux", 'doivent atteindre', 'la *vieillesse', 'auprès de toi,'], 'quran': True}, {'kind': 'q', 'chip': 'CORAN · 17:23', 'ar': 'فَلَا تَقُل لَّهُمَآ أُفٍّ<br>وَلَا تَنْهَرْهُمَا<br>وَقُل لَّهُمَا قَوْلًا كَرِيمًا', 'lines': ['alors ne leur dis point\xa0:', '*“Fi\xa0!” Et ne les', '*brusque pas, mais', 'adresse-leur des paroles', '*affectueuses.\xa0»'], 'src': 'Coran · Al-Isrâ 17:23<br>trad. Hamidullah', 'quran': True}, {'kind': 'c', 'obj': 'canne', 'anim': 'rise', 'lines': ['MÊME PAS UN *SOUPIR', "D'AGACEMENT."]}, {'kind': 'c', 'obj': 'tel', 'anim': 'pop', 'lines': ["AUJOURD'HUI,", '*APPELLE-LES.', 'DIS-LEUR UNE', 'PAROLE *DOUCE.']}]
+SOURCES = "Coran, Al-Isrâ 17:23<br><span style='font-size:42px;opacity:.8'>traduction Hamidullah</span>"
+THUMB = {'obj': 'canne', 'l1': 'UN SEUL MOT', 'l2': 'PEUT LES BLESSER', 'l3': 'TES PARENTS'}

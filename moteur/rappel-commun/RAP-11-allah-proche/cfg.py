@@ -1,0 +1,7 @@
+ID = 'RAP-11-allah-proche'
+TAG = '11'
+TITLE = "Tu crois que personne ne t'entend ? – Rappel"
+VOICE = "Tu as l'impression que personne ne t'entend ? Allah dit dans le Coran : « Et quand Mes serviteurs t'interrogent sur Moi, alors Je suis tout proche : Je réponds à l'appel de celui qui M'invoque quand il M'invoque. » Pas besoin d'intermédiaire. Pas besoin de crier. Il est tout proche… parle-Lui."
+SCENES = [{'kind': 'c', 'obj': 'ciel', 'anim': 'rise', 'lines': ["TU AS L'IMPRESSION", 'QUE *PERSONNE', "NE *T'ENTEND\xa0?"]}, {'kind': 'q', 'chip': 'CORAN · 2:186', 'ar': 'وَإِذَا سَأَلَكَ عِبَادِى عَنِّى<br>فَإِنِّى قَرِيبٌ', 'lines': ['~Allah dit dans le Coran\xa0:', '«\xa0Et quand Mes serviteurs', "t'interrogent sur Moi,", 'alors Je suis', 'tout *proche\xa0:'], 'quran': True}, {'kind': 'q', 'chip': 'CORAN · 2:186', 'ar': 'أُجِيبُ دَعْوَةَ ٱلدَّاعِ<br>إِذَا دَعَانِ', 'lines': ["Je réponds à *l'appel", "de celui qui *M'invoque", "quand il M'invoque.\xa0»"], 'src': 'Coran · Al-Baqara 2:186<br>trad. Hamidullah', 'quran': True}, {'kind': 'c', 'obj': 'chapelet', 'anim': 'drop', 'lines': ['PAS BESOIN', "D'INTERMÉDIAIRE.", 'PAS BESOIN', 'DE CRIER.']}, {'kind': 'c', 'obj': 'mains', 'anim': 'rise', 'lines': ['IL EST TOUT *PROCHE…', '*PARLE-LUI.']}]
+SOURCES = "Coran, Al-Baqara 2:186<br><span style='font-size:42px;opacity:.8'>traduction Hamidullah</span>"
+THUMB = {'obj': 'ciel', 'l1': 'IL EST', 'l2': 'TOUT PROCHE', 'l3': 'PARLE-LUI'}

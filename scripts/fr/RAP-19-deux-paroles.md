@@ -1,7 +1,7 @@
 # RAP-19-deux-paroles — Deux paroles légères… lourdes dans la balance
 Statut : script proposé le 25/12/2026 — en attente de lecture de Mo.
 Format : #RAPPEL · 9:16 · cible 35–40 s (~58 mots dits, « ﷺ » prononcé en entier)
-**Source :** Sahîh al-Bukhârî 6406 (Abû Hurayra) — vérifiée le 25/12/2026 (sunnah.com).
+**Source :** Sahîh al-Bukhârî 7563 (Abû Hurayra) — vérifiée le 25/12/2026 (sunnah.com).
 **Titre :** Deux paroles légères… lourdes dans la balance – Rappel
 
 ## Voix off (texte envoyé à ElevenLabs, rien d'autre)

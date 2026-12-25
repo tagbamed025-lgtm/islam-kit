@@ -1,0 +1,377 @@
+{
+ "ID": "RAP-18-monde-entier",
+ "TAG": "18",
+ "DUR": 30.53,
+ "END1": 25.13,
+ "END2": 27.73,
+ "VOICE_END": 25.13,
+ "S": [
+  {
+   "kind": "c",
+   "obj": "porte",
+   "anim": "door",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "CE",
+       0.4,
+       false
+      ],
+      [
+       "MATIN,",
+       0.56,
+       false
+      ],
+      [
+       "TU",
+       0.76,
+       false
+      ],
+      [
+       "T'ES",
+       1.89,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "RÉVEILLÉ",
+       2.03,
+       false
+      ],
+      [
+       "EN",
+       2.29,
+       false
+      ],
+      [
+       "SÉCURITÉ",
+       2.43,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "CHEZ",
+       2.83,
+       false
+      ],
+      [
+       "TOI ?",
+       3.11,
+       false
+      ]
+     ]
+    }
+   ],
+   "t0": 0.2,
+   "last": 3.11,
+   "t1": 4.33
+  },
+  {
+   "kind": "c",
+   "obj": "pain",
+   "anim": "drop",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "EN",
+       4.48,
+       false
+      ],
+      [
+       "BONNE",
+       4.59,
+       false
+      ],
+      [
+       "SANTÉ ?",
+       4.75,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "AVEC",
+       6.45,
+       false
+      ],
+      [
+       "DE",
+       6.61,
+       false
+      ],
+      [
+       "QUOI",
+       6.75,
+       false
+      ],
+      [
+       "MANGER",
+       6.91,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "AUJOURD'HUI ?",
+       7.13,
+       false
+      ]
+     ]
+    }
+   ],
+   "t0": 4.33,
+   "last": 7.13,
+   "t1": 8.74
+  },
+  {
+   "kind": "q",
+   "chip": "HADITH",
+   "ar": "مَنْ أَصْبَحَ مِنْكُمْ<br>آمِنًا فِي سِرْبِهِ مُعَافًى<br>فِي جَسَدِهِ عِنْدَهُ قُوتُ<br>يَوْمِهِ فَكَأَنَّمَا حِيزَتْ لَهُ الدُّنْيَا",
+   "src": "Jâmi' at-Tirmidhî 2346",
+   "lines": [
+    {
+     "small": true,
+     "w": [
+      [
+       "Le",
+       8.89,
+       false
+      ],
+      [
+       "Prophète",
+       8.99,
+       false
+      ],
+      [
+       "ﷺ",
+       9.57,
+       false
+      ],
+      [
+       "a",
+       10.91,
+       false
+      ],
+      [
+       "dit",
+       11.43,
+       false
+      ],
+      [
+       "que",
+       11.53,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "celui",
+       11.65,
+       false
+      ],
+      [
+       "qui",
+       11.87,
+       false
+      ],
+      [
+       "se",
+       12.07,
+       false
+      ],
+      [
+       "réveille",
+       12.23,
+       false
+      ],
+      [
+       "ainsi,",
+       12.51,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "c'est",
+       13.67,
+       false
+      ],
+      [
+       "comme",
+       13.77,
+       false
+      ],
+      [
+       "si",
+       13.89,
+       false
+      ],
+      [
+       "le",
+       14.05,
+       false
+      ],
+      [
+       "monde",
+       14.19,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "entier",
+       14.37,
+       true
+      ],
+      [
+       "lui",
+       14.75,
+       false
+      ],
+      [
+       "avait",
+       15.27,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "été",
+       15.45,
+       false
+      ],
+      [
+       "donné.",
+       15.69,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 8.74,
+   "last": 15.69,
+   "t1": 17.28
+  },
+  {
+   "kind": "c",
+   "obj": "globe",
+   "anim": "pop",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "TU",
+       17.43,
+       false
+      ],
+      [
+       "AS",
+       17.55,
+       false
+      ],
+      [
+       "PEUT-ÊTRE",
+       17.63,
+       false
+      ],
+      [
+       "DÉJÀ…",
+       17.97,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "LE",
+       18.31,
+       false
+      ],
+      [
+       "MONDE",
+       19.81,
+       false
+      ],
+      [
+       "ENTIER.",
+       20.01,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 17.28,
+   "last": 20.01,
+   "t1": 21.52
+  },
+  {
+   "kind": "c",
+   "obj": "ciel",
+   "anim": "rise",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "DIS",
+       21.67,
+       false
+      ],
+      [
+       "SIMPLEMENT :",
+       21.79,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "AL-HAMDOULILLAH.",
+       23.09,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 21.52,
+   "last": 23.09,
+   "t1": 25.13
+  }
+ ],
+ "SOURCES": "Jâmi' at-Tirmidhî 2346<br><span style='font-size:42px;opacity:.8'>rapporté par 'Ubaydullâh ibn Mihsan · hasan</span>"
+}

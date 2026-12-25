@@ -1,0 +1,481 @@
+{
+ "ID": "RAP-14-bien-cache",
+ "TAG": "14",
+ "DUR": 27.14,
+ "END1": 21.74,
+ "END2": 24.34,
+ "VOICE_END": 21.74,
+ "S": [
+  {
+   "kind": "c",
+   "obj": "cle",
+   "anim": "drop",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "TU",
+       0.45,
+       false
+      ],
+      [
+       "AS",
+       0.56,
+       false
+      ],
+      [
+       "PERDU",
+       0.66,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "QUELQUE",
+       0.92,
+       false
+      ],
+      [
+       "CHOSE",
+       1.1,
+       false
+      ],
+      [
+       "QUE",
+       1.42,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "TU",
+       1.56,
+       false
+      ],
+      [
+       "VOULAIS",
+       1.68,
+       false
+      ],
+      [
+       "VRAIMENT ?",
+       1.94,
+       false
+      ]
+     ]
+    }
+   ],
+   "t0": 0.2,
+   "last": 1.94,
+   "t1": 2.95
+  },
+  {
+   "kind": "q",
+   "chip": "CORAN · 2:216",
+   "ar": "وَعَسَىٰٓ أَن تَكْرَهُوا۟ شَيْـًٔا<br>وَهُوَ خَيْرٌ لَّكُمْ",
+   "quran": true,
+   "lines": [
+    {
+     "small": true,
+     "w": [
+      [
+       "Allah",
+       3.1,
+       false
+      ],
+      [
+       "dit",
+       3.26,
+       false
+      ],
+      [
+       "dans",
+       3.46,
+       false
+      ],
+      [
+       "le",
+       3.6,
+       false
+      ],
+      [
+       "Coran :",
+       3.72,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "« …il",
+       5.01,
+       false
+      ],
+      [
+       "se",
+       5.11,
+       false
+      ],
+      [
+       "peut",
+       5.27,
+       false
+      ],
+      [
+       "que",
+       5.41,
+       false
+      ],
+      [
+       "vous",
+       5.53,
+       false
+      ],
+      [
+       "ayez",
+       5.69,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "de",
+       5.91,
+       false
+      ],
+      [
+       "l'aversion",
+       6.13,
+       true
+      ],
+      [
+       "pour",
+       6.41,
+       false
+      ],
+      [
+       "une",
+       6.65,
+       false
+      ],
+      [
+       "chose",
+       6.79,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "alors",
+       7.67,
+       false
+      ],
+      [
+       "qu'elle",
+       7.83,
+       false
+      ],
+      [
+       "vous",
+       8.01,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "est",
+       8.17,
+       false
+      ],
+      [
+       "un",
+       8.33,
+       false
+      ],
+      [
+       "bien.",
+       8.43,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 2.95,
+   "last": 8.43,
+   "t1": 9.21
+  },
+  {
+   "kind": "q",
+   "chip": "CORAN · 2:216",
+   "ar": "وَعَسَىٰٓ أَن تُحِبُّوا۟ شَيْـًٔا<br>وَهُوَ شَرٌّ لَّكُمْ",
+   "quran": true,
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "Et",
+       9.36,
+       false
+      ],
+      [
+       "il",
+       9.45,
+       false
+      ],
+      [
+       "se",
+       9.55,
+       false
+      ],
+      [
+       "peut",
+       9.69,
+       false
+      ],
+      [
+       "que",
+       9.83,
+       false
+      ],
+      [
+       "vous",
+       9.97,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "aimiez",
+       10.15,
+       true
+      ],
+      [
+       "une",
+       10.37,
+       false
+      ],
+      [
+       "chose",
+       10.53,
+       false
+      ],
+      [
+       "alors",
+       11.52,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "qu'elle",
+       11.65,
+       false
+      ],
+      [
+       "vous",
+       11.83,
+       false
+      ],
+      [
+       "est",
+       11.97,
+       false
+      ],
+      [
+       "mauvaise.",
+       12.11,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 9.21,
+   "last": 12.11,
+   "t1": 13.17
+  },
+  {
+   "kind": "q",
+   "chip": "CORAN · 2:216",
+   "ar": "وَٱللَّهُ يَعْلَمُ<br>وَأَنتُمْ لَا تَعْلَمُونَ",
+   "src": "Coran · Al-Baqara 2:216<br>trad. Hamidullah",
+   "quran": true,
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "Allah",
+       13.32,
+       true
+      ],
+      [
+       "sait,",
+       13.55,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "tandis",
+       14.37,
+       false
+      ],
+      [
+       "que",
+       14.53,
+       false
+      ],
+      [
+       "vous,",
+       14.65,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "vous",
+       15.41,
+       false
+      ],
+      [
+       "ne",
+       15.47,
+       false
+      ],
+      [
+       "savez",
+       15.63,
+       false
+      ],
+      [
+       "pas. »",
+       15.87,
+       false
+      ]
+     ]
+    }
+   ],
+   "t0": 13.17,
+   "last": 15.87,
+   "t1": 16.69
+  },
+  {
+   "kind": "c",
+   "obj": "porte",
+   "anim": "door",
+   "glow": "SAIT",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "CE",
+       16.84,
+       false
+      ],
+      [
+       "QUE",
+       16.98,
+       false
+      ],
+      [
+       "TU",
+       17.1,
+       false
+      ],
+      [
+       "NE",
+       17.2,
+       false
+      ],
+      [
+       "COMPRENDS",
+       17.3,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "PAS",
+       17.66,
+       false
+      ],
+      [
+       "AUJOURD'HUI…",
+       17.8,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "ALLAH",
+       19.58,
+       false
+      ],
+      [
+       "LE",
+       19.8,
+       false
+      ],
+      [
+       "SAIT",
+       20.02,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "DÉJÀ.",
+       20.16,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 16.69,
+   "last": 20.16,
+   "t1": 21.74
+  }
+ ],
+ "SOURCES": "Coran, Al-Baqara 2:216 (extrait)<br><span style='font-size:42px;opacity:.8'>traduction Hamidullah</span>"
+}

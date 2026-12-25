@@ -1,0 +1,7 @@
+ID = 'RAP-13-mere'
+TAG = '13'
+TITLE = '« Ta mère… puis ta mère… puis ta mère » – Rappel'
+VOICE = "Un homme a demandé au Prophète que la paix et le salut d'Allah soient sur lui qui méritait le plus sa bonne compagnie. Il a répondu : « Ta mère. » Et ensuite ? « Ta mère. » Et ensuite ? « Ta mère. » Et ensuite ? « Ton père. » Trois fois, la mère. Elle t'a porté, nourri, veillé. Quand lui as-tu dit merci pour la dernière fois ?"
+SCENES = [{'kind': 'c', 'obj': 'the', 'anim': 'drop', 'lines': ['UN HOMME A DEMANDÉ', 'AU PROPHÈTE ﷺ|paix', 'QUI MÉRITAIT LE PLUS', 'SA BONNE *COMPAGNIE.']}, {'kind': 'q', 'chip': 'HADITH', 'ar': 'مَنْ أَحَقُّ بِحُسْنِ صَحَابَتِي<br>قَالَ أُمُّكَ', 'lines': ['~Il a répondu\xa0:', '«\xa0Ta *mère.\xa0»', 'Et ensuite\xa0?', '«\xa0Ta *mère.\xa0»']}, {'kind': 'q', 'chip': 'HADITH', 'ar': 'قَالَ ثُمَّ مَنْ<br>قَالَ ثُمَّ أَبُوكَ', 'lines': ['Et ensuite\xa0?', '«\xa0Ta *mère.\xa0»', 'Et ensuite\xa0?', '«\xa0Ton *père.\xa0»'], 'src': 'Sahîh al-Bukhârî 5971'}, {'kind': 'c', 'obj': 'berceau', 'anim': 'rise', 'lines': ['TROIS FOIS, LA *MÈRE.', "ELLE T'A PORTÉ,", 'NOURRI, *VEILLÉ.']}, {'kind': 'c', 'obj': 'tel', 'anim': 'pop', 'lines': ['QUAND LUI AS-TU', 'DIT *MERCI', 'POUR LA DERNIÈRE FOIS\xa0?']}]
+SOURCES = "Sahîh al-Bukhârî 5971<br><span style='font-size:42px;opacity:.8'>rapporté par Abû Hurayra</span>"
+THUMB = {'obj': 'berceau', 'l1': 'TA MÈRE', 'l2': 'PUIS TA MÈRE', 'l3': 'PUIS TA MÈRE'}

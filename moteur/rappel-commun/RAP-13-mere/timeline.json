@@ -1,0 +1,397 @@
+{
+ "ID": "RAP-13-mere",
+ "TAG": "13",
+ "DUR": 35.01,
+ "END1": 29.61,
+ "END2": 32.21,
+ "VOICE_END": 29.61,
+ "S": [
+  {
+   "kind": "c",
+   "obj": "the",
+   "anim": "drop",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "UN",
+       0.42,
+       false
+      ],
+      [
+       "HOMME",
+       0.58,
+       false
+      ],
+      [
+       "A",
+       0.7,
+       false
+      ],
+      [
+       "DEMANDÉ",
+       0.78,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "AU",
+       1.04,
+       false
+      ],
+      [
+       "PROPHÈTE",
+       1.16,
+       false
+      ],
+      [
+       "ﷺ",
+       1.76,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "QUI",
+       3.6,
+       false
+      ],
+      [
+       "MÉRITAIT",
+       3.78,
+       false
+      ],
+      [
+       "LE",
+       4.1,
+       false
+      ],
+      [
+       "PLUS",
+       4.2,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "SA",
+       4.38,
+       false
+      ],
+      [
+       "BONNE",
+       4.62,
+       false
+      ],
+      [
+       "COMPAGNIE.",
+       4.74,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 0.2,
+   "last": 4.74,
+   "t1": 5.84
+  },
+  {
+   "kind": "q",
+   "chip": "HADITH",
+   "ar": "مَنْ أَحَقُّ بِحُسْنِ صَحَابَتِي<br>قَالَ أُمُّكَ",
+   "lines": [
+    {
+     "small": true,
+     "w": [
+      [
+       "Il",
+       5.99,
+       false
+      ],
+      [
+       "a",
+       6.08,
+       false
+      ],
+      [
+       "répondu :",
+       6.18,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "« Ta",
+       7.71,
+       false
+      ],
+      [
+       "mère. »",
+       7.82,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "Et",
+       8.98,
+       false
+      ],
+      [
+       "ensuite ?",
+       9.08,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "« Ta",
+       9.36,
+       false
+      ],
+      [
+       "mère. »",
+       11.66,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 5.84,
+   "last": 11.66,
+   "t1": 12.93
+  },
+  {
+   "kind": "q",
+   "chip": "HADITH",
+   "ar": "قَالَ ثُمَّ مَنْ<br>قَالَ ثُمَّ أَبُوكَ",
+   "src": "Sahîh al-Bukhârî 5971",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "Et",
+       13.08,
+       false
+      ],
+      [
+       "ensuite ?",
+       13.18,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "« Ta",
+       13.54,
+       false
+      ],
+      [
+       "mère. »",
+       15.94,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "Et",
+       17.54,
+       false
+      ],
+      [
+       "ensuite ?",
+       17.56,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "« Ton",
+       18.0,
+       false
+      ],
+      [
+       "père. »",
+       20.08,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 12.93,
+   "last": 20.08,
+   "t1": 21.39
+  },
+  {
+   "kind": "c",
+   "obj": "berceau",
+   "anim": "rise",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "TROIS",
+       21.54,
+       false
+      ],
+      [
+       "FOIS,",
+       21.8,
+       false
+      ],
+      [
+       "LA",
+       21.92,
+       false
+      ],
+      [
+       "MÈRE.",
+       22.08,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "ELLE",
+       23.15,
+       false
+      ],
+      [
+       "T'A",
+       23.26,
+       false
+      ],
+      [
+       "PORTÉ,",
+       23.38,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "NOURRI,",
+       24.28,
+       false
+      ],
+      [
+       "VEILLÉ.",
+       25.06,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 21.39,
+   "last": 25.06,
+   "t1": 26.39
+  },
+  {
+   "kind": "c",
+   "obj": "tel",
+   "anim": "pop",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "QUAND",
+       26.54,
+       false
+      ],
+      [
+       "LUI",
+       26.65,
+       false
+      ],
+      [
+       "AS-TU",
+       26.91,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "DIT",
+       27.03,
+       false
+      ],
+      [
+       "MERCI",
+       27.13,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "POUR",
+       27.35,
+       false
+      ],
+      [
+       "LA",
+       27.71,
+       false
+      ],
+      [
+       "DERNIÈRE",
+       27.81,
+       false
+      ],
+      [
+       "FOIS ?",
+       28.01,
+       false
+      ]
+     ]
+    }
+   ],
+   "t0": 26.39,
+   "last": 28.01,
+   "t1": 29.61
+  }
+ ],
+ "SOURCES": "Sahîh al-Bukhârî 5971<br><span style='font-size:42px;opacity:.8'>rapporté par Abû Hurayra</span>"
+}

@@ -1,0 +1,412 @@
+{
+ "ID": "RAP-08-petites-actions",
+ "TAG": "08",
+ "DUR": 27.37,
+ "END1": 21.97,
+ "END2": 24.57,
+ "VOICE_END": 21.97,
+ "S": [
+  {
+   "kind": "c",
+   "obj": "goutte",
+   "anim": "drop",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "TU",
+       0.47,
+       false
+      ],
+      [
+       "PENSES",
+       0.58,
+       false
+      ],
+      [
+       "QUE",
+       0.82,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "TES",
+       0.9,
+       false
+      ],
+      [
+       "PETITES",
+       1.02,
+       true
+      ],
+      [
+       "ACTIONS",
+       1.28,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "NE",
+       1.54,
+       false
+      ],
+      [
+       "COMPTENT",
+       1.74,
+       false
+      ],
+      [
+       "PAS ?",
+       1.98,
+       false
+      ]
+     ]
+    }
+   ],
+   "t0": 0.2,
+   "last": 1.98,
+   "t1": 2.71
+  },
+  {
+   "kind": "q",
+   "chip": "HADITH",
+   "ar": "وَأَنَّ أَحَبَّ الأَعْمَالِ أَدْوَمُهَا<br>إِلَى اللَّهِ، وَإِنْ قَلَّ",
+   "src": "Sahîh al-Bukhârî 6464",
+   "lines": [
+    {
+     "small": true,
+     "w": [
+      [
+       "Le",
+       2.86,
+       false
+      ],
+      [
+       "Prophète",
+       2.96,
+       false
+      ],
+      [
+       "ﷺ",
+       3.46,
+       false
+      ],
+      [
+       "a",
+       5.42,
+       false
+      ],
+      [
+       "dit",
+       5.48,
+       false
+      ],
+      [
+       "que",
+       5.58,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "l'action",
+       5.7,
+       false
+      ],
+      [
+       "la",
+       5.94,
+       false
+      ],
+      [
+       "plus",
+       6.12,
+       false
+      ],
+      [
+       "aimée",
+       6.32,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "d'Allah",
+       6.54,
+       false
+      ],
+      [
+       "est",
+       6.86,
+       false
+      ],
+      [
+       "la",
+       7.36,
+       false
+      ],
+      [
+       "plus",
+       7.44,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "régulière,",
+       7.58,
+       true
+      ],
+      [
+       "même",
+       8.66,
+       false
+      ],
+      [
+       "si",
+       8.8,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "elle",
+       8.98,
+       false
+      ],
+      [
+       "est",
+       9.08,
+       false
+      ],
+      [
+       "petite.",
+       9.18,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 2.71,
+   "last": 9.18,
+   "t1": 10.3
+  },
+  {
+   "kind": "c",
+   "obj": "livre",
+   "anim": "drop",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "UNE",
+       10.45,
+       false
+      ],
+      [
+       "PAGE",
+       10.58,
+       false
+      ],
+      [
+       "DE",
+       10.8,
+       false
+      ],
+      [
+       "CORAN",
+       10.96,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "CHAQUE",
+       11.2,
+       false
+      ],
+      [
+       "JOUR.",
+       11.34,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "UNE",
+       12.54,
+       false
+      ],
+      [
+       "INVOCATION",
+       12.64,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "CHAQUE",
+       13.04,
+       false
+      ],
+      [
+       "MATIN.",
+       13.36,
+       false
+      ]
+     ]
+    }
+   ],
+   "t0": 10.3,
+   "last": 13.36,
+   "t1": 14.5
+  },
+  {
+   "kind": "c",
+   "obj": "bourse",
+   "anim": "pop",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "UNE",
+       14.65,
+       false
+      ],
+      [
+       "AUMÔNE,",
+       14.82,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "MÊME",
+       15.56,
+       false
+      ],
+      [
+       "MODESTE.",
+       15.74,
+       false
+      ]
+     ]
+    }
+   ],
+   "t0": 14.5,
+   "last": 15.74,
+   "t1": 17.2
+  },
+  {
+   "kind": "c",
+   "obj": "goutte",
+   "anim": "rise",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "CE",
+       17.35,
+       false
+      ],
+      [
+       "N'EST",
+       17.48,
+       false
+      ],
+      [
+       "PAS",
+       17.58,
+       false
+      ],
+      [
+       "LA",
+       17.7,
+       false
+      ],
+      [
+       "TAILLE",
+       17.8,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "QUI",
+       18.02,
+       false
+      ],
+      [
+       "COMPTE…",
+       18.18,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "C'EST",
+       19.81,
+       false
+      ],
+      [
+       "LA",
+       19.95,
+       false
+      ],
+      [
+       "CONSTANCE.",
+       20.05,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 17.2,
+   "last": 20.05,
+   "t1": 21.97
+  }
+ ],
+ "SOURCES": "Sahîh al-Bukhârî 6464<br><span style='font-size:42px;opacity:.8'>rapporté par 'Â'icha</span>"
+}

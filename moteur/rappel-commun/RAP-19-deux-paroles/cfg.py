@@ -1,0 +1,7 @@
+ID = 'RAP-19-deux-paroles'
+TAG = '19'
+TITLE = 'Deux paroles légères… lourdes dans la balance – Rappel'
+VOICE = "Deux paroles. Quelques secondes. Le Prophète que la paix et le salut d'Allah soient sur lui a dit qu'il y a deux paroles légères sur la langue, lourdes dans la balance, et aimées du Tout-Miséricordieux : « Soubhân Allâh wa bi hamdih. Soubhân Allâh al-'Azîm. » Dans la file d'attente, dans les embouteillages, avant de dormir… Dis-les maintenant."
+SCENES = [{'kind': 'c', 'obj': 'plume', 'anim': 'float', 'lines': ['DEUX *PAROLES.', 'QUELQUES SECONDES.']}, {'kind': 'q', 'chip': 'HADITH', 'ar': 'كَلِمَتَانِ حَبِيبَتَانِ<br>إِلَى الرَّحْمَنِ،<br>خَفِيفَتَانِ عَلَى اللِّسَانِ،<br>ثَقِيلَتَانِ فِي الْمِيزَانِ', 'lines': ["~Le Prophète ﷺ|paix a|a dit qu'il y a", 'deux paroles *légères', 'sur la langue, *lourdes', 'dans la balance, et aimées', 'du Tout-Miséricordieux\xa0:']}, {'kind': 'q', 'chip': 'HADITH', 'ar': 'سُبْحَانَ اللَّهِ وَبِحَمْدِهِ،<br>سُبْحَانَ اللَّهِ الْعَظِيمِ', 'lines': ['*«\xa0Soubhân *Allâh', '*wa *bi *hamdih.', '*Soubhân *Allâh', "*al-'Azîm.\xa0»"], 'src': 'Sahîh al-Bukhârî 7563'}, {'kind': 'c', 'obj': 'balance', 'anim': 'pop', 'lines': ["DANS LA FILE D'ATTENTE,", 'DANS LES EMBOUTEILLAGES,', 'AVANT DE DORMIR…']}, {'kind': 'c', 'obj': 'chapelet', 'anim': 'drop', 'lines': ['*DIS-LES', 'MAINTENANT.']}]
+SOURCES = "Sahîh al-Bukhârî 7563<br><span style='font-size:42px;opacity:.8'>rapporté par Abû Hurayra</span>"
+THUMB = {'obj': 'balance', 'l1': 'DEUX PAROLES', 'l2': 'LÉGÈRES', 'l3': 'LOURDES DANS LA BALANCE'}

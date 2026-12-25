@@ -76,14 +76,23 @@ for i in range(len(toks)-1):
     lo, hi = T[i], T[i+1]
     cand = [(b-a, a, b) for a, b in sil if a >= lo - .05 and b <= hi + .05]
     if cand: d, a, b = max(cand); c = (a+b)/2
-    else: d, c = 0.0, hi - .03
+    else:                       # pas de silence net : point le plus calme à ±0,3 s ; jamais de coupe dans un mot
+        a0, b0 = max(int((hi-.3)*100), 0), min(int((hi+.3)*100), n); q = a0 + int(np.argmin(rms[a0:b0])); d, c = 0.0, (q+.5)*.01
+        if db[q] > -38: print('  pas de pause ajoutée (parole continue) après', t); continue
     add = MIN[kind] - d
     if add > .005: INS.append((c, round(add, 3), kind, t))
 def N(t): return OFF + t + sum(a for p, a, *_ in INS if p < t)
+# raccords sans clic (25/12/2026) : fondu de 12 ms de part et d'autre de chaque silence inséré
+def fade(seg, a_in, a_out):
+    seg = seg.copy(); m = min(int(.012*sr), len(seg)//2)
+    if m > 0:
+        if a_in: seg[:m] *= np.linspace(0, 1, m)
+        if a_out: seg[-m:] *= np.linspace(1, 0, m)
+    return seg
 parts, last = [], 0
 for p, a, *_ in INS:
-    k = int(p*sr); parts += [x[last:k], np.zeros(int(round(a*sr)))]; last = k
-parts.append(x[last:int((VEND + .05)*sr)])
+    k = int(p*sr); parts += [fade(x[last:k], True, True), np.zeros(int(round(a*sr)))]; last = k
+parts.append(fade(x[last:int((VEND + .05)*sr)], True, True))
 v = np.concatenate([np.zeros(int(OFF*sr))] + parts + [np.zeros(int(TAIL*sr))])
 sf.write(W + '/voix_p.wav', v, sr)
 VOICE_END = len(v)/sr

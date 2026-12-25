@@ -1,0 +1,507 @@
+{
+ "ID": "RAP-17-premier-choc",
+ "TAG": "17",
+ "DUR": 34.32,
+ "END1": 28.92,
+ "END2": 31.520000000000003,
+ "VOICE_END": 28.92,
+ "S": [
+  {
+   "kind": "c",
+   "obj": "pierre",
+   "anim": "rise",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "LE",
+       0.5,
+       false
+      ],
+      [
+       "PROPHÈTE",
+       0.6,
+       false
+      ],
+      [
+       "ﷺ",
+       1.2,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "PASSA",
+       3.08,
+       false
+      ],
+      [
+       "PRÈS",
+       3.16,
+       false
+      ],
+      [
+       "D'UNE",
+       3.38,
+       false
+      ],
+      [
+       "FEMME",
+       3.58,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "QUI",
+       3.78,
+       false
+      ],
+      [
+       "PLEURAIT",
+       3.96,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "SUR",
+       4.26,
+       false
+      ],
+      [
+       "UNE",
+       4.42,
+       false
+      ],
+      [
+       "TOMBE.",
+       4.56,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 0.2,
+   "last": 4.56,
+   "t1": 6.04
+  },
+  {
+   "kind": "q",
+   "chip": "HADITH",
+   "ar": "اتَّقِي اللَّهَ وَاصْبِرِي",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "Il",
+       6.19,
+       false
+      ],
+      [
+       "lui",
+       6.3,
+       false
+      ],
+      [
+       "dit",
+       6.42,
+       false
+      ],
+      [
+       "de",
+       6.54,
+       false
+      ],
+      [
+       "craindre",
+       6.7,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "Allah",
+       7.06,
+       true
+      ],
+      [
+       "et",
+       7.16,
+       false
+      ],
+      [
+       "de",
+       7.64,
+       false
+      ],
+      [
+       "patienter.",
+       7.78,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 6.04,
+   "last": 7.78,
+   "t1": 9.82
+  },
+  {
+   "kind": "q",
+   "chip": "HADITH",
+   "ar": "فَإِنَّكَ لَمْ تُصَبْ بِمُصِيبَتِي،<br>وَلَمْ تَعْرِفْهُ",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "Ne",
+       9.97,
+       false
+      ],
+      [
+       "le",
+       10.08,
+       false
+      ],
+      [
+       "reconnaissant",
+       10.18,
+       false
+      ],
+      [
+       "pas,",
+       10.62,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "elle",
+       11.4,
+       false
+      ],
+      [
+       "lui",
+       11.52,
+       false
+      ],
+      [
+       "répondit",
+       11.64,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "qu'il",
+       12.06,
+       false
+      ],
+      [
+       "n'avait",
+       12.2,
+       false
+      ],
+      [
+       "pas",
+       12.36,
+       false
+      ],
+      [
+       "connu",
+       12.56,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "son",
+       12.82,
+       false
+      ],
+      [
+       "malheur.",
+       12.96,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 9.82,
+   "last": 12.96,
+   "t1": 14.66
+  },
+  {
+   "kind": "c",
+   "obj": "porte",
+   "anim": "door",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "PLUS",
+       14.81,
+       false
+      ],
+      [
+       "TARD,",
+       14.94,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "ELLE",
+       15.67,
+       false
+      ],
+      [
+       "VINT",
+       15.82,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "S'EXCUSER.",
+       15.94,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 14.66,
+   "last": 15.94,
+   "t1": 17.72
+  },
+  {
+   "kind": "q",
+   "chip": "HADITH",
+   "ar": "إِنَّمَا الصَّبْرُ عِنْدَ<br>الصَّدْمَةِ الأُولَى",
+   "src": "Sahîh al-Bukhârî 1283",
+   "lines": [
+    {
+     "small": true,
+     "w": [
+      [
+       "Il",
+       17.87,
+       false
+      ],
+      [
+       "lui",
+       18.0,
+       false
+      ],
+      [
+       "dit :",
+       18.12,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "« La",
+       19.46,
+       false
+      ],
+      [
+       "patience,",
+       19.54,
+       true
+      ],
+      [
+       "c'est",
+       20.61,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "au",
+       20.78,
+       false
+      ],
+      [
+       "premier",
+       20.92,
+       true
+      ],
+      [
+       "choc. »",
+       21.18,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 17.72,
+   "last": 21.18,
+   "t1": 22.53
+  },
+  {
+   "kind": "c",
+   "obj": "sablier",
+   "anim": "drop",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "LA",
+       22.68,
+       false
+      ],
+      [
+       "VRAIE",
+       22.8,
+       false
+      ],
+      [
+       "PATIENCE",
+       22.96,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "NE",
+       23.28,
+       false
+      ],
+      [
+       "VIENT",
+       23.5,
+       false
+      ],
+      [
+       "PAS",
+       23.62,
+       false
+      ],
+      [
+       "APRÈS…",
+       23.82,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 22.53,
+   "last": 23.82,
+   "t1": 25.3
+  },
+  {
+   "kind": "c",
+   "obj": "verre",
+   "anim": "drop",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "ELLE",
+       25.45,
+       false
+      ],
+      [
+       "COMMENCE",
+       25.56,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "AU",
+       25.82,
+       false
+      ],
+      [
+       "MOMENT",
+       26.02,
+       true
+      ],
+      [
+       "MÊME",
+       26.2,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "OÙ",
+       26.54,
+       false
+      ],
+      [
+       "ÇA",
+       27.08,
+       false
+      ],
+      [
+       "FAIT",
+       27.22,
+       false
+      ],
+      [
+       "MAL.",
+       27.38,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 25.3,
+   "last": 27.38,
+   "t1": 28.92
+  }
+ ],
+ "SOURCES": "Sahîh al-Bukhârî 1283<br><span style='font-size:42px;opacity:.8'>rapporté par Anas ibn Mâlik</span>"
+}

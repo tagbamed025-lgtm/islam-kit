@@ -1,0 +1,7 @@
+ID = 'RAP-06-deux-graces'
+TAG = '06'
+TITLE = 'Deux bienfaits que tu as peut-être en ce moment… sans les voir – Rappel'
+VOICE = "Il y a deux bienfaits que tu possèdes peut-être en ce moment même… sans les voir. Le Prophète que la paix et le salut d'Allah soient sur lui a dit : « Deux bienfaits dont beaucoup de gens sont lésés : la santé et le temps libre. » La santé, on la remarque quand elle s'en va. Le temps libre, on le perd sans compter. Aujourd'hui, tu as les deux ? Alors ne les laisse pas filer."
+SCENES = [{'kind': 'c', 'obj': 'sablier2', 'anim': 'drop', 'lines': ['IL Y A DEUX *BIENFAITS', 'QUE TU POSSÈDES PEUT-ÊTRE', 'EN CE MOMENT MÊME…', '*SANS *LES *VOIR.']}, {'kind': 'q', 'chip': 'HADITH', 'ar': 'نِعْمَتَانِ مَغْبُونٌ فِيهِمَا<br>كَثِيرٌ مِنَ النَّاسِ،<br>الصِّحَّةُ وَالْفَرَاغُ', 'lines': ['~Le Prophète ﷺ|paix a|a dit\xa0:', '«\xa0Deux bienfaits dont', 'beaucoup de gens', 'sont *lésés\xa0: la *santé', 'et le *temps *libre.\xa0»'], 'src': 'Sahîh al-Bukhârî 6412'}, {'kind': 'c', 'obj': 'sablier', 'anim': 'pop', 'lines': ['LA *SANTÉ, ON LA REMARQUE', "QUAND ELLE S'EN VA.", 'LE *TEMPS *LIBRE,', 'ON LE PERD SANS COMPTER.']}, {'kind': 'c', 'obj': 'sablier2', 'anim': 'rise', 'lines': ["AUJOURD'HUI, TU AS", 'LES *DEUX\xa0?', 'ALORS NE LES LAISSE', 'PAS *FILER.']}]
+SOURCES = "Sahîh al-Bukhârî 6412<br><span style='font-size:42px;opacity:.8'>rapporté par Ibn 'Abbâs</span>"
+THUMB = {'obj': 'sablier2', 'l1': 'DEUX BIENFAITS', 'l2': 'QUE TU GASPILLES', 'l3': 'SANS LES VOIR'}

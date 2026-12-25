@@ -111,8 +111,8 @@ function fit(){
       $('g'+k).style.top=(1000-h/2-500)+'px';
     }else{const c=$('cm'+k);let f=76;c.style.fontSize=f+'px';
       const mw=()=>Math.max(...[...c.querySelectorAll('.ln')].map(l=>l.scrollWidth));
-      while(mw()>740&&f>44){f-=2;c.style.fontSize=f+'px';}
-      const a=$('ar'+k);if(a){let g=80;a.style.fontSize=g+'px';const sp=a.firstChild;sp.style.display='inline-block';while(sp.getBoundingClientRect().width>720&&g>40){g-=4;a.style.fontSize=g+'px';}}
+      while(mw()>690&&f>44){f-=2;c.style.fontSize=f+'px';}
+      const a=$('ar'+k);if(a){let g=80;a.style.fontSize=g+'px';const sp=a.firstChild;sp.style.display='inline-block';while(sp.getBoundingClientRect().width>640&&g>40){g-=4;a.style.fontSize=g+'px';}}
       const bb=$('b'+k);while(bb.scrollHeight>1000&&f>44){f-=2;c.style.fontSize=f+'px';}}
   });
 }

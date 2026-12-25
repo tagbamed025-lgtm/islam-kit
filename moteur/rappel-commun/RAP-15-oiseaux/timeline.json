@@ -1,0 +1,447 @@
+{
+ "ID": "RAP-15-oiseaux",
+ "TAG": "15",
+ "DUR": 31.91,
+ "END1": 26.51,
+ "END2": 29.110000000000003,
+ "VOICE_END": 26.51,
+ "S": [
+  {
+   "kind": "c",
+   "obj": "oiseau",
+   "anim": "float",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "REGARDE",
+       0.45,
+       false
+      ],
+      [
+       "LES",
+       0.76,
+       false
+      ],
+      [
+       "OISEAUX.",
+       0.92,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "ILS",
+       2.13,
+       false
+      ],
+      [
+       "PARTENT",
+       2.26,
+       false
+      ],
+      [
+       "LE",
+       2.56,
+       false
+      ],
+      [
+       "MATIN",
+       2.66,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "LE",
+       3.48,
+       false
+      ],
+      [
+       "VENTRE",
+       3.56,
+       false
+      ],
+      [
+       "VIDE…",
+       3.82,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 0.2,
+   "last": 3.82,
+   "t1": 4.71
+  },
+  {
+   "kind": "c",
+   "obj": "nid",
+   "anim": "drop",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "ET",
+       4.86,
+       false
+      ],
+      [
+       "REVIENNENT",
+       4.96,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "LE",
+       5.26,
+       false
+      ],
+      [
+       "SOIR",
+       5.44,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "RASSASIÉS.",
+       6.09,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 4.71,
+   "last": 6.09,
+   "t1": 8.05
+  },
+  {
+   "kind": "q",
+   "chip": "HADITH",
+   "ar": "لَوْ أَنَّكُمْ كُنْتُمْ تَوَكَّلُونَ<br>عَلَى اللَّهِ حَقَّ تَوَكُّلِهِ",
+   "lines": [
+    {
+     "small": true,
+     "w": [
+      [
+       "Le",
+       8.2,
+       false
+      ],
+      [
+       "Prophète",
+       8.32,
+       false
+      ],
+      [
+       "ﷺ",
+       8.88,
+       false
+      ],
+      [
+       "a",
+       11.08,
+       false
+      ],
+      [
+       "dit",
+       11.08,
+       false
+      ],
+      [
+       "que",
+       11.18,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "si",
+       11.3,
+       false
+      ],
+      [
+       "vous",
+       11.44,
+       false
+      ],
+      [
+       "placiez",
+       11.58,
+       false
+      ],
+      [
+       "votre",
+       11.96,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "confiance",
+       12.1,
+       true
+      ],
+      [
+       "en",
+       12.52,
+       false
+      ],
+      [
+       "Allah",
+       12.84,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "comme",
+       13.06,
+       false
+      ],
+      [
+       "il",
+       13.48,
+       false
+      ],
+      [
+       "se",
+       13.6,
+       false
+      ],
+      [
+       "doit,",
+       13.8,
+       false
+      ]
+     ]
+    }
+   ],
+   "t0": 8.05,
+   "last": 13.8,
+   "t1": 14.76
+  },
+  {
+   "kind": "q",
+   "chip": "HADITH",
+   "ar": "لَرُزِقْتُمْ كَمَا تُرْزَقُ الطَّيْرُ<br>تَغْدُو خِمَاصًا<br>وَتَرُوحُ بِطَانًا",
+   "src": "Jâmi' at-Tirmidhî 2344",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "Il",
+       14.91,
+       false
+      ],
+      [
+       "vous",
+       15.02,
+       false
+      ],
+      [
+       "nourrirait",
+       15.16,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "comme",
+       15.72,
+       false
+      ],
+      [
+       "Il",
+       16.3,
+       false
+      ],
+      [
+       "nourrit",
+       16.44,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "les",
+       16.62,
+       false
+      ],
+      [
+       "oiseaux.",
+       16.82,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 14.76,
+   "last": 16.82,
+   "t1": 18.42
+  },
+  {
+   "kind": "c",
+   "obj": "nid",
+   "anim": "pop",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "ILS",
+       18.57,
+       false
+      ],
+      [
+       "NE",
+       18.68,
+       false
+      ],
+      [
+       "RESTENT",
+       18.78,
+       false
+      ],
+      [
+       "PAS",
+       18.94,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "DANS",
+       19.18,
+       false
+      ],
+      [
+       "LE",
+       19.507,
+       false
+      ],
+      [
+       "NID :",
+       20.88,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "ILS",
+       20.88,
+       false
+      ],
+      [
+       "SORTENT.",
+       21.0,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 18.42,
+   "last": 21.0,
+   "t1": 22.31
+  },
+  {
+   "kind": "c",
+   "obj": "oiseau",
+   "anim": "float",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "FAIS",
+       22.46,
+       false
+      ],
+      [
+       "TA",
+       22.64,
+       false
+      ],
+      [
+       "PART…",
+       22.82,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "ET",
+       24.45,
+       false
+      ],
+      [
+       "REMETS-T'EN",
+       24.49,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "À",
+       24.89,
+       false
+      ],
+      [
+       "ALLAH.",
+       25.03,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 22.31,
+   "last": 25.03,
+   "t1": 26.51
+  }
+ ],
+ "SOURCES": "Jâmi' at-Tirmidhî 2344<br><span style='font-size:42px;opacity:.8'>rapporté par 'Umar · hasan sahîh</span>"
+}

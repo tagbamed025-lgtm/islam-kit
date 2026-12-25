@@ -1,0 +1,358 @@
+{
+ "ID": "RAP-10-priere-aube",
+ "TAG": "10",
+ "DUR": 26.55,
+ "END1": 21.15,
+ "END2": 23.75,
+ "VOICE_END": 21.15,
+ "S": [
+  {
+   "kind": "c",
+   "obj": "tapis2",
+   "anim": "drop",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "AVANT",
+       0.44,
+       false
+      ],
+      [
+       "MÊME",
+       0.58,
+       false
+      ],
+      [
+       "QUE",
+       0.78,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "LE",
+       0.94,
+       false
+      ],
+      [
+       "JOUR",
+       1.04,
+       false
+      ],
+      [
+       "COMMENCE,",
+       1.14,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "TU",
+       2.15,
+       false
+      ],
+      [
+       "PEUX",
+       2.25,
+       false
+      ],
+      [
+       "TE",
+       2.39,
+       false
+      ],
+      [
+       "PLACER",
+       2.51,
+       false
+      ],
+      [
+       "SOUS",
+       2.77,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "LA",
+       2.95,
+       false
+      ],
+      [
+       "PROTECTION",
+       3.09,
+       true
+      ],
+      [
+       "D'ALLAH.",
+       3.53,
+       false
+      ]
+     ]
+    }
+   ],
+   "t0": 0.2,
+   "last": 3.53,
+   "t1": 4.9
+  },
+  {
+   "kind": "q",
+   "chip": "HADITH",
+   "ar": "مَنْ صَلَّى الصُّبْحَ<br>فَهُوَ فِي ذِمَّةِ اللَّهِ",
+   "src": "Sahîh Muslim 657",
+   "lines": [
+    {
+     "small": true,
+     "w": [
+      [
+       "Le",
+       5.05,
+       false
+      ],
+      [
+       "Prophète",
+       5.15,
+       false
+      ],
+      [
+       "ﷺ",
+       5.73,
+       false
+      ],
+      [
+       "a",
+       7.03,
+       false
+      ],
+      [
+       "dit :",
+       7.17,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "« Celui",
+       8.4,
+       false
+      ],
+      [
+       "qui",
+       8.59,
+       false
+      ],
+      [
+       "prie",
+       8.81,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "la",
+       9.03,
+       false
+      ],
+      [
+       "prière",
+       9.15,
+       false
+      ],
+      [
+       "de",
+       9.49,
+       false
+      ],
+      [
+       "l'aube",
+       9.57,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "est",
+       9.85,
+       false
+      ],
+      [
+       "sous",
+       10.33,
+       false
+      ],
+      [
+       "la",
+       10.43,
+       false
+      ],
+      [
+       "protection",
+       10.55,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "d'Allah. »",
+       10.95,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 4.9,
+   "last": 10.95,
+   "t1": 12.32
+  },
+  {
+   "kind": "c",
+   "obj": "tapis",
+   "anim": "drop",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "QUELQUES",
+       12.47,
+       false
+      ],
+      [
+       "MINUTES,",
+       12.71,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "PENDANT",
+       13.68,
+       false
+      ],
+      [
+       "QUE",
+       13.81,
+       false
+      ],
+      [
+       "LE",
+       13.99,
+       false
+      ],
+      [
+       "MONDE",
+       14.09,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "DORT",
+       14.27,
+       true
+      ],
+      [
+       "ENCORE.",
+       14.47,
+       false
+      ]
+     ]
+    }
+   ],
+   "t0": 12.32,
+   "last": 14.47,
+   "t1": 15.91
+  },
+  {
+   "kind": "c",
+   "obj": "lanterne",
+   "anim": "pop",
+   "glow": "PROTECTION.",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "ET",
+       16.06,
+       false
+      ],
+      [
+       "TA",
+       16.19,
+       false
+      ],
+      [
+       "JOURNÉE",
+       16.29,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "COMMENCE…",
+       16.45,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "SOUS",
+       17.09,
+       false
+      ],
+      [
+       "SA",
+       19.21,
+       true
+      ],
+      [
+       "PROTECTION.",
+       19.39,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 15.91,
+   "last": 19.39,
+   "t1": 21.15
+  }
+ ],
+ "SOURCES": "Sahîh Muslim 657<br><span style='font-size:42px;opacity:.8'>rapporté par Jundab ibn 'Abdillâh</span>"
+}

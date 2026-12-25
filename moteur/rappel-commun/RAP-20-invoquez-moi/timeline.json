@@ -1,0 +1,383 @@
+{
+ "ID": "RAP-20-invoquez-moi",
+ "TAG": "20",
+ "DUR": 29.28,
+ "END1": 23.88,
+ "END2": 26.48,
+ "VOICE_END": 23.88,
+ "S": [
+  {
+   "kind": "c",
+   "obj": "ciel",
+   "anim": "rise",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "TU",
+       0.48,
+       false
+      ],
+      [
+       "HÉSITES",
+       0.62,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "À",
+       0.86,
+       false
+      ],
+      [
+       "DEMANDER",
+       0.96,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "À",
+       1.2,
+       false
+      ],
+      [
+       "ALLAH ?",
+       1.44,
+       false
+      ]
+     ]
+    }
+   ],
+   "t0": 0.2,
+   "last": 1.44,
+   "t1": 2.43
+  },
+  {
+   "kind": "c",
+   "obj": "lanterne",
+   "anim": "pop",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "TU",
+       2.58,
+       false
+      ],
+      [
+       "CROIS",
+       2.68,
+       false
+      ],
+      [
+       "QUE",
+       2.86,
+       false
+      ],
+      [
+       "TA",
+       2.98,
+       false
+      ],
+      [
+       "DEMANDE",
+       3.1,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "EST",
+       3.22,
+       false
+      ],
+      [
+       "TROP",
+       3.34,
+       false
+      ],
+      [
+       "GRANDE…",
+       3.6,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "OU",
+       4.87,
+       false
+      ],
+      [
+       "TROP",
+       5.0,
+       false
+      ],
+      [
+       "PETITE ?",
+       5.14,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 2.43,
+   "last": 5.14,
+   "t1": 6.47
+  },
+  {
+   "kind": "q",
+   "chip": "CORAN · 40:60",
+   "ar": "وَقَالَ رَبُّكُمُ<br>ٱدْعُونِىٓ أَسْتَجِبْ لَكُمْ",
+   "src": "Coran · Ghâfir 40:60<br>trad. Hamidullah",
+   "quran": true,
+   "lines": [
+    {
+     "small": true,
+     "w": [
+      [
+       "Allah",
+       6.62,
+       false
+      ],
+      [
+       "dit",
+       6.82,
+       false
+      ],
+      [
+       "dans",
+       7.02,
+       false
+      ],
+      [
+       "le",
+       7.12,
+       false
+      ],
+      [
+       "Coran :",
+       7.22,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "« Et",
+       8.53,
+       false
+      ],
+      [
+       "votre",
+       8.62,
+       false
+      ],
+      [
+       "Seigneur",
+       8.8,
+       false
+      ],
+      [
+       "dit :",
+       9.26,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "“Appelez-Moi,",
+       10.28,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "Je",
+       11.48,
+       false
+      ],
+      [
+       "vous",
+       11.64,
+       false
+      ],
+      [
+       "répondrai.” »",
+       11.78,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 6.47,
+   "last": 11.78,
+   "t1": 13.34
+  },
+  {
+   "kind": "c",
+   "obj": "livre",
+   "anim": "drop",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "IL",
+       13.49,
+       false
+      ],
+      [
+       "N'A",
+       13.6,
+       false
+      ],
+      [
+       "PAS",
+       13.72,
+       false
+      ],
+      [
+       "DIT :",
+       13.9,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "PEUT-ÊTRE.",
+       14.9,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "IL",
+       16.2,
+       false
+      ],
+      [
+       "A",
+       16.33,
+       false
+      ],
+      [
+       "DIT :",
+       16.47,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "JE",
+       17.4,
+       true
+      ],
+      [
+       "VOUS",
+       17.57,
+       true
+      ],
+      [
+       "RÉPONDRAI.",
+       17.75,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 13.34,
+   "last": 17.75,
+   "t1": 19.33
+  },
+  {
+   "kind": "c",
+   "obj": "mains",
+   "anim": "rise",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "ALORS",
+       19.48,
+       false
+      ],
+      [
+       "LÈVE",
+       19.67,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "LES",
+       19.89,
+       false
+      ],
+      [
+       "MAINS…",
+       20.07,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "ET",
+       20.23,
+       false
+      ],
+      [
+       "DEMANDE.",
+       22.21,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 19.33,
+   "last": 22.21,
+   "t1": 23.88
+  }
+ ],
+ "SOURCES": "Coran, Ghâfir 40:60 (extrait)<br><span style='font-size:42px;opacity:.8'>traduction Hamidullah</span>"
+}

@@ -1,0 +1,407 @@
+{
+ "ID": "RAP-16-aumone",
+ "TAG": "16",
+ "DUR": 33.1,
+ "END1": 27.7,
+ "END2": 30.3,
+ "VOICE_END": 27.7,
+ "S": [
+  {
+   "kind": "c",
+   "obj": "pieces",
+   "anim": "rise",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "TU",
+       0.46,
+       false
+      ],
+      [
+       "AS",
+       0.56,
+       false
+      ],
+      [
+       "PEUR",
+       0.68,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "QUE",
+       0.9,
+       false
+      ],
+      [
+       "DONNER",
+       1.14,
+       true
+      ],
+      [
+       "TE",
+       1.42,
+       false
+      ],
+      [
+       "RENDE",
+       1.56,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "PLUS",
+       1.8,
+       false
+      ],
+      [
+       "PAUVRE ?",
+       1.92,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 0.2,
+   "last": 1.92,
+   "t1": 3.21
+  },
+  {
+   "kind": "q",
+   "chip": "HADITH",
+   "ar": "مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ",
+   "lines": [
+    {
+     "small": true,
+     "w": [
+      [
+       "Le",
+       3.36,
+       false
+      ],
+      [
+       "Prophète",
+       3.44,
+       false
+      ],
+      [
+       "ﷺ",
+       4.0,
+       false
+      ],
+      [
+       "a",
+       5.34,
+       false
+      ],
+      [
+       "dit :",
+       5.76,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "« L'aumône",
+       7.06,
+       true
+      ],
+      [
+       "ne",
+       7.49,
+       false
+      ],
+      [
+       "diminue",
+       8.05,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "en",
+       8.33,
+       false
+      ],
+      [
+       "rien",
+       8.63,
+       false
+      ],
+      [
+       "les",
+       8.89,
+       false
+      ],
+      [
+       "biens. »",
+       9.43,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 3.21,
+   "last": 9.43,
+   "t1": 10.73
+  },
+  {
+   "kind": "q",
+   "chip": "HADITH",
+   "ar": "وَمَا زَادَ اللَّهُ عَبْدًا<br>بِعَفْوٍ إِلاَّ عِزًّا<br>وَمَا تَوَاضَعَ أَحَدٌ لِلَّهِ<br>إِلاَّ رَفَعَهُ اللَّهُ",
+   "src": "Sahîh Muslim 2588",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "Et",
+       10.88,
+       false
+      ],
+      [
+       "il",
+       10.97,
+       false
+      ],
+      [
+       "a",
+       11.09,
+       false
+      ],
+      [
+       "ajouté",
+       11.17,
+       false
+      ],
+      [
+       "qu'Allah",
+       11.57,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "augmente",
+       12.39,
+       false
+      ],
+      [
+       "en",
+       12.95,
+       false
+      ],
+      [
+       "honneur",
+       13.07,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "celui",
+       13.53,
+       false
+      ],
+      [
+       "qui",
+       13.81,
+       false
+      ],
+      [
+       "pardonne,",
+       14.03,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "et",
+       15.15,
+       false
+      ],
+      [
+       "élève",
+       15.27,
+       false
+      ],
+      [
+       "celui",
+       15.75,
+       false
+      ],
+      [
+       "qui",
+       16.41,
+       false
+      ],
+      [
+       "se",
+       16.65,
+       false
+      ],
+      [
+       "fait",
+       16.83,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "humble",
+       16.97,
+       true
+      ],
+      [
+       "pour",
+       17.25,
+       false
+      ],
+      [
+       "Lui.",
+       17.49,
+       false
+      ]
+     ]
+    }
+   ],
+   "t0": 10.73,
+   "last": 17.49,
+   "t1": 18.96
+  },
+  {
+   "kind": "c",
+   "obj": "bourse",
+   "anim": "drop",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "DONNER.",
+       19.11,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "PARDONNER.",
+       20.41,
+       true
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "RESTER",
+       21.79,
+       false
+      ],
+      [
+       "HUMBLE.",
+       22.09,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 18.96,
+   "last": 22.09,
+   "t1": 23.44
+  },
+  {
+   "kind": "c",
+   "obj": "pieces",
+   "anim": "open",
+   "lines": [
+    {
+     "small": false,
+     "w": [
+      [
+       "CE",
+       23.59,
+       false
+      ],
+      [
+       "QUI",
+       23.71,
+       false
+      ],
+      [
+       "SEMBLE",
+       23.85,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "TE",
+       24.09,
+       false
+      ],
+      [
+       "FAIRE",
+       24.27,
+       false
+      ],
+      [
+       "PERDRE…",
+       24.45,
+       false
+      ]
+     ]
+    },
+    {
+     "small": false,
+     "w": [
+      [
+       "T'ÉLÈVE.",
+       26.07,
+       true
+      ]
+     ]
+    }
+   ],
+   "t0": 23.44,
+   "last": 26.07,
+   "t1": 27.7
+  }
+ ],
+ "SOURCES": "Sahîh Muslim 2588<br><span style='font-size:42px;opacity:.8'>rapporté par Abû Hurayra</span>"
+}

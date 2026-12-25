@@ -1,0 +1,7 @@
+ID = 'RAP-08-petites-actions'
+TAG = '08'
+TITLE = 'Tes petites actions comptent plus que tu ne le crois – Rappel'
+VOICE = "Tu penses que tes petites actions ne comptent pas ? Le Prophète que la paix et le salut d'Allah soient sur lui a dit que l'action la plus aimée d'Allah est la plus régulière, même si elle est petite. Une page de Coran chaque jour. Une invocation chaque matin. Une aumône, même modeste. Ce n'est pas la taille qui compte… c'est la constance."
+SCENES = [{'kind': 'c', 'obj': 'goutte', 'anim': 'drop', 'lines': ['TU PENSES QUE', 'TES *PETITES *ACTIONS', 'NE COMPTENT PAS\xa0?']}, {'kind': 'q', 'chip': 'HADITH', 'ar': 'وَأَنَّ أَحَبَّ الأَعْمَالِ أَدْوَمُهَا<br>إِلَى اللَّهِ، وَإِنْ قَلَّ', 'lines': ['~Le Prophète ﷺ|paix a|a dit que', "l'action la plus *aimée", "d'Allah est la plus", '*régulière, même si', 'elle est *petite.'], 'src': 'Sahîh al-Bukhârî 6464'}, {'kind': 'c', 'obj': 'livre', 'anim': 'drop', 'lines': ['UNE PAGE DE *CORAN', 'CHAQUE JOUR.', 'UNE *INVOCATION', 'CHAQUE MATIN.']}, {'kind': 'c', 'obj': 'bourse', 'anim': 'pop', 'lines': ['UNE *AUMÔNE,', 'MÊME MODESTE.']}, {'kind': 'c', 'obj': 'goutte', 'anim': 'rise', 'lines': ["CE N'EST PAS LA TAILLE", 'QUI COMPTE…', "C'EST LA *CONSTANCE."]}]
+SOURCES = "Sahîh al-Bukhârî 6464<br><span style='font-size:42px;opacity:.8'>rapporté par 'Â'icha</span>"
+THUMB = {'obj': 'goutte', 'l1': 'PETITE ACTION', 'l2': 'GRANDE VALEUR', 'l3': 'LA CONSTANCE COMPTE'}

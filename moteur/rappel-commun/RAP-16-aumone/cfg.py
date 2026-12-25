@@ -1,0 +1,7 @@
+ID = 'RAP-16-aumone'
+TAG = '16'
+TITLE = 'Donner te rend-il plus pauvre ? – Rappel'
+VOICE = "Tu as peur que donner te rende plus pauvre ? Le Prophète que la paix et le salut d'Allah soient sur lui a dit : « L'aumône ne diminue en rien les biens. » Et il a ajouté qu'Allah augmente en honneur celui qui pardonne, et élève celui qui se fait humble pour Lui. Donner. Pardonner. Rester humble. Ce qui semble te faire perdre… t'élève."
+SCENES = [{'kind': 'c', 'obj': 'pieces', 'anim': 'rise', 'lines': ['TU AS PEUR', 'QUE *DONNER TE RENDE', 'PLUS *PAUVRE\xa0?']}, {'kind': 'q', 'chip': 'HADITH', 'ar': 'مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ', 'lines': ['~Le Prophète ﷺ|paix a|a dit\xa0:', "*«\xa0L'aumône ne diminue", 'en rien les *biens.\xa0»']}, {'kind': 'q', 'chip': 'HADITH', 'ar': 'وَمَا زَادَ اللَّهُ عَبْدًا<br>بِعَفْوٍ إِلاَّ عِزًّا<br>وَمَا تَوَاضَعَ أَحَدٌ لِلَّهِ<br>إِلاَّ رَفَعَهُ اللَّهُ', 'lines': ["Et il a ajouté qu'Allah", 'augmente en *honneur', 'celui qui *pardonne,', 'et élève celui qui se fait', '*humble pour Lui.'], 'src': 'Sahîh Muslim 2588'}, {'kind': 'c', 'obj': 'bourse', 'anim': 'drop', 'lines': ['*DONNER.', '*PARDONNER.', 'RESTER *HUMBLE.']}, {'kind': 'c', 'obj': 'pieces', 'anim': 'open', 'lines': ['CE QUI SEMBLE', 'TE FAIRE PERDRE…', "*T'ÉLÈVE."]}]
+SOURCES = "Sahîh Muslim 2588<br><span style='font-size:42px;opacity:.8'>rapporté par Abû Hurayra</span>"
+THUMB = {'obj': 'pieces', 'l1': 'DONNER', 'l2': 'TE REND PAUVRE ?', 'l3': 'LA RÉPONSE DU PROPHÈTE ﷺ'}

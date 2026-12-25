@@ -14,7 +14,7 @@ CSS = """@font-face{font-family:Anton;src:url(fonts/anton-latin-400-normal.woff2
 .t{position:absolute;left:50%;top:250px;transform:translateX(-50%);font-family:Inter;font-weight:800;letter-spacing:.3em;font-size:30px;padding:16px 30px;color:#EDCB85;border:2px solid rgba(237,203,133,.6)}
 .halo{position:absolute;left:90px;top:330px;width:900px;height:900px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,214,140,.5),rgba(255,200,120,0))}
 #ob{position:absolute;left:50%;transform:translateX(-50%);top:420px;max-width:640px;max-height:640px;filter:drop-shadow(0 30px 40px rgba(0,0,0,.5))}"""
-H = f"""<style>{CSS}</style><div class="s">
+H = f"""<!doctype html><meta charset="utf-8"><style>{CSS}</style><div class="s">
 <svg width="1080" height="1920" style="position:absolute"><path d="M110 1820 L110 640 Q110 330 540 170 Q970 330 970 640 L970 1820" fill="none" stroke="#EDCB85" stroke-width="4" opacity=".75"/></svg>
 <div class="halo"></div><img id="ob" src="img/cut_{T['obj']}.png">
 <div class="t">RAPPEL</div>
