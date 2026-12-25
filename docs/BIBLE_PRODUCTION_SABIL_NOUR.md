@@ -309,20 +309,20 @@ Script sourcé → texte voix off → (Claude) voix ElevenLabs v3 → calcul des
 | RAP-18-monde-entier | Tu as peut-être déjà le monde entier – Rappel | monté (25/12, 30.53 s) — relecture (Jâmi' at-Tirmidhî 2346 ('Ubaydullâh ibn Mihsan), hasan) |
 | RAP-19-deux-paroles | Deux paroles légères… lourdes dans la balance – Rappel | monté (25/12, 33.5 s) — relecture (Sahîh al-Bukhârî 7563 (Abû Hurayra)) |
 | RAP-20-invoquez-moi | « Appelez-Moi, Je vous répondrai » – Rappel | monté (25/12, 29.28 s) — relecture (Coran 40:60 (trad. Hamidullah, extrait)) |
-| RAP-21-intention | Dans quelques semaines, tu vas jeûner… mais pour qui ? – Rappel | monté (25/12, 28.6 s), prévu le 2027-01-16 — à valider (Sahîh al-Bukhârî 1 ('Umar ibn al-Khattâb)) |
-| RAP-22-une-lettre | Une seule lettre du Coran… et voici ce que tu gagnes – Rappel | monté (25/12, 33.1 s), prévu le 2027-01-20 — à valider (Jâmi' at-Tirmidhî 2910 ('Abdullâh ibn Mas'ûd), hasan sahîh) |
-| RAP-23-deux-recompenses | Tu lis le Coran avec difficulté ? Écoute ceci – Rappel | monté (25/12, 33.3 s), prévu le 2027-01-23 — à valider (Sahîh Muslim 798a ('Â'icha)) |
-| RAP-24-ceux-qui-reviennent | Trop de péchés pour accueillir le Ramadan ? – Rappel | monté (25/12, 29.2 s), prévu le 2027-01-26 — à valider (Sunan Ibn Mâjah 4251 (Anas ibn Mâlik), hasan) |
-| RAP-25-un-mot | Un seul mot dit sans réfléchir… – Rappel | monté (25/12, 37.0 s), prévu le 2027-01-31 — à valider (Sahîh al-Bukhârî 6478 (Abû Hurayra)) |
-| RAP-26-rancune | Cette rancune peut retarder ton pardon – Rappel | monté (25/12, 34.4 s), prévu le 2027-02-03 — à valider (Sahîh Muslim 2565a (Abû Hurayra)) |
-| RAP-27-ne-faiblis-pas | Le Ramadan arrive… tu as peur de ne pas tenir ? – Rappel | monté (25/12, 30.6 s), prévu le 2027-02-07 — à valider (Sahîh Muslim 2664 (Abû Hurayra)) |
-| RAP-28-deux-joies | Le jeûneur a deux joies… tu n'en connais qu'une – Rappel | monté (25/12, 34.4 s), prévu le 2027-02-10 — à valider (Sahîh al-Bukhârî 1904 (Abû Hurayra)) |
-| RAP-29-je-jeune | On t'énerve pendant que tu jeûnes ? Réponds ceci – Rappel | monté (25/12, 29.9 s), prévu le 2027-02-16 — à valider (Sahîh al-Bukhârî 1904 (Abû Hurayra)) |
-| RAP-30-nourrir | Gagne la récompense d'un jeûneur… en plus de la tienne – Rappel | monté (25/12, 37.9 s), prévu le 2027-02-22 — à valider (Jâmi' at-Tirmidhî 807 (Zayd ibn Khâlid al-Juhanî), hasan sahîh) |
-| RAP-31-dix-nuits | Quand les autres ralentissent… lui redoublait d'efforts – Rappel | monté (25/12, 35.5 s), prévu le 2027-02-28 — à valider (Sahîh al-Bukhârî 2024 ('Â'icha)) |
-| RAP-32-vivant | Ton cœur bat… mais est-il vivant ? – Rappel | monté (25/12, 33.8 s), prévu le 2027-03-06 — à valider (Sahîh al-Bukhârî 6407 (Abû Mûsâ al-Ash'arî)) |
-| RAP-33-reste-droit | Le Ramadan est terminé… qu'est-ce que tu gardes ? – Rappel | monté (25/12, 34.4 s), prévu le 2027-03-11 — à valider (Sahîh Muslim 38 (Sufyân ibn 'Abdillâh ath-Thaqafî)) |
-| RAP-34-il-s-echappe | Tu as fermé ton Coran depuis combien de jours ? – Rappel | monté (25/12, 27.7 s), prévu le 2027-03-17 — à valider (Sahîh al-Bukhârî 5033 (Abû Mûsâ al-Ash'arî)) |
+| RAP-21-intention | Dans quelques semaines, tu vas jeûner… mais pour qui ? – Rappel | monté (25/12, 28.6 s), prévu le 2027-01-16 — validé par Mo, relecture (Sahîh al-Bukhârî 1 ('Umar ibn al-Khattâb)) |
+| RAP-22-une-lettre | Une seule lettre du Coran… et voici ce que tu gagnes – Rappel | monté (25/12, 33.1 s), prévu le 2027-01-20 — validé par Mo, relecture (Jâmi' at-Tirmidhî 2910 ('Abdullâh ibn Mas'ûd), hasan sahîh) |
+| RAP-23-deux-recompenses | Tu lis le Coran avec difficulté ? Écoute ceci – Rappel | monté (25/12, 33.3 s), prévu le 2027-01-23 — validé par Mo, relecture (Sahîh Muslim 798a ('Â'icha)) |
+| RAP-24-ceux-qui-reviennent | Trop de péchés pour accueillir le Ramadan ? – Rappel | monté (25/12, 29.2 s), prévu le 2027-01-26 — validé par Mo, relecture (Sunan Ibn Mâjah 4251 (Anas ibn Mâlik), hasan) |
+| RAP-25-un-mot | Un seul mot dit sans réfléchir… – Rappel | monté (25/12, 37.0 s), prévu le 2027-01-31 — validé par Mo, relecture (Sahîh al-Bukhârî 6478 (Abû Hurayra)) |
+| RAP-26-rancune | Cette rancune peut retarder ton pardon – Rappel | monté (25/12, 34.4 s), prévu le 2027-02-03 — validé par Mo, relecture (Sahîh Muslim 2565a (Abû Hurayra)) |
+| RAP-27-ne-faiblis-pas | Le Ramadan arrive… tu as peur de ne pas tenir ? – Rappel | monté (25/12, 30.6 s), prévu le 2027-02-07 — validé par Mo, relecture (Sahîh Muslim 2664 (Abû Hurayra)) |
+| RAP-28-deux-joies | Le jeûneur a deux joies… tu n'en connais qu'une – Rappel | monté (25/12, 34.4 s), prévu le 2027-02-10 — validé par Mo, relecture (Sahîh al-Bukhârî 1904 (Abû Hurayra)) |
+| RAP-29-je-jeune | On t'énerve pendant que tu jeûnes ? Réponds ceci – Rappel | monté (25/12, 29.9 s), prévu le 2027-02-16 — validé par Mo, relecture (Sahîh al-Bukhârî 1904 (Abû Hurayra)) |
+| RAP-30-nourrir | Gagne la récompense d'un jeûneur… en plus de la tienne – Rappel | monté (25/12, 37.9 s), prévu le 2027-02-22 — validé par Mo, relecture (Jâmi' at-Tirmidhî 807 (Zayd ibn Khâlid al-Juhanî), hasan sahîh) |
+| RAP-31-dix-nuits | Quand les autres ralentissent… lui redoublait d'efforts – Rappel | monté (25/12, 35.5 s), prévu le 2027-02-28 — validé par Mo, relecture (Sahîh al-Bukhârî 2024 ('Â'icha)) |
+| RAP-32-vivant | Ton cœur bat… mais est-il vivant ? – Rappel | monté (25/12, 33.8 s), prévu le 2027-03-06 — validé par Mo, relecture (Sahîh al-Bukhârî 6407 (Abû Mûsâ al-Ash'arî)) |
+| RAP-33-reste-droit | Le Ramadan est terminé… qu'est-ce que tu gardes ? – Rappel | monté (25/12, 34.4 s), prévu le 2027-03-11 — validé par Mo, relecture (Sahîh Muslim 38 (Sufyân ibn 'Abdillâh ath-Thaqafî)) |
+| RAP-34-il-s-echappe | Tu as fermé ton Coran depuis combien de jours ? – Rappel | monté (25/12, 27.7 s), prévu le 2027-03-17 — validé par Mo, relecture (Sahîh al-Bukhârî 5033 (Abû Mûsâ al-Ash'arî)) |
 | REC-03-sharh-94-5-8 | Après chaque épreuve… il y a une facilité \| Sourate Ash-Sharh 94:5-8 | audio déposé (Alafasy), script à valider |
 | REC-04-rad-13-28 | C'est par Son évocation que les cœurs se tranquillisent \| Sourate Ar-Ra'd 13:28 | audio déposé (Ash-Shâtirî), script à valider |
 | REC-05-baqarah-2-153 | Cherche secours dans la patience et la prière \| Sourate Al-Baqarah 2:153 | audio déposé (Alafasy), script à valider |
