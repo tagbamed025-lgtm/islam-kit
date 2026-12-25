@@ -1,0 +1,14 @@
+# RAP-28-deux-joies — Le jeûneur a deux joies… tu n'en connais qu'une
+Statut : script proposé le 25/12/2026, sujet validé par Mo, en attente de « ok voix ».
+Format : #RAPPEL · 9:16 · cible 35–40 s (69 mots dits, « ﷺ » prononcé en entier) · publication 2027-02-10 · lot Ramadan 2027
+**Source :** Sahîh al-Bukhârî 1904 (Abû Hurayra) — vérifiée le 25/12/2026 (sunnah.com/bukhari:1904).
+**Titre :** Le jeûneur a deux joies… tu n'en connais qu'une – Rappel
+
+## Voix off (texte envoyé à ElevenLabs, rien d'autre)
+Cette joie, au moment de rompre le jeûne… tu la connais ? Le Prophète ﷺ a dit : « Le jeûneur a deux joies : quand il rompt son jeûne, il se réjouit, et quand il rencontrera son Seigneur, il se réjouira de son jeûne. » La première, c'est chaque soir : une datte, un verre d'eau. La seconde… est encore devant toi. Tiens bon.
+
+## Style
+Comme RAP-06 à RAP-20 : crème + objet détouré pour l'accroche et la morale ; émeraude + arche dorée pour la citation ; fin : source + Abonne-toi.
+
+## Images
+Aucune image nouvelle. Objets de la banque : pain-dattes, porte-lumiere.

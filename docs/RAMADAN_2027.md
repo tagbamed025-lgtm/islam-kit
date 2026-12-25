@@ -68,7 +68,7 @@ Ramadan prévu le lundi 8 février 2027 (à un jour près), Aïd le 9 ou 10 mars
 - COMP-30-abu-hurayra (18/03/2027) — Trois choses qu'il n'a jamais laissées – Abû Hurayra — Sahîh al-Bukhârî 1981 (Abû Hurayra)
 - Décision de Mo (25/12/2026) : COMP-24 et COMP-25 sont gardés (même sujet que VID-28-qays).
 
-### Rappels (RAP-21 à RAP-34) — PROPOSÉS le 25/12/2026, à valider par Mo
+### Rappels (RAP-21 à RAP-34, dans l'ordre des dates) — sujets validés par Mo le 25/12/2026
 - 16/01 intention (Bukhârî 1) · 20/01 une lettre du Coran (Tirmidhî 2910) · 23/01 lire avec difficulté (Muslim 798a) · 26/01 le meilleur des pécheurs (Ibn Mâjah 4251) · 31/01 un mot dit sans réfléchir (Bukhârî 6478) · 03/02 rancune (Muslim 2565a) · 07/02 ne faiblis pas (Muslim 2664)
 - 10/02 deux joies (Bukhârî 1904) · 16/02 « je jeûne » (Bukhârî 1904) · 22/02 nourrir un jeûneur (Tirmidhî 807) · 28/02 dix dernières nuits (Bukhârî 2024) · 06/03 zikr, vivant et mort (Bukhârî 6407)
 - 11/03 reste droit (Muslim 38) · 17/03 le Coran s'échappe (Bukhârî 5033)
