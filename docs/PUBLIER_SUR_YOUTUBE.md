@@ -34,7 +34,8 @@ Ne pas modifier, renommer, déplacer ni supprimer ces fichiers.
 3. Continuer ensuite dans l'ordre du planning, par petits lots.
 4. Après chaque vidéo : vérifier dans YouTube Studio le titre, la date et l'heure, puis écrire dans le CSV `PROGRAMMÉE` et le lien. Ainsi, une session coupée reprend au bon endroit.
 5. Si YouTube affiche une limite d'envoi quotidienne, s'arrêter, dire où on en est et reprendre le lendemain.
-6. Si une date est déjà passée, demander à Mo au lieu de choisir.
+6. **Ne pas programmer les lignes `EN ATTENTE (Ramadan)`** : ces dates sont gardées pour les reels du Ramadan, et ces vidéos recevront une nouvelle date plus tard. Les vidéos du vendredi, elles, restent à leur date.
+7. Si une date est déjà passée, demander à Mo au lieu de choisir.
 
 ## À signaler à Mo, sans décider à sa place
 - Réclamation de droits d'auteur (possible sur les récitations du Coran, à cause des récitateurs) : noter la vidéo et le message exact. Ne pas contester.
