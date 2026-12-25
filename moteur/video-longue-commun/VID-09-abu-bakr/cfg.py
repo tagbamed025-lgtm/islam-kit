@@ -9,9 +9,7 @@ NAMES = {'I': 'LA GROTTE', 'II': 'LA ROUTE', 'III': 'LE CAVALIER', 'IV': 'CE QUI
 HOOK_LINE = 1
 TITLE_CFG = {'mode': 'words', 'line': 2, 'h': 'Voici', 'n': 'Abû', 'end': 'as-Siddîq'}
 EXTRA = [(2, None, 2.2), (7, None, 1.4), (20, None, 1.2)]
-QURAN = [{'line': 8, 'dur': 7.5, 'ref': 'CORAN · AT-TAWBA · 9:40',
-          'ar': 'إِذۡ هُمَا فِي ٱلۡغَارِ إِذۡ يَقُولُ لِصَٰحِبِهِۦ لَا تَحۡزَنۡ إِنَّ ٱللَّهَ مَعَنَا',
-          'fr': '« … Quand ils étaient dans la grotte et qu\'il disait à son compagnon : “Ne t\'afflige pas, car Allah est avec nous.” … »'}]
+QURAN = [{'line': 8, 'dur': 14.29, 'ref': 'CORAN · AT-TAWBA · 9:40', 'ar': 'ثَانِيَ ٱثۡنَيۡنِ إِذۡ هُمَا فِي ٱلۡغَارِ إِذۡ يَقُولُ لِصَٰحِبِهِۦ لَا تَحۡزَنۡ إِنَّ ٱللَّهَ مَعَنَا', 'fr': "« … deuxième de deux. Quand ils étaient dans la grotte et qu'il disait à son compagnon : “Ne t'afflige pas, car Allah est avec nous.” … »", 'rec': 'Mishary Alafasy', 'audio': 'audio/recit.wav'}]
 AFTER_QURAN = [('V06', [.45, .50, 1.0, .45, .48, 1.2], {'dust': .5})]
 QUIET = [(26, 'Ne')]
 SRC = [(5, 7, 'SAHÎH AL-BUKHÂRÎ · 3653'), (9, 22, 'SAHÎH AL-BUKHÂRÎ · 3615'), (23, 24, 'SAHÎH AL-BUKHÂRÎ · 3615'), (26, 26, 'CORAN · 9:40')]

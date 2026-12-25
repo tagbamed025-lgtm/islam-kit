@@ -83,14 +83,19 @@ function qurCard(s){const q=D.qur[s.fx.q];const n=q.ar.length,f=q.fr.length;
   <svg width="1920" height="1080" style="position:absolute;left:0;top:0"><path class="qa" d="${ARCH}" fill="rgba(2,24,18,.30)" stroke="#EDCB85" stroke-width="3.5"/><path class="qa" d="${ARCH}" fill="none" stroke="rgba(237,203,133,.35)" stroke-width="1.5" transform="translate(960 560) scale(1.055 1.04) translate(-960 -560)"/></svg>
   <div class="qc" style="position:absolute;left:0;right:0;top:252px;text-align:center;font-family:Inter;font-weight:800;font-size:19px;letter-spacing:.34em;color:var(--gold)">${q.ref}</div>
   <div style="position:absolute;left:610px;width:700px;top:300px;height:690px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center">
-   <div class="ar qr" style="font-size:${n>230?37:n>170?42:n>110?50:n>60?60:76}px;line-height:1.75;color:#F3E2B6;white-space:normal;text-shadow:0 6px 26px rgba(0,0,0,.5)">${q.ar}</div>
+   ${(q.parts||[[0,q.ar,q.fr]]).map(([t0,ar,fr])=>{const n=ar.length,f=fr.length;return `<div class="qp" style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center">
+   <div class="ar qr" style="font-size:${n>230?37:n>170?42:n>110?50:n>60?60:76}px;line-height:1.75;color:#F3E2B6;white-space:normal;text-shadow:0 6px 26px rgba(0,0,0,.5)">${ar}</div>
    <div class="ql" style="margin:22px 0;width:170px;height:2px;background:rgba(237,203,133,.75)"></div>
-   <div class="corm qf" style="font-size:${f>280?29:f>190?33:f>120?38:46}px;line-height:1.28;color:var(--cream);text-shadow:0 4px 18px rgba(0,0,0,.6)">${q.fr}</div></div>`;}
+   <div class="corm qf" style="font-size:${f>280?29:f>190?33:f>120?38:46}px;line-height:1.28;color:var(--cream);text-shadow:0 4px 18px rgba(0,0,0,.6)">${fr}</div></div>`;}).join('')}</div>
+  ${q.rec?`<div class="qk" style="position:absolute;left:0;right:0;top:1018px;text-align:center;font-family:Inter;font-weight:600;font-size:18px;letter-spacing:.2em;color:rgba(251,246,234,.72)">RÉCITATION · ${q.rec.toUpperCase()}</div>`:''}`;}
 function renderQur(s,T){const e=s.el,h=T-s.t;if(!s.qa){s.qa=[...e.querySelectorAll('.qa')];s.qa.forEach(p=>{p.L=p.getTotalLength();p.style.strokeDasharray=p.L;});s.q=c=>e.querySelector(c);}
   const p=eio(cl(h/1.3));s.qa.forEach(x=>{x.style.strokeDashoffset=x.L*(1-p);x.style.fillOpacity=p;});
   s.q('.qh').style.opacity=.75+.25*Math.sin(T*1.1);s.q('.qc').style.opacity=P(h,.4,.6);
-  const a=P(h,.55,.8);s.q('.qr').style.opacity=a;s.q('.qr').style.transform=`translateY(${(1-a)*16}px)`;s.q('.ql').style.transform=`scaleX(${P(h,1.0,.6)})`;
-  const f=P(h,1.15,.8);s.q('.qf').style.opacity=f;s.q('.qf').style.transform=`translateY(${(1-f)*16}px)`;}
+  const k=s.q('.qk');if(k)k.style.opacity=P(h,.9,.7);
+  const q=D.qur[s.fx.q],ps=q.parts||[[0]],off=q.audio?.9:0;[...e.querySelectorAll('.qp')].forEach((d,i)=>{
+   const st=i?ps[i][0]+off-.35:0,hh=h-st,en=i<ps.length-1?ps[i+1][0]+off-.45:1e9,c=x=>d.querySelector(x);d.style.opacity=(hh<0?0:1)*(1-P(h,en,.35));
+   const a=P(hh,i?0:.55,i?.45:.8),f=P(hh,i?.12:1.15,i?.45:.8);c('.qr').style.opacity=a;c('.qr').style.transform=`translateY(${(1-a)*16}px)`;c('.ql').style.transform=`scaleX(${P(hh,i?.1:1.0,.6)})`;
+   c('.qf').style.opacity=f;c('.qf').style.transform=`translateY(${(1-f)*16}px)`;});}
 function renderSrc(T){let el=$('srcchip');if(!el){el=document.createElement('div');el.id='srcchip';el.style.cssText='position:absolute;left:70px;top:122px;font-family:Inter;font-weight:600;font-size:17px;letter-spacing:.16em;color:#FBF6EA;background:rgba(12,12,10,.62);padding:9px 16px 9px 22px;white-space:nowrap';$('stage').insertBefore(el,$('fade'));}
   let o=0;(D.src||[]).forEach(([a,b,t])=>{const x=Math.min(cl((T-a)/.4),cl((b-T)/.4));if(x>o){o=x;if(el.textContent!==t)el.textContent=t;}});if(capsHidden(T))o=0;el.style.opacity=o;}
 """

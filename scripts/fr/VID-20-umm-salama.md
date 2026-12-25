@@ -99,11 +99,14 @@ DESCRIPTION
 
 00:00 Introduction
 00:22 L'épreuve
-01:15 Hudaybiya
-02:00 Le conseil
-02:46 Ce qui reste
+01:18 Hudaybiya
+02:03 Le conseil
+02:49 Ce qui reste
 
 Source : Sahîh Muslim 918 ; Sahîh al-Bukhârî 2731 et 2732 ; Coran 2:156 (trad. Hamidullah).
 Une histoire chaque vendredi sur @sabilnour.
 #islam #compagnons #histoire #sabilnour
 ```
+
+## Récitation ajoutée (25/12/2026)
+Coran 2:156 (à partir de « innâ lillâh »), Mishary Alafasy, `audio/recitations/VID-20-umm-salama.mp3` (source everyayah.com). Carte de 0:35 à 0:46, aucun autre son.

@@ -112,9 +112,12 @@ Un empereur veut savoir qui est le Prophète ﷺ, et il interroge l'un de ses ad
 01:08 Les questions
 02:20 Les réponses
 03:03 La lettre
-03:56 Ce qui reste
+04:26 Ce qui reste
 
 Source : Sahîh al-Bukhârî 7 ; Coran 3:64 (trad. Hamidullah).
 Une histoire chaque vendredi sur @sabilnour.
 #islam #compagnons #histoire #sabilnour
 ```
+
+## Récitation ajoutée (25/12/2026)
+Coran 3:64 (entier, affiché en 3 parties), Mishary Alafasy, `audio/recitations/VID-19-abu-sufyan.mp3` (source everyayah.com). Carte de 3:17 à 4:01, aucun autre son.

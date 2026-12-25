@@ -126,10 +126,13 @@ La nuit avant Uhud, un père appelle son fils Jâbir et lui confie deux choses :
 00:00 Introduction
 00:38 Uhud
 01:15 La nouvelle
-02:13 La promesse
-03:18 Ce qui reste
+02:24 La promesse
+03:29 Ce qui reste
 
 Source : Sahîh al-Bukhârî 1351, 1244 et 2781 ; Jâmi' at-Tirmidhî 3010 (hasan) ; Coran 3:169 (trad. Hamidullah).
 Une histoire chaque vendredi sur @sabilnour.
 #islam #compagnons #histoire #sabilnour
 ```
+
+## Récitation ajoutée (25/12/2026)
+Coran 3:169 (entier), Mishary Alafasy, `audio/recitations/VID-18-abdullah-amr.mp3` (source everyayah.com). Carte de 2:04 à 2:23, aucun autre son.

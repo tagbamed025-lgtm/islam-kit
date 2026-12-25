@@ -299,8 +299,8 @@ Script sourcé → texte voix off → (Claude) voix ElevenLabs v3 → calcul des
 | VID-06-salman | Il a cherché la vérité pendant 40 ans… à travers 4 pays \| Salman al-Farisi | **monté (FR), 3 min 30, livré le 10/10** — relecture avant publication ; voix EN prête |
 | VID-07-khabbab | Il est venu se plaindre… le Prophète lui a répondu par une promesse \| Khabbab ibn al-Aratt | **monté (FR), 2 min 09, livré le 10/10** — relecture avant publication ; voix EN prête |
 | VID-08-sad | Sa mère a refusé de manger pendant 3 jours… pour le faire revenir en arrière \| Sa'd ibn Abi Waqqas | **monté (FR), 2 min 25, livré le 10/10** — relecture avant publication ; voix EN prête |
-| VID-09-abu-bakr | S'ils regardent sous leurs pieds, ils nous verront… \| Abû Bakr as-Siddîq | **monté (FR), 3 min 02, livré le 25/12** — relecture avant publication |
-| VID-10-kab | Il aurait pu mentir comme les autres… il a dit la vérité \| Ka'b ibn Mâlik | **monté (FR), 5 min 54, livré le 25/12** — relecture avant publication |
+| VID-09-abu-bakr | S'ils regardent sous leurs pieds, ils nous verront… \| Abû Bakr as-Siddîq | **monté (FR), 3 min 08, livré le 25/12** — relecture avant publication |
+| VID-10-kab | Il aurait pu mentir comme les autres… il a dit la vérité \| Ka'b ibn Mâlik | **monté (FR), 5 min 59, livré le 25/12** — relecture avant publication |
 | VID-11-abu-dharr | On lui a dit de garder le secret… il l'a crié devant Quraysh \| Abû Dharr | **monté (FR), 3 min 47, livré le 25/12** — relecture avant publication |
 | VID-12-thumama | Trois jours attaché dans la mosquée… libre, il est revenu \| Thumâma ibn Uthâl | **monté (FR), 3 min 03, livré le 25/12** — relecture avant publication |
 | VID-13-abu-hurayra | Il pleurait pour sa mère… quand il est rentré, la porte était fermée \| Abû Hurayra | **monté (FR), 2 min 51, livré le 25/12** — relecture avant publication |
@@ -308,9 +308,9 @@ Script sourcé → texte voix off → (Claude) voix ElevenLabs v3 → calcul des
 | VID-15-ibn-masud | Le Prophète lui a dit « Récite-moi le Coran »… puis ses yeux ont débordé \| Ibn Mas'ûd | **monté (FR), 2 min 38, livré le 25/12** — relecture avant publication |
 | VID-16-uthman | Une seule eau douce à Médine… il l'a achetée pour tout le monde \| 'Uthmân ibn 'Affân | **monté (FR), 2 min 43, livré le 25/12** — relecture avant publication |
 | VID-17-ali | Toute la nuit, ils ont espéré l'étendard… il est allé à un homme malade \| 'Alî ibn Abî Tâlib | **monté (FR), 2 min 24, livré le 25/12** — relecture avant publication |
-| VID-18-abdullah-amr | La nuit avant la bataille, il a confié deux choses à son fils… \| Le père de Jâbir | **monté (FR), 3 min 38, livré le 25/12** — relecture avant publication |
-| VID-19-abu-sufyan | Il aurait voulu mentir sur le Prophète… devant l'empereur, il a dit la vérité \| Abû Sufyân | **monté (FR), 4 min 17, livré le 25/12** — relecture avant publication |
-| VID-20-umm-salama | Personne ne bougeait… son conseil a tout changé \| Umm Salama | **monté (FR), 3 min 08, livré le 25/12** — relecture avant publication |
+| VID-18-abdullah-amr | La nuit avant la bataille, il a confié deux choses à son fils… \| Le père de Jâbir | **monté (FR), 3 min 49, livré le 25/12** — relecture avant publication |
+| VID-19-abu-sufyan | Il aurait voulu mentir sur le Prophète… devant l'empereur, il a dit la vérité \| Abû Sufyân | **monté (FR), 4 min 47, livré le 25/12** — relecture avant publication |
+| VID-20-umm-salama | Personne ne bougeait… son conseil a tout changé \| Umm Salama | **monté (FR), 3 min 11, livré le 25/12** — relecture avant publication |
 | VID-21-amr-ibn-al-as | Il voulait le tuer… puis il n'a plus osé le regarder \| 'Amr ibn al-'Âs | **monté (FR), 2 min 54, livré le 25/12** — relecture avant publication |
 | VID-22-salama-akwa | Seul, à pied, il poursuit une troupe de cavaliers \| Salama ibn al-Akwa' | **monté (FR), 3 min 55, livré le 25/12** — relecture avant publication |
 | VID-23-hatib | Une lettre secrète cachée dans une tresse… écrite par un compagnon \| Hâtib ibn Abî Balta'a | **monté (FR), 2 min 54, livré le 25/12** — relecture avant publication |
@@ -400,3 +400,5 @@ Deux extraits de Mus'ab en reel : faits puis mis de côté (décision du 30/09).
 - 25/12/2026 : **méthode des récitations mise à jour à la demande de Mo** (§8) : Claude récupère l'audio, découpe, monte et range tout seul ; Mo n'envoie plus d'audio.
 - 25/12/2026 : **heure de publication unique : 18h (Dakar) tous les jours, tous formats**, vendredi compris (choix confié à Claude par Mo ; YouTube n'a pas encore assez de données d'audience). Remplace les heures de §5 pour ce lot. À revoir quand « Quand vos spectateurs sont-ils sur YouTube ? » affichera des données. France : +1 h en hiver, +2 h en été.
 - 25/12/2026 : **mise en ligne YouTube** : Claude peut piloter YouTube Studio dans le Chrome de Mo (titres, descriptions, dates), mais ne peut pas envoyer les MP4 (limite d'envoi 3,8 Mo) : Mo les sélectionne lui-même. Toujours vérifier que la chaîne active est **Sabil Nour** : le même Chrome contient aussi PMI Sénégal et Ohlefoot ENG.
+- 25/12/2026 : **récitations ajoutées aux 5 vidéos du vendredi dont le verset était muet** (demande de Mo) : VID-09 (9:40), VID-10 (9:118), VID-18 (3:169), VID-19 (3:64), VID-20 (2:156), récitateur Mishary Alafasy, audios everyayah.com rangés dans `audio/recitations/<ID>.mp3`. Avec VID-15, toutes les cartes Coran de VID-09 à VID-23 sont récitées. Coupe seulement au début d'un mot ; le texte affiché correspond exactement à ce qui est récité.
+- 25/12/2026 : moteur vidéo longue : dans `QURAN`, `audio` (récitation, posée seule 0,9 s après la carte par `mix.sh`), `rec` (nom du récitateur sous l'arche) et `parts` (verset long affiché en plusieurs parties calées sur la récitation). Durée de carte = récitation + 1,9 s.

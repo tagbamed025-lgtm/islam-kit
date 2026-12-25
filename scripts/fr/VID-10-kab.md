@@ -135,9 +135,12 @@ Plus de quatre-vingts hommes donnent leurs excuses après l'expédition de Tabû
 01:28 Le retour
 02:47 Cinquante nuits
 04:15 Le cinquantième matin
-05:26 Ce qui reste
+05:31 Ce qui reste
 
 Source : Sahîh al-Bukhârî 4418 (récit de Ka'b lui-même) ; Coran 9:118 (trad. Hamidullah).
 Une histoire chaque vendredi sur @sabilnour.
 #islam #compagnons #histoire #sabilnour
 ```
+
+## Récitation ajoutée (25/12/2026)
+Coran 9:118 (à partir de « thumma tâba »), Mishary Alafasy, `audio/recitations/VID-10-kab.mp3` (source everyayah.com). Carte de 5:17 à 5:31, aucun autre son.

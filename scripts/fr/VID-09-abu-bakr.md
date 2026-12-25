@@ -115,11 +115,14 @@ Deux hommes sont cachés dans une grotte pendant que leurs poursuivants passent 
 
 00:00 Introduction
 00:25 La grotte
-00:57 La route
-01:53 Le cavalier
-02:39 Ce qui reste
+01:04 La route
+02:00 Le cavalier
+02:46 Ce qui reste
 
 Source : Sahîh al-Bukhârî 3653 et 3615 ; Coran 9:40 (trad. Hamidullah).
 Une histoire chaque vendredi sur @sabilnour.
 #islam #compagnons #histoire #sabilnour
 ```
+
+## Récitation ajoutée (25/12/2026)
+Coran 9:40 (de « thâniya thnayn » à « ma'anâ »), Mishary Alafasy, `audio/recitations/VID-09-abu-bakr.mp3` (source everyayah.com). Carte de 0:49 à 1:03, aucun autre son.

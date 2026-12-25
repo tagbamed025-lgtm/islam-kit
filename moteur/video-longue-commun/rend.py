@@ -20,7 +20,7 @@ async def chunk(p,i,a,b):
         pg=await br.new_page(viewport={'width':1920,'height':1080})
         await pg.goto('file://'+os.getcwd()+'/index.html');await pg.wait_for_function('window.READY===true')
         await pg.wait_for_function('[...document.images].every(i=>i.complete&&i.naturalWidth>0)',timeout=120000);await pg.wait_for_timeout(500)
-        ff=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1920x1080','-r','30','-i','-','-c:v','libx264','-preset','superfast','-crf','22','-pix_fmt','yuv420p',out+'.tmp.mp4'],stdin=subprocess.PIPE,stderr=subprocess.DEVNULL)
+        ff=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1920x1080','-r','30','-i','-','-c:v','libx264','-preset',os.environ.get('PRESET','superfast'),'-crf','22','-pix_fmt','yuv420p',out+'.tmp.mp4'],stdin=subprocess.PIPE,stderr=subprocess.DEVNULL)
         await pg.evaluate("document.getElementById('grain').style.display='none'");cdp=await pg.context.new_cdp_session(pg);import base64
         for f in range(a,b):
             await pg.evaluate(f'render({f/FPS})')

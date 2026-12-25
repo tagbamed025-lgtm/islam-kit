@@ -202,7 +202,7 @@ CHAP = sorted([[pz(li) - 0.3, ls(li + 1) - 0.3, num, NAMES[num]] for li, num in 
 QUR = []
 for c in QURAN:
     a = pz(c['line'], c.get('word')) + .35
-    QUR.append({'t0': a, 't1': a + c['dur'], 'ref': c['ref'], 'ar': c['ar'], 'fr': c['fr']})
+    QUR.append({'t0': a, 't1': a + c['dur'], 'ref': c['ref'], 'ar': c['ar'], 'fr': c['fr'], **{k: c[k] for k in ('rec', 'parts', 'audio') if k in c}})
 MUTE = [[q['t0'] - .1, q['t1'] + .1] for q in QUR]
 for li, wa in globals().get('QUIET', []):             # parole du Coran dite par la voix : (ligne, 1er mot ou None)
     MUTE.append([(ls(li) if wa is None else wt(li, wa)) - .5, le(li) + .3])

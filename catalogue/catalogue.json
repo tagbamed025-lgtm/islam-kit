@@ -1602,7 +1602,7 @@
       "titre": "S'ils regardent sous leurs pieds, ils nous verront… | Abû Bakr as-Siddîq",
       "statut": "monté (25/12/2026) — relecture par une personne de confiance avant publication",
       "date": "2026-12-25",
-      "duree_s": 182.1,
+      "duree_s": 188.8,
       "format": "16:9",
       "style": "cinéma (vidéo longue)",
       "sources": "Sahîh al-Bukhârî 3653 et 3615 ; Coran 9:40 (trad. Hamidullah)",
@@ -1613,7 +1613,9 @@
       "reference_mp4": "references/videos/VID-03-musab.mp4",
       "mp4_final": null,
       "dossier_pc": "01 SABIL NOUR/3 mois a venir/FR/Histoire_long_video_vendredi/VID-09-abu-bakr/",
-      "moteur": "moteur/video-longue-commun/VID-09-abu-bakr/"
+      "moteur": "moteur/video-longue-commun/VID-09-abu-bakr/",
+      "audio_recitation": "audio/recitations/VID-09-abu-bakr.mp3",
+      "recitateur": "Mishary Alafasy"
     },
     {
       "id": "VID-10-kab",
@@ -1621,7 +1623,7 @@
       "titre": "Il aurait pu mentir comme les autres… il a dit la vérité | Ka'b ibn Mâlik",
       "statut": "monté (25/12/2026) — relecture par une personne de confiance avant publication",
       "date": "2026-12-25",
-      "duree_s": 354.0,
+      "duree_s": 359.4,
       "format": "16:9",
       "style": "cinéma (vidéo longue)",
       "sources": "Sahîh al-Bukhârî 4418 (récit de Ka'b lui-même) ; Coran 9:118 (trad. Hamidullah)",
@@ -1632,7 +1634,9 @@
       "reference_mp4": "references/videos/VID-03-musab.mp4",
       "mp4_final": null,
       "dossier_pc": "01 SABIL NOUR/3 mois a venir/FR/Histoire_long_video_vendredi/VID-10-kab/",
-      "moteur": "moteur/video-longue-commun/VID-10-kab/"
+      "moteur": "moteur/video-longue-commun/VID-10-kab/",
+      "audio_recitation": "audio/recitations/VID-10-kab.mp3",
+      "recitateur": "Mishary Alafasy"
     },
     {
       "id": "VID-11-abu-dharr",
@@ -1774,7 +1778,7 @@
       "titre": "La nuit avant la bataille, il a confié deux choses à son fils… | Le père de Jâbir",
       "statut": "monté (25/12/2026) — relecture par une personne de confiance avant publication",
       "date": "2026-12-25",
-      "duree_s": 218.3,
+      "duree_s": 229.5,
       "format": "16:9",
       "style": "cinéma (vidéo longue)",
       "sources": "Sahîh al-Bukhârî 1351, 1244 et 2781 ; Jâmi' at-Tirmidhî 3010 (hasan) ; Coran 3:169 (trad. Hamidullah)",
@@ -1785,7 +1789,9 @@
       "reference_mp4": "references/videos/VID-03-musab.mp4",
       "mp4_final": null,
       "dossier_pc": "01 SABIL NOUR/3 mois a venir/FR/Histoire_long_video_vendredi/VID-18-abdullah-amr/",
-      "moteur": "moteur/video-longue-commun/VID-18-abdullah-amr/"
+      "moteur": "moteur/video-longue-commun/VID-18-abdullah-amr/",
+      "audio_recitation": "audio/recitations/VID-18-abdullah-amr.mp3",
+      "recitateur": "Mishary Alafasy"
     },
     {
       "id": "REC-12-fatiha-1",
@@ -2063,7 +2069,7 @@
       "titre": "Il aurait voulu mentir sur le Prophète… devant l'empereur, il a dit la vérité | Abû Sufyân",
       "statut": "monté (25/12/2026) — relecture par une personne de confiance avant publication",
       "date": "2026-12-25",
-      "duree_s": 257.2,
+      "duree_s": 287.3,
       "format": "16:9",
       "style": "cinéma (vidéo longue)",
       "sources": "Sahîh al-Bukhârî 7 ; Coran 3:64 (trad. Hamidullah)",
@@ -2074,7 +2080,9 @@
       "reference_mp4": "references/videos/VID-03-musab.mp4",
       "mp4_final": null,
       "dossier_pc": "01 SABIL NOUR/3 mois a venir/FR/Histoire_long_video_vendredi/VID-19-abu-sufyan/",
-      "moteur": "moteur/video-longue-commun/VID-19-abu-sufyan/"
+      "moteur": "moteur/video-longue-commun/VID-19-abu-sufyan/",
+      "audio_recitation": "audio/recitations/VID-19-abu-sufyan.mp3",
+      "recitateur": "Mishary Alafasy"
     },
     {
       "id": "VID-20-umm-salama",
@@ -2082,7 +2090,7 @@
       "titre": "Personne ne bougeait… son conseil a tout changé | Umm Salama",
       "statut": "monté (25/12/2026) — relecture par une personne de confiance avant publication",
       "date": "2026-12-25",
-      "duree_s": 188.1,
+      "duree_s": 191.4,
       "format": "16:9",
       "style": "cinéma (vidéo longue)",
       "sources": "Sahîh Muslim 918 ; Sahîh al-Bukhârî 2731 et 2732 ; Coran 2:156 (trad. Hamidullah)",
@@ -2093,7 +2101,9 @@
       "reference_mp4": "references/videos/VID-03-musab.mp4",
       "mp4_final": null,
       "dossier_pc": "01 SABIL NOUR/3 mois a venir/FR/Histoire_long_video_vendredi/VID-20-umm-salama/",
-      "moteur": "moteur/video-longue-commun/VID-20-umm-salama/"
+      "moteur": "moteur/video-longue-commun/VID-20-umm-salama/",
+      "audio_recitation": "audio/recitations/VID-20-umm-salama.mp3",
+      "recitateur": "Mishary Alafasy"
     },
     {
       "id": "VID-21-amr-ibn-al-as",
