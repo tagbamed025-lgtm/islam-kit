@@ -8,7 +8,7 @@ Ramadan prévu le lundi 8 février 2027 (à un jour près), Aïd le 9 ou 10 mars
 | Compagnons (9) | COMP-22 à COMP-30 | 2 : 19/01 02/02 | 5 : 11/02 17/02 24/02 01/03 07/03 | 2 : 13/03 18/03 |
 | Vidéos du vendredi (4) | VID-24 à VID-27 | — | 4 : 12/02 19/02 26/02 05/03 | — |
 | Rappels (14) | RAP-21 à RAP-34 | 7 : 16/01 20/01 23/01 26/01 31/01 03/02 07/02 | 5 : 10/02 16/02 22/02 28/02 06/03 | 2 : 11/03 17/03 |
-| Récitations (14) | REC-27 à REC-40 | en cours dans la discussion principale | | |
+| Récitations (14) | REC-27 à REC-40 | **montées le 25/12/2026** : 4 avant | 9 pendant | 1 après |
 | Récits 3D (5) | à fixer | 1 : 27/01 | 3 : 13/02 21/02 04/03 | 1 : 15/03 |
 
 ## Thèmes demandés par Mo
@@ -23,7 +23,7 @@ Ramadan prévu le lundi 8 février 2027 (à un jour près), Aïd le 9 ou 10 mars
 1. Avant de proposer des sujets : `git pull`, puis lire le catalogue ET la section « Sujets retenus » ci-dessous.
 2. Dès que Mo valide des sujets, les écrire dans « Sujets retenus » et pousser aussitôt.
 3. Plusieurs discussions poussent en même temps : toujours `git pull --rebase` juste avant de pousser, garder les lignes des autres en cas de conflit, ne jamais forcer (`--force`).
-4. N'utiliser que ses identifiants réservés. Ne pas modifier `docs/PLANNING_YOUTUBE.csv` : la discussion principale y ajoutera les vidéos finies.
+4. N'utiliser que ses identifiants réservés. Ne pas modifier `PLANNING_YOUTUBE.csv` (lot 1, tenu par Claude Code). Les vidéos Ramadan finies vont dans `docs/PLANNING_RAMADAN.csv`, mêmes colonnes, une ligne par vidéo.
 5. Pas de « Jour 1, Jour 2 » dans les titres.
 
 ## Rangement sur l'ordinateur de Mo
