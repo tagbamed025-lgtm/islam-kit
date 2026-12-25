@@ -114,7 +114,7 @@ Total : 2 vidéos du vendredi, 2 reels compagnons, 2 reels hadith, 2 récitation
 ### Plan Ramadan 2027 (demandé par Mo le 25/12/2026) — À NE PAS OUBLIER
 - **Dates prévues** : début lundi 8 février 2027 (à un jour près, selon le croissant) ; Aïd el-Fitr le 9 ou 10 mars. À confirmer début février.
 - **Décision de Mo** : ne pas attendre le début du Ramadan. Trois temps : préparation dès mi-janvier, Ramadan, puis quelques jours après.
-- **Nombre de vidéos (calculé par Claude à la demande de Mo)** : 58, une par jour.
+- **Nombre de vidéos** : 60 (arrondi demandé par Mo) : les 58 du tableau, une par jour, + 2 récitations en deuxième vidéo du jour (20/02 et 06/03), donc 14 récitations.
 
 | | Préparation (15/01–07/02) | Pendant (08/02–09/03) | Après (10–18/03) | Total |
 |---|---|---|---|---|
@@ -324,6 +324,20 @@ Script sourcé → texte voix off → (Claude) voix ElevenLabs v3 → calcul des
 | REC-24-infitar-82-6-8 | Ô homme… qu'est-ce qui t'a trompé ? \| Sourate Al-Infitâr 82:6-8 | monté (25/12, Wadee' Al-Yamani, 29.7 s) — validé par Mo le 25/12 |
 | REC-25-hachr-59-22 | C'est Lui Allah… nulle divinité autre que Lui \| Sourate Al-Hachr 59:22 | monté (25/12, Abou Bakr Ash-Shâtirî, 18.0 s) — validé par Mo le 25/12 |
 | REC-26-tawba-9-51 | Rien ne nous atteindra… en dehors de ce qu'Allah a prescrit \| Sourate At-Tawba 9:51 | monté (25/12, Mishary Alafasy, 24.5 s) — validé par Mo le 25/12 |
+| REC-27-baqarah-2-183 | Le jeûne vous a été prescrit… voici pourquoi \| Sourate Al-Baqarah 2:183 | monté (25/12, Mishary Alafasy, 20.0 s), prévu le 2027-01-18 — à valider |
+| REC-28-nisa-4-110 | Tu as fauté ? Regarde ce que tu trouveras \| Sourate An-Nisâ' 4:110 | monté (25/12, Abou Bakr Ash-Shâtirî, 20.4 s), prévu le 2027-01-24 — à valider |
+| REC-29-muminun-23-1-3 | Ils ont réussi… et voici ce qu'ils évitent \| Sourate Al-Mu'minûn 23:1-3 | monté (25/12, Wadee' Al-Yamani, 22.1 s), prévu le 2027-01-30 — à valider |
+| REC-30-sad-38-29 | Tu lis le Coran… mais le médites-tu ? \| Sourate Sâd 38:29 | monté (25/12, Mishary Alafasy, 21.9 s), prévu le 2027-02-04 — à valider |
+| REC-31-baqarah-2-185 | Le mois de Ramadan… le mois du Coran \| Sourate Al-Baqarah 2:185 | monté (25/12, Abou Bakr Ash-Shâtirî, 51.1 s), prévu le 2027-02-08 — à valider |
+| REC-32-ahzab-33-41-43 | Évoque Allah… matin et soir \| Sourate Al-Ahzâb 33:41-43 | monté (25/12, Mishary Alafasy, 35.3 s), prévu le 2027-02-14 — à valider |
+| REC-33-imran-3-133 | Un Paradis large comme les cieux et la terre \| Sourate Âl 'Imrân 3:133 | monté (25/12, Abou Bakr Ash-Shâtirî, 22.7 s), prévu le 2027-02-18 — à valider |
+| REC-34-isra-17-9 | Ce Coran te guide… le suis-tu ? \| Sourate Al-Isrâ' 17:9 | monté (25/12, Mishary Alafasy, 27.1 s), prévu le 2027-02-20 — à valider |
+| REC-35-insan-76-8-9 | Ils nourrissent les autres… sans rien attendre \| Sourate Al-Insân 76:8-9 | monté (25/12, Abou Bakr Ash-Shâtirî, 22.8 s), prévu le 2027-02-23 — à valider |
+| REC-36-qadr-97 | Une nuit meilleure que mille mois \| Sourate Al-Qadr 97 | monté (25/12, Wadee' Al-Yamani, 41.8 s), prévu le 2027-02-27 — à valider |
+| REC-37-baqarah-2-186 | « Je suis tout proche »… invoque-Le \| Sourate Al-Baqarah 2:186 | monté (25/12, Mishary Alafasy, 28.7 s), prévu le 2027-03-03 — à valider |
+| REC-38-sajda-32-16-17 | Ils quittent leur lit la nuit… pour Lui \| Sourate As-Sajda 32:16-17 | monté (25/12, Abou Bakr Ash-Shâtirî, 33.5 s), prévu le 2027-03-06 — à valider |
+| REC-39-zumar-39-10 | Une récompense… sans compter \| Sourate Az-Zumar 39:10 | monté (25/12, Mishary Alafasy, 29.8 s), prévu le 2027-03-09 — à valider |
+| REC-40-hijr-15-98-99 | Le Ramadan est fini… et maintenant ? \| Sourate Al-Hijr 15:98-99 | monté (25/12, Wadee' Al-Yamani, 21.5 s), prévu le 2027-03-14 — à valider |
 | PHO-lot-02-oct-dec (PHO-02 à PHO-19, ×18) | Lot de photos, 2/semaine du 13/10 au 10/12/2026 (hadiths + versets + 1 invocation) | livré (18 images rendues), relecture sources à faire |
 | VID-04-jafar | Il a fait pleurer un roi… avec un seul discours \| Ja'far ibn Abi Talib | **monté (FR), 4 min 58, livré le 10/10** — relecture avant publication ; voix EN prête |
 | VID-05-umar | Le Prophète a prié pour que cet homme devienne musulman… et Allah a répondu \| Umar ibn al-Khattab | **monté (FR), 2 min 40, livré le 10/10** — relecture avant publication ; voix EN prête |
@@ -435,3 +449,4 @@ Deux extraits de Mus'ab en reel : faits puis mis de côté (décision du 30/09).
 - 25/12/2026 : **récitations ajoutées aux 5 vidéos du vendredi dont le verset était muet** (demande de Mo) : VID-09 (9:40), VID-10 (9:118), VID-18 (3:169), VID-19 (3:64), VID-20 (2:156), récitateur Mishary Alafasy, audios everyayah.com rangés dans `audio/recitations/<ID>.mp3`. Avec VID-15, toutes les cartes Coran de VID-09 à VID-23 sont récitées. Coupe seulement au début d'un mot ; le texte affiché correspond exactement à ce qui est récité.
 - 25/12/2026 : moteur vidéo longue : dans `QURAN`, `audio` (récitation, posée seule 0,9 s après la carte par `mix.sh`), `rec` (nom du récitateur sous l'arche) et `parts` (verset long affiché en plusieurs parties calées sur la récitation). Durée de carte = récitation + 1,9 s.
 - 25/12/2026 : Mo prévoit un nouveau lot chaque vendredi, pour programmer au moins 6 mois. Mélange conseillé par Claude : 60 reels + 10 vidéos longues par lot (70 jours) ; le lot 2 n'a besoin que de 5 vidéos longues, 5 restent en réserve. Plan Ramadan et sixième format « Récits 3D » ajoutés au §5.
+- 25/12/2026 : **lot Ramadan, 14 récitations REC-27 à REC-40** : passages validés par Mo, montés avec `moteur/recitation-commun/cfg_ramadan_27_40.py`. Idée de Mo : partir des thèmes de ces versets pour écrire aussi des rappels (exemple : « Tu lis le Coran… mais le médites-tu ? »).
