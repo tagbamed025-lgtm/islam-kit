@@ -1,0 +1,8 @@
+ID = 'HAD-13-dernier-paradis'
+TAG = '13'
+TITLE = 'Le dernier homme à entrer au Paradis… sa réaction a fait rire le Prophète ﷺ'
+KEY = {'rire', 'plein', 'paradis', 'monde', 'dernier', 'rampant', 'rang', 'feu', 'dix'}
+CLIMAX = (7, 'dix')
+END = {'ar': 'فَإِنَّ لَكَ مِثْلَ الدُّنْيَا وَعَشَرَةَ أَمْثَالِهَا', 'fr': '« Tu auras l’équivalent de ce monde, et dix fois plus. »', 'src': 'SAHÎH MUSLIM · <span style="color:var(--gold)">186</span>'}
+THUMB = {'img': 'S01_dernier-paradis_1', 'L1': 'LE DERNIER À ENTRER…', 'L2': 'DIX FOIS LE MONDE.', 'pos': '50% 50%'}
+SHOTS = [(0, 'S02_dernier-paradis_1', [0.5, 0.45, 1.0, 0.5, 0.4, 1.22], {'bloom': [0.5, 0.4, 0.25]}), (1, 'S01_dernier-paradis_1', [0.45, 0.55, 1.22, 0.5, 0.5, 1.02], {'dark': 0.2}), (2, 'S02_dernier-paradis_1', [0.4, 0.5, 1.05, 0.6, 0.45, 1.28], {'bloom': [0.5, 0.35, 0.3]}), (3, 'S03_dernier-paradis_1', [0.6, 0.5, 1.25, 0.45, 0.5, 1.08], {}), ((3, 'semblera'), 'S03_dernier-paradis_1', [0.5, 0.45, 1.45, 0.5, 0.45, 1.7], {}), (4, 'S04_dernier-paradis_1', [0.45, 0.55, 1.22, 0.5, 0.5, 1.02], {}), (5, 'S02_dernier-paradis_1', [0.5, 0.45, 1.45, 0.5, 0.45, 1.7], {}), (6, 'S03_dernier-paradis_1', [0.6, 0.5, 1.25, 0.45, 0.5, 1.08], {'dark': 0.15}), (7, 'S05_dernier-paradis_1', [0.5, 0.45, 1.0, 0.5, 0.4, 1.22], {}), ((7, 'dix'), 'S06_dernier-paradis_1', [0.45, 0.55, 1.22, 0.5, 0.5, 1.02], {'bloom': [0.5, 0.3, 0.4], 'dust': 0.5}), (8, 'S07_dernier-paradis_1', [0.4, 0.5, 1.05, 0.6, 0.45, 1.28], {}), (9, 'S06_dernier-paradis_1', [0.45, 0.5, 1.7, 0.5, 0.5, 1.5], {'bloom': [0.5, 0.3, 0.3]}), (10, 'S07_dernier-paradis_1', [0.5, 0.45, 1.0, 0.5, 0.4, 1.22], {'bloom': [0.5, 0.25, 0.25]})]

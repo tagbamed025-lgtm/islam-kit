@@ -1,0 +1,8 @@
+ID = 'HAD-14-cendres-vent'
+TAG = '14'
+TITLE = "Il avait tellement peur d'Allah… qu'il a demandé qu'on disperse ses cendres"
+KEY = {'péché', 'poussière', 'brûlez-moi', 'pardonna', 'debout', 'mort', 'seigneur', 'crainte', 'vent', 'rassembler'}
+CLIMAX = (8, 'pardonna')
+END = {'ar': 'قَالَ يَا رَبِّ، خَشْيَتُكَ \u200f.\u200f فَغَفَرَ لَهُ', 'fr': 'Il dit : « Ô mon Seigneur, la crainte de Toi. » Et Il lui pardonna.', 'src': 'SAHÎH AL-BUKHÂRÎ · <span style="color:var(--gold)">3481</span>'}
+THUMB = {'img': 'S04_cendres-vent_1', 'L1': "IL AVAIT PEUR D'ALLAH…", 'L2': 'ET ALLAH LUI A PARDONNÉ.', 'pos': '50% 50%'}
+SHOTS = [(0, 'S02_cendres-vent_1', [0.5, 0.45, 1.0, 0.5, 0.4, 1.22], {'dark': 0.2}), (1, 'S01_cendres-vent_1', [0.45, 0.55, 1.22, 0.5, 0.5, 1.02], {}), ((1, 'brûlez'), 'S03_cendres-vent_1', [0.4, 0.5, 1.05, 0.6, 0.45, 1.28], {'dark': 0.2}), ((1, 'dispersez'), 'S04_cendres-vent_1', [0.6, 0.5, 1.25, 0.45, 0.5, 1.08], {}), (2, 'S02_cendres-vent_1', [0.5, 0.45, 1.45, 0.5, 0.45, 1.7], {'dark': 0.3}), (3, 'S03_cendres-vent_1', [0.45, 0.55, 1.22, 0.5, 0.5, 1.02], {}), ((3, 'fils'), 'S04_cendres-vent_1', [0.4, 0.5, 1.05, 0.6, 0.45, 1.28], {'dust': 0.4}), (4, 'S05_cendres-vent_1', [0.6, 0.5, 1.25, 0.45, 0.5, 1.08], {'bloom': [0.5, 0.4, 0.3], 'dust': 0.6}), (5, 'S06_cendres-vent_1', [0.5, 0.45, 1.0, 0.5, 0.4, 1.22], {'bloom': [0.5, 0.4, 0.25]}), (6, 'S06_cendres-vent_1', [0.45, 0.5, 1.7, 0.5, 0.5, 1.5], {}), (7, 'S06_cendres-vent_1', [0.4, 0.5, 1.05, 0.6, 0.45, 1.28], {'bloom': [0.5, 0.35, 0.35]}), (8, 'S07_cendres-vent_1', [0.6, 0.5, 1.25, 0.45, 0.5, 1.08], {'bloom': [0.5, 0.45, 0.3]})]

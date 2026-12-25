@@ -1,0 +1,8 @@
+ID = 'HAD-12-nuage-jardin'
+TAG = '12'
+TITLE = "Une voix dans le nuage a dit : « Arrose le jardin d'un tel »"
+KEY = {'fermier', 'voix', 'désertique', 'aumône', 'famille', 'nom', 'terre', 'jardin', 'arrose', 'ruisseau', 'nuage', 'tiers'}
+CLIMAX = (12, 'aumône')
+END = {'ar': 'فَسَمِعَ صَوْتًا فِي سَحَابَةٍ اسْقِ حَدِيقَةَ فُلاَنٍ', 'fr': 'Il entendit une voix dans un nuage : « Arrose le jardin d’un tel. »', 'src': 'SAHÎH MUSLIM · <span style="color:var(--gold)">2984</span>'}
+THUMB = {'img': 'S02_nuage-jardin_1', 'L1': 'UNE VOIX DANS LE NUAGE…', 'L2': '« ARROSE SON JARDIN. »', 'pos': '50% 50%'}
+SHOTS = [(0, 'S01_nuage-jardin_1', [0.5, 0.45, 1.0, 0.5, 0.4, 1.22], {'dust': 0.4}), (1, 'S02_nuage-jardin_1', [0.45, 0.55, 1.22, 0.5, 0.5, 1.02], {'dark': 0.15}), ((1, 'Arrose'), 'S02_nuage-jardin_1', [0.5, 0.45, 1.45, 0.5, 0.45, 1.7], {'bloom': [0.5, 0.3, 0.3]}), (2, 'S03_nuage-jardin_1', [0.6, 0.5, 1.25, 0.45, 0.5, 1.08], {}), (3, 'S04_nuage-jardin_1', [0.5, 0.45, 1.0, 0.5, 0.4, 1.22], {}), (4, 'S05_nuage-jardin_1', [0.45, 0.55, 1.22, 0.5, 0.5, 1.02], {}), (5, 'S06_nuage-jardin_1', [0.4, 0.5, 1.05, 0.6, 0.45, 1.28], {}), (6, 'S06_nuage-jardin_1', [0.45, 0.5, 1.7, 0.5, 0.5, 1.5], {}), (7, 'S06_nuage-jardin_1', [0.5, 0.45, 1.0, 0.5, 0.4, 1.22], {}), (8, 'S05_nuage-jardin_1', [0.45, 0.5, 1.7, 0.5, 0.5, 1.5], {}), (9, 'S05_nuage-jardin_1', [0.4, 0.5, 1.05, 0.6, 0.45, 1.28], {}), (10, 'S08_nuage-jardin_1', [0.6, 0.5, 1.25, 0.45, 0.5, 1.08], {}), (11, 'S07_nuage-jardin_1', [0.5, 0.45, 1.0, 0.5, 0.4, 1.22], {}), (12, 'S07_nuage-jardin_1', [0.45, 0.5, 1.7, 0.5, 0.5, 1.5], {}), ((12, 'remets'), 'S08_nuage-jardin_1', [0.4, 0.5, 1.05, 0.6, 0.45, 1.28], {'bloom': [0.5, 0.25, 0.3]})]

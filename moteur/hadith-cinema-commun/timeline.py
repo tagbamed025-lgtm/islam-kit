@@ -48,10 +48,20 @@ for i in range(len(FLAT) - 1):
     CUTS.append((at, max(0.0, tg - nat), FLAT[i][0], FLAT[i][1], nat))
 CUTS.sort()
 def NT(t): return LEAD + t + sum(d for c, d, *_ in CUTS if c < t)
-parts = [np.zeros(int(LEAD * SR))]; prev = 0
+# raccords sans clic (25/12/2026) : fondu de 12 ms de part et d'autre de chaque silence inséré
+FADE = int(0.012 * SR)
+def fade(seg, a_in, a_out):
+    seg = seg.copy(); n = min(FADE, len(seg) // 2)
+    if n > 0:
+        if a_in: seg[:n] *= np.linspace(0, 1, n)
+        if a_out: seg[-n:] *= np.linspace(1, 0, n)
+    return seg
+parts = [np.zeros(int(LEAD * SR))]; prev = 0; first = True
 for c, d, *_ in CUTS:
-    ci = int(c * SR); parts.append(v[prev:ci]); parts.append(np.zeros(int(d * SR))); prev = ci
-parts.append(v[prev:]); voice = np.concatenate(parts)
+    ci = int(c * SR)
+    if d > 0:
+        parts.append(fade(v[prev:ci], not first, True)); parts.append(np.zeros(int(d * SR))); prev = ci; first = False
+parts.append(fade(v[prev:], not first, False)); voice = np.concatenate(parts)
 VEND = (np.nonzero(np.abs(voice) > 10 ** (-45 / 20))[0][-1]) / SR
 GSTART = VEND + FINAL_SIL; HSTART = GSTART + END_CARD; DUR = HSTART + SUB_CARD
 voice = np.concatenate([voice, np.zeros(int(DUR * SR) + SR)])[:int(DUR * SR)]
