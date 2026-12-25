@@ -48,7 +48,7 @@ Ramadan prévu le lundi 8 février 2027 (à un jour près), Aïd le 9 ou 10 mars
 - HAD-38-ne-sois-pas · 10/03/2027 · « Ne sois pas comme un tel… » : la mise en garde après le Ramadan · Sahîh al-Bukhârî 1152, 'Abdullâh ibn 'Amr ibn al-'Âs (validé par Mo le 25/12/2026)
 - HAD-39-six-jours · 16/03/2027 · Six jours après le Ramadan… comme une année entière · Sahîh Muslim 1164, Abû Ayyûb al-Ansârî (validé par Mo le 25/12/2026)
 
-### Vidéos du vendredi (validé par Mo le 25/12/2026 : 5 vidéos, voix lancées)
+### Vidéos du vendredi (validé par Mo le 25/12/2026 : 5 vidéos, **montées le 25/12/2026**)
 - VID-24-talha (12/02) : rêve de Talha, les deux amis, un Ramadan de plus — Ibn Mâjah 3925
 - VID-25-zayd-coran (19/02) : Zayd ibn Thâbit rassemble le Coran — Bukhârî 4986, Coran 9:128
 - VID-26-abu-said (26/02) : la nuit de pluie, Laylat al-Qadr — Bukhârî 2018, Coran 97:3
