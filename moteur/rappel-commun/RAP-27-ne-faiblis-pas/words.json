@@ -1,0 +1,530 @@
+{
+ "text": " Nohramadan arrive. Tu as peur de ne pas tenir? Le prophète que la paix et le salut de Allah soient sur lui a dit. Attache-toi à ce qui t'est utile. Demande l'aide de Allah et ne baisse pas les bras. Fais ce qui t'est utile. Demande lui la force. Et si un jour est plus dur que les autres, relève-toi le lendemain. Tu n'es pas seul. Demande son aide.",
+ "chunks": [
+  {
+   "text": " Nohramadan",
+   "timestamp": [
+    0,
+    0.5
+   ]
+  },
+  {
+   "text": " arrive.",
+   "timestamp": [
+    0.5,
+    1.42
+   ]
+  },
+  {
+   "text": " Tu",
+   "timestamp": [
+    1.42,
+    1.58
+   ]
+  },
+  {
+   "text": " as",
+   "timestamp": [
+    1.58,
+    1.7
+   ]
+  },
+  {
+   "text": " peur",
+   "timestamp": [
+    1.7,
+    1.84
+   ]
+  },
+  {
+   "text": " de",
+   "timestamp": [
+    1.84,
+    1.96
+   ]
+  },
+  {
+   "text": " ne",
+   "timestamp": [
+    1.96,
+    2.04
+   ]
+  },
+  {
+   "text": " pas",
+   "timestamp": [
+    2.04,
+    2.16
+   ]
+  },
+  {
+   "text": " tenir?",
+   "timestamp": [
+    2.16,
+    2.98
+   ]
+  },
+  {
+   "text": " Le",
+   "timestamp": [
+    3.06,
+    3.26
+   ]
+  },
+  {
+   "text": " prophète",
+   "timestamp": [
+    3.26,
+    3.66
+   ]
+  },
+  {
+   "text": " que",
+   "timestamp": [
+    3.66,
+    3.84
+   ]
+  },
+  {
+   "text": " la",
+   "timestamp": [
+    3.84,
+    3.96
+   ]
+  },
+  {
+   "text": " paix",
+   "timestamp": [
+    3.96,
+    4.14
+   ]
+  },
+  {
+   "text": " et",
+   "timestamp": [
+    4.14,
+    4.24
+   ]
+  },
+  {
+   "text": " le",
+   "timestamp": [
+    4.24,
+    4.3
+   ]
+  },
+  {
+   "text": " salut",
+   "timestamp": [
+    4.3,
+    4.46
+   ]
+  },
+  {
+   "text": " de",
+   "timestamp": [
+    4.46,
+    4.6
+   ]
+  },
+  {
+   "text": " Allah",
+   "timestamp": [
+    4.6,
+    4.76
+   ]
+  },
+  {
+   "text": " soient",
+   "timestamp": [
+    4.76,
+    4.96
+   ]
+  },
+  {
+   "text": " sur",
+   "timestamp": [
+    4.96,
+    5.18
+   ]
+  },
+  {
+   "text": " lui",
+   "timestamp": [
+    5.18,
+    5.36
+   ]
+  },
+  {
+   "text": " a",
+   "timestamp": [
+    5.36,
+    5.76
+   ]
+  },
+  {
+   "text": " dit.",
+   "timestamp": [
+    5.76,
+    6.68
+   ]
+  },
+  {
+   "text": " Attache",
+   "timestamp": [
+    6.84,
+    7.1
+   ]
+  },
+  {
+   "text": "-toi",
+   "timestamp": [
+    7.1,
+    7.26
+   ]
+  },
+  {
+   "text": " à",
+   "timestamp": [
+    7.26,
+    7.38
+   ]
+  },
+  {
+   "text": " ce",
+   "timestamp": [
+    7.38,
+    7.46
+   ]
+  },
+  {
+   "text": " qui",
+   "timestamp": [
+    7.46,
+    7.58
+   ]
+  },
+  {
+   "text": " t",
+   "timestamp": [
+    7.58,
+    7.64
+   ]
+  },
+  {
+   "text": "'est",
+   "timestamp": [
+    7.64,
+    7.68
+   ]
+  },
+  {
+   "text": " utile.",
+   "timestamp": [
+    7.68,
+    8.72
+   ]
+  },
+  {
+   "text": " Demande",
+   "timestamp": [
+    8.96,
+    9.18
+   ]
+  },
+  {
+   "text": " l",
+   "timestamp": [
+    9.18,
+    9.3
+   ]
+  },
+  {
+   "text": "'aide",
+   "timestamp": [
+    9.3,
+    9.32
+   ]
+  },
+  {
+   "text": " de",
+   "timestamp": [
+    9.32,
+    9.48
+   ]
+  },
+  {
+   "text": " Allah",
+   "timestamp": [
+    9.48,
+    9.68
+   ]
+  },
+  {
+   "text": " et",
+   "timestamp": [
+    9.68,
+    10.42
+   ]
+  },
+  {
+   "text": " ne",
+   "timestamp": [
+    10.42,
+    10.56
+   ]
+  },
+  {
+   "text": " baisse",
+   "timestamp": [
+    10.56,
+    10.7
+   ]
+  },
+  {
+   "text": " pas",
+   "timestamp": [
+    10.7,
+    10.88
+   ]
+  },
+  {
+   "text": " les",
+   "timestamp": [
+    10.88,
+    11
+   ]
+  },
+  {
+   "text": " bras.",
+   "timestamp": [
+    11,
+    12.14
+   ]
+  },
+  {
+   "text": " Fais",
+   "timestamp": [
+    12.3,
+    12.5
+   ]
+  },
+  {
+   "text": " ce",
+   "timestamp": [
+    12.5,
+    12.66
+   ]
+  },
+  {
+   "text": " qui",
+   "timestamp": [
+    12.66,
+    12.76
+   ]
+  },
+  {
+   "text": " t",
+   "timestamp": [
+    12.76,
+    12.84
+   ]
+  },
+  {
+   "text": "'est",
+   "timestamp": [
+    12.84,
+    12.86
+   ]
+  },
+  {
+   "text": " utile.",
+   "timestamp": [
+    12.86,
+    13.7
+   ]
+  },
+  {
+   "text": " Demande",
+   "timestamp": [
+    13.94,
+    14.12
+   ]
+  },
+  {
+   "text": " lui",
+   "timestamp": [
+    14.12,
+    14.22
+   ]
+  },
+  {
+   "text": " la",
+   "timestamp": [
+    14.22,
+    14.38
+   ]
+  },
+  {
+   "text": " force.",
+   "timestamp": [
+    14.38,
+    15.1
+   ]
+  },
+  {
+   "text": " Et",
+   "timestamp": [
+    15.5,
+    15.66
+   ]
+  },
+  {
+   "text": " si",
+   "timestamp": [
+    15.66,
+    15.78
+   ]
+  },
+  {
+   "text": " un",
+   "timestamp": [
+    15.78,
+    15.98
+   ]
+  },
+  {
+   "text": " jour",
+   "timestamp": [
+    15.98,
+    16.14
+   ]
+  },
+  {
+   "text": " est",
+   "timestamp": [
+    16.14,
+    16.3
+   ]
+  },
+  {
+   "text": " plus",
+   "timestamp": [
+    16.3,
+    16.46
+   ]
+  },
+  {
+   "text": " dur",
+   "timestamp": [
+    16.46,
+    16.62
+   ]
+  },
+  {
+   "text": " que",
+   "timestamp": [
+    16.62,
+    16.76
+   ]
+  },
+  {
+   "text": " les",
+   "timestamp": [
+    16.76,
+    16.94
+   ]
+  },
+  {
+   "text": " autres,",
+   "timestamp": [
+    16.94,
+    17.96
+   ]
+  },
+  {
+   "text": " relève",
+   "timestamp": [
+    18.06,
+    18.24
+   ]
+  },
+  {
+   "text": "-toi",
+   "timestamp": [
+    18.24,
+    18.38
+   ]
+  },
+  {
+   "text": " le",
+   "timestamp": [
+    18.38,
+    18.54
+   ]
+  },
+  {
+   "text": " lendemain.",
+   "timestamp": [
+    18.54,
+    19.64
+   ]
+  },
+  {
+   "text": " Tu",
+   "timestamp": [
+    19.64,
+    19.86
+   ]
+  },
+  {
+   "text": " n",
+   "timestamp": [
+    19.86,
+    19.96
+   ]
+  },
+  {
+   "text": "'es",
+   "timestamp": [
+    19.96,
+    19.98
+   ]
+  },
+  {
+   "text": " pas",
+   "timestamp": [
+    19.98,
+    20.12
+   ]
+  },
+  {
+   "text": " seul.",
+   "timestamp": [
+    20.12,
+    20.88
+   ]
+  },
+  {
+   "text": " Demande",
+   "timestamp": [
+    21.04,
+    21.32
+   ]
+  },
+  {
+   "text": " son",
+   "timestamp": [
+    21.32,
+    21.52
+   ]
+  },
+  {
+   "text": " aide.",
+   "timestamp": [
+    21.52,
+    26.28
+   ]
+  }
+ ]
+}

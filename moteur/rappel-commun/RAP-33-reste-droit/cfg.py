@@ -1,0 +1,7 @@
+ID = 'RAP-33-reste-droit'
+TAG = '33'
+TITLE = "Le Ramadan est terminé… qu'est-ce que tu gardes ? – Rappel"
+VOICE = "Le Ramadan est terminé. Et toi… qu'est-ce que tu gardes ? Un homme a demandé au Prophète que la paix et le salut d'Allah soient sur lui une parole sur l'islam, après laquelle il n'aurait plus à interroger personne. Il lui a répondu : « Dis : je crois en Allah… puis reste droit. » Croire, et tenir. Choisis une seule bonne habitude de ce mois… et ne la lâche plus."
+SCENES = [{'kind': 'c', 'obj': 'lanterne', 'anim': 'drop', 'lines': ['LE RAMADAN', 'EST *TERMINÉ.', "ET TOI… QU'EST-CE", 'QUE TU *GARDES\xa0?']}, {'kind': 'q', 'chip': 'HADITH', 'ar': 'قُلْ لِي فِي الإِسْلاَمِ قَوْلاً<br>لاَ أَسْأَلُ عَنْهُ أَحَدًا بَعْدَكَ', 'lines': ['~Un homme a demandé au Prophète ﷺ|paix', "une *parole sur l'islam,", "après laquelle il n'aurait", 'plus à *interroger', 'personne.']}, {'kind': 'q', 'chip': 'HADITH', 'ar': 'قُلْ آمَنْتُ بِاللَّهِ فَاسْتَقِمْ', 'lines': ['~Il lui a répondu\xa0:', '«\xa0Dis\xa0: je *crois', 'en Allah…', 'puis *reste *droit.\xa0»'], 'src': 'Sahîh Muslim 38'}, {'kind': 'c', 'obj': 'porte', 'anim': 'door', 'lines': ['*CROIRE,', 'ET *TENIR.']}, {'kind': 'c', 'obj': 'pousse', 'anim': 'drop', 'lines': ['CHOISIS UNE SEULE', 'BONNE *HABITUDE', 'DE CE MOIS…', 'ET NE LA *LÂCHE PLUS.']}]
+SOURCES = "Sahîh Muslim 38<br><span style='font-size:42px;opacity:.8'>rapporté par Sufyân ibn 'Abdillâh</span>"
+THUMB = {'obj': 'pousse', 'l1': 'ET APRÈS ?', 'l2': "QU'EST-CE QUE TU GARDES ?", 'l3': 'LE RAMADAN EST TERMINÉ'}

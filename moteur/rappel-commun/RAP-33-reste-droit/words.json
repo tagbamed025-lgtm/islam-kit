@@ -1,0 +1,502 @@
+{
+ "text": " Le ramadan est terminé. Et toi, qu'est-ce que tu gardes? Un homme a demandé au prophète que la paix et le salut d'Allah soient sur lui une parole sur l'islam après laquelle il n'aurait plus à interroger personne. Il lui a répondu, dit, je crois en Allah puis reste droit. Croire et tenir. Choisis une seule bonne habitude de ce mois et ne la lâche plus.",
+ "chunks": [
+  {
+   "text": " Le",
+   "timestamp": [
+    0,
+    0.16
+   ]
+  },
+  {
+   "text": " ramadan",
+   "timestamp": [
+    0.16,
+    0.42
+   ]
+  },
+  {
+   "text": " est",
+   "timestamp": [
+    0.42,
+    0.6
+   ]
+  },
+  {
+   "text": " terminé.",
+   "timestamp": [
+    0.6,
+    1.52
+   ]
+  },
+  {
+   "text": " Et",
+   "timestamp": [
+    1.6,
+    1.76
+   ]
+  },
+  {
+   "text": " toi,",
+   "timestamp": [
+    1.76,
+    2.42
+   ]
+  },
+  {
+   "text": " qu",
+   "timestamp": [
+    2.42,
+    2.54
+   ]
+  },
+  {
+   "text": "'est",
+   "timestamp": [
+    2.54,
+    2.58
+   ]
+  },
+  {
+   "text": "-ce",
+   "timestamp": [
+    2.58,
+    2.66
+   ]
+  },
+  {
+   "text": " que",
+   "timestamp": [
+    2.66,
+    2.72
+   ]
+  },
+  {
+   "text": " tu",
+   "timestamp": [
+    2.72,
+    2.84
+   ]
+  },
+  {
+   "text": " gardes?",
+   "timestamp": [
+    2.84,
+    3.74
+   ]
+  },
+  {
+   "text": " Un",
+   "timestamp": [
+    3.74,
+    3.92
+   ]
+  },
+  {
+   "text": " homme",
+   "timestamp": [
+    3.92,
+    4.1
+   ]
+  },
+  {
+   "text": " a",
+   "timestamp": [
+    4.1,
+    4.18
+   ]
+  },
+  {
+   "text": " demandé",
+   "timestamp": [
+    4.18,
+    4.48
+   ]
+  },
+  {
+   "text": " au",
+   "timestamp": [
+    4.48,
+    4.66
+   ]
+  },
+  {
+   "text": " prophète",
+   "timestamp": [
+    4.66,
+    5.04
+   ]
+  },
+  {
+   "text": " que",
+   "timestamp": [
+    5.04,
+    5.2
+   ]
+  },
+  {
+   "text": " la",
+   "timestamp": [
+    5.2,
+    5.34
+   ]
+  },
+  {
+   "text": " paix",
+   "timestamp": [
+    5.34,
+    5.46
+   ]
+  },
+  {
+   "text": " et",
+   "timestamp": [
+    5.46,
+    5.54
+   ]
+  },
+  {
+   "text": " le",
+   "timestamp": [
+    5.54,
+    5.6
+   ]
+  },
+  {
+   "text": " salut",
+   "timestamp": [
+    5.6,
+    5.8
+   ]
+  },
+  {
+   "text": " d",
+   "timestamp": [
+    5.8,
+    5.96
+   ]
+  },
+  {
+   "text": "'Allah",
+   "timestamp": [
+    5.96,
+    6.08
+   ]
+  },
+  {
+   "text": " soient",
+   "timestamp": [
+    6.08,
+    6.32
+   ]
+  },
+  {
+   "text": " sur",
+   "timestamp": [
+    6.32,
+    6.56
+   ]
+  },
+  {
+   "text": " lui",
+   "timestamp": [
+    6.56,
+    6.72
+   ]
+  },
+  {
+   "text": " une",
+   "timestamp": [
+    6.72,
+    7.38
+   ]
+  },
+  {
+   "text": " parole",
+   "timestamp": [
+    7.38,
+    7.66
+   ]
+  },
+  {
+   "text": " sur",
+   "timestamp": [
+    7.82,
+    7.96
+   ]
+  },
+  {
+   "text": " l",
+   "timestamp": [
+    7.96,
+    8.08
+   ]
+  },
+  {
+   "text": "'islam",
+   "timestamp": [
+    8.08,
+    8.38
+   ]
+  },
+  {
+   "text": " après",
+   "timestamp": [
+    8.38,
+    9.22
+   ]
+  },
+  {
+   "text": " laquelle",
+   "timestamp": [
+    9.22,
+    9.46
+   ]
+  },
+  {
+   "text": " il",
+   "timestamp": [
+    9.46,
+    9.62
+   ]
+  },
+  {
+   "text": " n",
+   "timestamp": [
+    9.62,
+    9.74
+   ]
+  },
+  {
+   "text": "'aurait",
+   "timestamp": [
+    9.74,
+    9.84
+   ]
+  },
+  {
+   "text": " plus",
+   "timestamp": [
+    9.84,
+    10.04
+   ]
+  },
+  {
+   "text": " à",
+   "timestamp": [
+    10.04,
+    10.2
+   ]
+  },
+  {
+   "text": " interroger",
+   "timestamp": [
+    10.2,
+    10.58
+   ]
+  },
+  {
+   "text": " personne.",
+   "timestamp": [
+    10.58,
+    11.62
+   ]
+  },
+  {
+   "text": " Il",
+   "timestamp": [
+    11.98,
+    12.22
+   ]
+  },
+  {
+   "text": " lui",
+   "timestamp": [
+    12.22,
+    12.34
+   ]
+  },
+  {
+   "text": " a",
+   "timestamp": [
+    12.34,
+    12.4
+   ]
+  },
+  {
+   "text": " répondu,",
+   "timestamp": [
+    12.4,
+    13.42
+   ]
+  },
+  {
+   "text": " dit,",
+   "timestamp": [
+    13.42,
+    14.56
+   ]
+  },
+  {
+   "text": " je",
+   "timestamp": [
+    14.56,
+    14.74
+   ]
+  },
+  {
+   "text": " crois",
+   "timestamp": [
+    14.74,
+    15.02
+   ]
+  },
+  {
+   "text": " en",
+   "timestamp": [
+    15.02,
+    15.24
+   ]
+  },
+  {
+   "text": " Allah",
+   "timestamp": [
+    15.24,
+    15.52
+   ]
+  },
+  {
+   "text": " puis",
+   "timestamp": [
+    15.52,
+    16.38
+   ]
+  },
+  {
+   "text": " reste",
+   "timestamp": [
+    16.38,
+    16.7
+   ]
+  },
+  {
+   "text": " droit.",
+   "timestamp": [
+    16.7,
+    17.28
+   ]
+  },
+  {
+   "text": " Croire",
+   "timestamp": [
+    18.12,
+    18.66
+   ]
+  },
+  {
+   "text": " et",
+   "timestamp": [
+    18.66,
+    19.24
+   ]
+  },
+  {
+   "text": " tenir.",
+   "timestamp": [
+    19.24,
+    19.92
+   ]
+  },
+  {
+   "text": " Choisis",
+   "timestamp": [
+    20.52,
+    20.94
+   ]
+  },
+  {
+   "text": " une",
+   "timestamp": [
+    20.94,
+    21.18
+   ]
+  },
+  {
+   "text": " seule",
+   "timestamp": [
+    21.18,
+    21.42
+   ]
+  },
+  {
+   "text": " bonne",
+   "timestamp": [
+    21.42,
+    21.58
+   ]
+  },
+  {
+   "text": " habitude",
+   "timestamp": [
+    21.58,
+    21.96
+   ]
+  },
+  {
+   "text": " de",
+   "timestamp": [
+    21.96,
+    22.16
+   ]
+  },
+  {
+   "text": " ce",
+   "timestamp": [
+    22.16,
+    22.34
+   ]
+  },
+  {
+   "text": " mois",
+   "timestamp": [
+    22.34,
+    22.56
+   ]
+  },
+  {
+   "text": " et",
+   "timestamp": [
+    22.56,
+    23.36
+   ]
+  },
+  {
+   "text": " ne",
+   "timestamp": [
+    23.36,
+    23.46
+   ]
+  },
+  {
+   "text": " la",
+   "timestamp": [
+    23.46,
+    23.58
+   ]
+  },
+  {
+   "text": " lâche",
+   "timestamp": [
+    23.58,
+    23.78
+   ]
+  },
+  {
+   "text": " plus.",
+   "timestamp": [
+    23.78,
+    29
+   ]
+  }
+ ]
+}

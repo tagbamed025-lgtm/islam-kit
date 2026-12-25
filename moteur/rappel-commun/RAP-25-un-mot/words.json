@@ -1,0 +1,551 @@
+{
+ "text": " Un message envoyait trop vite, une mot crie, un mot oublié aussitôt. Le prophète que l'appel salident de l'art soit sur lui a dit qu'une personne peut dire, sans y prêter attention, une parole qu'Allah a gré et qu'Allah l'élève grâce à elle. Et qu'elle peut dire, sans y prêter attention, une parole qui déplait à Allah et tombait en enfer à cause d'elle. Avant de parler, relit ta phrase.",
+ "chunks": [
+  {
+   "text": " Un",
+   "timestamp": [
+    0,
+    0.16
+   ]
+  },
+  {
+   "text": " message",
+   "timestamp": [
+    0.16,
+    0.4
+   ]
+  },
+  {
+   "text": " envoyait",
+   "timestamp": [
+    0.4,
+    0.74
+   ]
+  },
+  {
+   "text": " trop",
+   "timestamp": [
+    0.74,
+    0.9
+   ]
+  },
+  {
+   "text": " vite,",
+   "timestamp": [
+    0.9,
+    1.8
+   ]
+  },
+  {
+   "text": " une",
+   "timestamp": [
+    1.8,
+    2.06
+   ]
+  },
+  {
+   "text": " mot",
+   "timestamp": [
+    2.06,
+    2.2
+   ]
+  },
+  {
+   "text": " crie,",
+   "timestamp": [
+    2.2,
+    3.26
+   ]
+  },
+  {
+   "text": " un",
+   "timestamp": [
+    3.26,
+    3.5
+   ]
+  },
+  {
+   "text": " mot",
+   "timestamp": [
+    3.5,
+    3.68
+   ]
+  },
+  {
+   "text": " oublié",
+   "timestamp": [
+    3.68,
+    4.16
+   ]
+  },
+  {
+   "text": " aussitôt.",
+   "timestamp": [
+    4.16,
+    5.82
+   ]
+  },
+  {
+   "text": " Le",
+   "timestamp": [
+    6.04,
+    6.26
+   ]
+  },
+  {
+   "text": " prophète",
+   "timestamp": [
+    6.26,
+    6.64
+   ]
+  },
+  {
+   "text": " que",
+   "timestamp": [
+    6.64,
+    6.8
+   ]
+  },
+  {
+   "text": " l",
+   "timestamp": [
+    6.8,
+    6.88
+   ]
+  },
+  {
+   "text": "'appel",
+   "timestamp": [
+    6.88,
+    7.02
+   ]
+  },
+  {
+   "text": " salident",
+   "timestamp": [
+    7.02,
+    7.42
+   ]
+  },
+  {
+   "text": " de",
+   "timestamp": [
+    7.42,
+    7.58
+   ]
+  },
+  {
+   "text": " l",
+   "timestamp": [
+    7.58,
+    7.6
+   ]
+  },
+  {
+   "text": "'art",
+   "timestamp": [
+    7.6,
+    7.68
+   ]
+  },
+  {
+   "text": " soit",
+   "timestamp": [
+    7.68,
+    7.82
+   ]
+  },
+  {
+   "text": " sur",
+   "timestamp": [
+    7.82,
+    8.04
+   ]
+  },
+  {
+   "text": " lui",
+   "timestamp": [
+    8.04,
+    8.22
+   ]
+  },
+  {
+   "text": " a",
+   "timestamp": [
+    9.06,
+    9.2
+   ]
+  },
+  {
+   "text": " dit",
+   "timestamp": [
+    9.2,
+    9.28
+   ]
+  },
+  {
+   "text": " qu",
+   "timestamp": [
+    9.28,
+    9.4
+   ]
+  },
+  {
+   "text": "'une",
+   "timestamp": [
+    9.4,
+    9.46
+   ]
+  },
+  {
+   "text": " personne",
+   "timestamp": [
+    9.46,
+    9.74
+   ]
+  },
+  {
+   "text": " peut",
+   "timestamp": [
+    9.74,
+    9.98
+   ]
+  },
+  {
+   "text": " dire,",
+   "timestamp": [
+    9.98,
+    10.84
+   ]
+  },
+  {
+   "text": " sans",
+   "timestamp": [
+    10.84,
+    10.96
+   ]
+  },
+  {
+   "text": " y",
+   "timestamp": [
+    10.96,
+    11.1
+   ]
+  },
+  {
+   "text": " prêter",
+   "timestamp": [
+    11.1,
+    11.3
+   ]
+  },
+  {
+   "text": " attention,",
+   "timestamp": [
+    11.3,
+    12.6
+   ]
+  },
+  {
+   "text": " une",
+   "timestamp": [
+    12.64,
+    12.72
+   ]
+  },
+  {
+   "text": " parole",
+   "timestamp": [
+    12.72,
+    12.96
+   ]
+  },
+  {
+   "text": " qu",
+   "timestamp": [
+    12.96,
+    13.18
+   ]
+  },
+  {
+   "text": "'Allah",
+   "timestamp": [
+    13.18,
+    13.28
+   ]
+  },
+  {
+   "text": " a",
+   "timestamp": [
+    13.28,
+    13.56
+   ]
+  },
+  {
+   "text": " gré",
+   "timestamp": [
+    13.56,
+    13.72
+   ]
+  },
+  {
+   "text": " et",
+   "timestamp": [
+    13.72,
+    14.62
+   ]
+  },
+  {
+   "text": " qu",
+   "timestamp": [
+    14.62,
+    14.74
+   ]
+  },
+  {
+   "text": "'Allah",
+   "timestamp": [
+    14.74,
+    14.88
+   ]
+  },
+  {
+   "text": " l",
+   "timestamp": [
+    14.88,
+    15.08
+   ]
+  },
+  {
+   "text": "'élève",
+   "timestamp": [
+    15.08,
+    15.38
+   ]
+  },
+  {
+   "text": " grâce",
+   "timestamp": [
+    15.38,
+    15.92
+   ]
+  },
+  {
+   "text": " à",
+   "timestamp": [
+    15.92,
+    16.12
+   ]
+  },
+  {
+   "text": " elle.",
+   "timestamp": [
+    16.12,
+    16.4
+   ]
+  },
+  {
+   "text": " Et",
+   "timestamp": [
+    17.32,
+    17.48
+   ]
+  },
+  {
+   "text": " qu",
+   "timestamp": [
+    17.48,
+    17.5
+   ]
+  },
+  {
+   "text": "'elle",
+   "timestamp": [
+    17.5,
+    17.58
+   ]
+  },
+  {
+   "text": " peut",
+   "timestamp": [
+    17.58,
+    17.72
+   ]
+  },
+  {
+   "text": " dire,",
+   "timestamp": [
+    17.72,
+    18.58
+   ]
+  },
+  {
+   "text": " sans",
+   "timestamp": [
+    18.58,
+    18.72
+   ]
+  },
+  {
+   "text": " y",
+   "timestamp": [
+    18.72,
+    18.84
+   ]
+  },
+  {
+   "text": " prêter",
+   "timestamp": [
+    18.84,
+    19.02
+   ]
+  },
+  {
+   "text": " attention,",
+   "timestamp": [
+    19.02,
+    20.28
+   ]
+  },
+  {
+   "text": " une",
+   "timestamp": [
+    20.28,
+    20.48
+   ]
+  },
+  {
+   "text": " parole",
+   "timestamp": [
+    20.48,
+    20.7
+   ]
+  },
+  {
+   "text": " qui",
+   "timestamp": [
+    20.7,
+    20.94
+   ]
+  },
+  {
+   "text": " déplait",
+   "timestamp": [
+    20.94,
+    21.28
+   ]
+  },
+  {
+   "text": " à",
+   "timestamp": [
+    21.28,
+    21.42
+   ]
+  },
+  {
+   "text": " Allah",
+   "timestamp": [
+    21.42,
+    21.62
+   ]
+  },
+  {
+   "text": " et",
+   "timestamp": [
+    21.62,
+    22.72
+   ]
+  },
+  {
+   "text": " tombait",
+   "timestamp": [
+    22.72,
+    23.02
+   ]
+  },
+  {
+   "text": " en",
+   "timestamp": [
+    23.02,
+    23.16
+   ]
+  },
+  {
+   "text": " enfer",
+   "timestamp": [
+    23.16,
+    23.44
+   ]
+  },
+  {
+   "text": " à",
+   "timestamp": [
+    23.44,
+    24.04
+   ]
+  },
+  {
+   "text": " cause",
+   "timestamp": [
+    24.04,
+    24.2
+   ]
+  },
+  {
+   "text": " d",
+   "timestamp": [
+    24.2,
+    24.36
+   ]
+  },
+  {
+   "text": "'elle.",
+   "timestamp": [
+    24.36,
+    24.72
+   ]
+  },
+  {
+   "text": " Avant",
+   "timestamp": [
+    25.8,
+    26.04
+   ]
+  },
+  {
+   "text": " de",
+   "timestamp": [
+    26.04,
+    26.2
+   ]
+  },
+  {
+   "text": " parler,",
+   "timestamp": [
+    26.2,
+    27.18
+   ]
+  },
+  {
+   "text": " relit",
+   "timestamp": [
+    27.18,
+    27.86
+   ]
+  },
+  {
+   "text": " ta",
+   "timestamp": [
+    27.86,
+    28
+   ]
+  },
+  {
+   "text": " phrase.",
+   "timestamp": [
+    28,
+    28.54
+   ]
+  }
+ ]
+}

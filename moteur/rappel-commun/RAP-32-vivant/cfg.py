@@ -1,0 +1,7 @@
+ID = 'RAP-32-vivant'
+TAG = '32'
+TITLE = 'Ton cœur bat… mais est-il vivant ? – Rappel'
+VOICE = "Ton cœur bat. Mais… est-il vivant ? Le Prophète que la paix et le salut d'Allah soient sur lui a dit : « Celui qui évoque son Seigneur et celui qui ne L'évoque pas sont comme le vivant et le mort. » Soubhân Allâh. Al-hamdoulillah. Allâhou akbar. Quelques mots seulement, en marchant, en cuisinant, avant de dormir. Dis-les… maintenant."
+SCENES = [{'kind': 'c', 'obj': 'lampe', 'anim': 'pop', 'lines': ['TON CŒUR *BAT.', 'MAIS…', 'EST-IL *VIVANT\xa0?'], 'glow': 'VIVANT'}, {'kind': 'q', 'chip': 'HADITH', 'ar': 'مَثَلُ الَّذِي يَذْكُرُ رَبَّهُ<br>وَالَّذِي لاَ يَذْكُرُ<br>مَثَلُ الْحَىِّ وَالْمَيِّتِ', 'lines': ['~Le Prophète ﷺ|paix a|a dit\xa0:', '«\xa0Celui qui *évoque son', 'Seigneur et celui qui ne', "L'évoque pas sont comme", 'le *vivant et le *mort.\xa0»'], 'src': 'Sahîh al-Bukhârî 6407'}, {'kind': 'c', 'obj': 'chapelet', 'anim': 'drop', 'lines': ['*SOUBHÂN ALLÂH.', '*AL-HAMDOULILLAH.', '*ALLÂHOU AKBAR.']}, {'kind': 'c', 'obj': 'the', 'anim': 'drop', 'lines': ['QUELQUES MOTS SEULEMENT,', 'EN *MARCHANT,', 'EN *CUISINANT,', 'AVANT DE *DORMIR.']}, {'kind': 'c', 'obj': 'chapelet', 'anim': 'rise', 'lines': ['DIS-LES…', '*MAINTENANT.']}]
+SOURCES = "Sahîh al-Bukhârî 6407<br><span style='font-size:42px;opacity:.8'>rapporté par Abû Mûsâ al-Ash'arî</span>"
+THUMB = {'obj': 'lampe', 'l1': 'TON CŒUR BAT', 'l2': 'EST-IL VIVANT ?', 'l3': 'ÉVOQUE TON SEIGNEUR'}

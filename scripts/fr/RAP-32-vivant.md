@@ -1,5 +1,5 @@
 # RAP-32-vivant — Ton cœur bat… mais est-il vivant ?
-Statut : script proposé le 25/12/2026, sujet validé par Mo, en attente de « ok voix ».
+Statut : MONTÉ le 25/12/2026 (33.8 s), script et voix validés par Mo, vidéo à valider, relecture avant publication. Dossier : `Ramadan 2027/2 Pendant le Ramadan/RAP-32-vivant/`.
 Format : #RAPPEL · 9:16 · cible 35–40 s (54 mots dits, « ﷺ » prononcé en entier) · publication 2027-03-06 · lot Ramadan 2027
 **Source :** Sahîh al-Bukhârî 6407 (Abû Mûsâ al-Ash'arî) — vérifiée le 25/12/2026 (sunnah.com/bukhari:6407).
 **Titre :** Ton cœur bat… mais est-il vivant ? – Rappel
@@ -12,3 +12,6 @@ Comme RAP-06 à RAP-20 : crème + objet détouré pour l'accroche et la morale ;
 
 ## Images
 Aucune image nouvelle. Objets de la banque : coeur-lumiere, chapelet.
+
+**MP4 :** `Ton cœur bat… mais est-il vivant – Rappel.mp4`
+**Description :** Quelques mots, en marchant, en cuisinant, avant de dormir. As-tu évoqué ton Seigneur aujourd'hui ? Source : Sahîh al-Bukhârî 6407. Une histoire chaque vendredi sur @sabilnour. #islam #hadith #ramadan #sabilnour #shorts

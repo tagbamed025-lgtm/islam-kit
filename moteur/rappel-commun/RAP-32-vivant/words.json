@@ -1,0 +1,425 @@
+{
+ "text": " Ton cœur bat, mais est-il vivant? Le prophète que la paix et le salut d'Allah soient sur lui a dit. Celui qui évoque son Seigneur, et celui qui ne l'évoque pas, sont comme nos vivants et le mort. Subhanallah, al-hamdoulillah, allahu akbar. Quelques mots seulement, en marchant, en cuisinant, avant de dormir, d'y aller, maintenant.",
+ "chunks": [
+  {
+   "text": " Ton",
+   "timestamp": [
+    0,
+    0.18
+   ]
+  },
+  {
+   "text": " cœur",
+   "timestamp": [
+    0.18,
+    0.4
+   ]
+  },
+  {
+   "text": " bat,",
+   "timestamp": [
+    0.4,
+    1.24
+   ]
+  },
+  {
+   "text": " mais",
+   "timestamp": [
+    1.24,
+    1.54
+   ]
+  },
+  {
+   "text": " est",
+   "timestamp": [
+    1.54,
+    2.06
+   ]
+  },
+  {
+   "text": "-il",
+   "timestamp": [
+    2.06,
+    2.16
+   ]
+  },
+  {
+   "text": " vivant?",
+   "timestamp": [
+    2.16,
+    3.04
+   ]
+  },
+  {
+   "text": " Le",
+   "timestamp": [
+    3.16,
+    3.34
+   ]
+  },
+  {
+   "text": " prophète",
+   "timestamp": [
+    3.34,
+    3.66
+   ]
+  },
+  {
+   "text": " que",
+   "timestamp": [
+    3.66,
+    3.8
+   ]
+  },
+  {
+   "text": " la",
+   "timestamp": [
+    3.8,
+    3.94
+   ]
+  },
+  {
+   "text": " paix",
+   "timestamp": [
+    3.94,
+    4.08
+   ]
+  },
+  {
+   "text": " et",
+   "timestamp": [
+    4.08,
+    4.16
+   ]
+  },
+  {
+   "text": " le",
+   "timestamp": [
+    4.16,
+    4.24
+   ]
+  },
+  {
+   "text": " salut",
+   "timestamp": [
+    4.24,
+    4.4
+   ]
+  },
+  {
+   "text": " d",
+   "timestamp": [
+    4.4,
+    4.58
+   ]
+  },
+  {
+   "text": "'Allah",
+   "timestamp": [
+    4.58,
+    4.68
+   ]
+  },
+  {
+   "text": " soient",
+   "timestamp": [
+    4.68,
+    4.9
+   ]
+  },
+  {
+   "text": " sur",
+   "timestamp": [
+    4.9,
+    5.12
+   ]
+  },
+  {
+   "text": " lui",
+   "timestamp": [
+    5.12,
+    5.24
+   ]
+  },
+  {
+   "text": " a",
+   "timestamp": [
+    5.24,
+    5.4
+   ]
+  },
+  {
+   "text": " dit.",
+   "timestamp": [
+    5.4,
+    6.12
+   ]
+  },
+  {
+   "text": " Celui",
+   "timestamp": [
+    6.34,
+    6.56
+   ]
+  },
+  {
+   "text": " qui",
+   "timestamp": [
+    6.56,
+    6.7
+   ]
+  },
+  {
+   "text": " évoque",
+   "timestamp": [
+    6.7,
+    7.04
+   ]
+  },
+  {
+   "text": " son",
+   "timestamp": [
+    7.04,
+    7.18
+   ]
+  },
+  {
+   "text": " Seigneur,",
+   "timestamp": [
+    7.18,
+    8.08
+   ]
+  },
+  {
+   "text": " et",
+   "timestamp": [
+    8.08,
+    8.28
+   ]
+  },
+  {
+   "text": " celui",
+   "timestamp": [
+    8.28,
+    8.48
+   ]
+  },
+  {
+   "text": " qui",
+   "timestamp": [
+    8.48,
+    8.74
+   ]
+  },
+  {
+   "text": " ne",
+   "timestamp": [
+    8.74,
+    8.86
+   ]
+  },
+  {
+   "text": " l",
+   "timestamp": [
+    8.86,
+    8.98
+   ]
+  },
+  {
+   "text": "'évoque",
+   "timestamp": [
+    8.98,
+    9.2
+   ]
+  },
+  {
+   "text": " pas,",
+   "timestamp": [
+    9.2,
+    9.72
+   ]
+  },
+  {
+   "text": " sont",
+   "timestamp": [
+    9.72,
+    10.08
+   ]
+  },
+  {
+   "text": " comme",
+   "timestamp": [
+    10.08,
+    10.28
+   ]
+  },
+  {
+   "text": " nos",
+   "timestamp": [
+    10.28,
+    10.4
+   ]
+  },
+  {
+   "text": " vivants",
+   "timestamp": [
+    10.4,
+    10.8
+   ]
+  },
+  {
+   "text": " et",
+   "timestamp": [
+    10.8,
+    11.46
+   ]
+  },
+  {
+   "text": " le",
+   "timestamp": [
+    11.46,
+    11.6
+   ]
+  },
+  {
+   "text": " mort.",
+   "timestamp": [
+    11.6,
+    12.6
+   ]
+  },
+  {
+   "text": " Subhanallah,",
+   "timestamp": [
+    12.76,
+    14.08
+   ]
+  },
+  {
+   "text": " al",
+   "timestamp": [
+    14.08,
+    14.28
+   ]
+  },
+  {
+   "text": "-hamdoulillah,",
+   "timestamp": [
+    14.28,
+    15.74
+   ]
+  },
+  {
+   "text": " allahu",
+   "timestamp": [
+    15.74,
+    16.26
+   ]
+  },
+  {
+   "text": " akbar.",
+   "timestamp": [
+    16.26,
+    17.18
+   ]
+  },
+  {
+   "text": " Quelques",
+   "timestamp": [
+    17.46,
+    17.76
+   ]
+  },
+  {
+   "text": " mots",
+   "timestamp": [
+    17.76,
+    17.9
+   ]
+  },
+  {
+   "text": " seulement,",
+   "timestamp": [
+    17.9,
+    18.74
+   ]
+  },
+  {
+   "text": " en",
+   "timestamp": [
+    18.74,
+    18.94
+   ]
+  },
+  {
+   "text": " marchant,",
+   "timestamp": [
+    18.94,
+    19.8
+   ]
+  },
+  {
+   "text": " en",
+   "timestamp": [
+    19.8,
+    19.88
+   ]
+  },
+  {
+   "text": " cuisinant,",
+   "timestamp": [
+    19.88,
+    20.86
+   ]
+  },
+  {
+   "text": " avant",
+   "timestamp": [
+    20.86,
+    21.06
+   ]
+  },
+  {
+   "text": " de",
+   "timestamp": [
+    21.06,
+    21.22
+   ]
+  },
+  {
+   "text": " dormir,",
+   "timestamp": [
+    21.22,
+    22.44
+   ]
+  },
+  {
+   "text": " d",
+   "timestamp": [
+    22.44,
+    22.52
+   ]
+  },
+  {
+   "text": "'y",
+   "timestamp": [
+    22.52,
+    22.56
+   ]
+  },
+  {
+   "text": " aller,",
+   "timestamp": [
+    22.56,
+    23.38
+   ]
+  },
+  {
+   "text": " maintenant.",
+   "timestamp": [
+    23.38,
+    28.86
+   ]
+  }
+ ]
+}

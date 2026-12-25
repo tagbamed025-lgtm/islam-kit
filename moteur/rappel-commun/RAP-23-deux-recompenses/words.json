@@ -1,0 +1,460 @@
+{
+ "text": " Tu lis le Coran lentement, tu butes sur les mots, et tu as honte. Le prophète que l'appel Salidallah soit sur lui a dit que celui qui le récite avec aisance est avec les anges nobles et obéissants, et que celui qui le récite en n'hésitant avec difficulté a deux récompenses. Pas une, deux. Alors ne ferme pas ton Coran. Continues, même lentement.",
+ "chunks": [
+  {
+   "text": " Tu",
+   "timestamp": [
+    0,
+    0.16
+   ]
+  },
+  {
+   "text": " lis",
+   "timestamp": [
+    0.16,
+    0.28
+   ]
+  },
+  {
+   "text": " le",
+   "timestamp": [
+    0.28,
+    0.4
+   ]
+  },
+  {
+   "text": " Coran",
+   "timestamp": [
+    0.4,
+    0.62
+   ]
+  },
+  {
+   "text": " lentement,",
+   "timestamp": [
+    0.62,
+    1.8
+   ]
+  },
+  {
+   "text": " tu",
+   "timestamp": [
+    1.8,
+    2.12
+   ]
+  },
+  {
+   "text": " butes",
+   "timestamp": [
+    2.12,
+    2.44
+   ]
+  },
+  {
+   "text": " sur",
+   "timestamp": [
+    2.44,
+    2.6
+   ]
+  },
+  {
+   "text": " les",
+   "timestamp": [
+    2.6,
+    2.76
+   ]
+  },
+  {
+   "text": " mots,",
+   "timestamp": [
+    2.76,
+    3.54
+   ]
+  },
+  {
+   "text": " et",
+   "timestamp": [
+    3.54,
+    3.74
+   ]
+  },
+  {
+   "text": " tu",
+   "timestamp": [
+    3.74,
+    3.86
+   ]
+  },
+  {
+   "text": " as",
+   "timestamp": [
+    3.86,
+    3.98
+   ]
+  },
+  {
+   "text": " honte.",
+   "timestamp": [
+    3.98,
+    4.82
+   ]
+  },
+  {
+   "text": " Le",
+   "timestamp": [
+    5.02,
+    5.18
+   ]
+  },
+  {
+   "text": " prophète",
+   "timestamp": [
+    5.18,
+    5.52
+   ]
+  },
+  {
+   "text": " que",
+   "timestamp": [
+    5.52,
+    5.66
+   ]
+  },
+  {
+   "text": " l",
+   "timestamp": [
+    5.66,
+    5.76
+   ]
+  },
+  {
+   "text": "'appel",
+   "timestamp": [
+    5.76,
+    5.92
+   ]
+  },
+  {
+   "text": " Salidallah",
+   "timestamp": [
+    5.92,
+    6.54
+   ]
+  },
+  {
+   "text": " soit",
+   "timestamp": [
+    6.54,
+    6.78
+   ]
+  },
+  {
+   "text": " sur",
+   "timestamp": [
+    6.78,
+    7.02
+   ]
+  },
+  {
+   "text": " lui",
+   "timestamp": [
+    7.02,
+    7.2
+   ]
+  },
+  {
+   "text": " a",
+   "timestamp": [
+    7.2,
+    7.6
+   ]
+  },
+  {
+   "text": " dit",
+   "timestamp": [
+    7.6,
+    7.7
+   ]
+  },
+  {
+   "text": " que",
+   "timestamp": [
+    7.7,
+    7.84
+   ]
+  },
+  {
+   "text": " celui",
+   "timestamp": [
+    7.84,
+    8.04
+   ]
+  },
+  {
+   "text": " qui",
+   "timestamp": [
+    8.04,
+    8.26
+   ]
+  },
+  {
+   "text": " le",
+   "timestamp": [
+    8.26,
+    8.42
+   ]
+  },
+  {
+   "text": " récite",
+   "timestamp": [
+    8.42,
+    8.8
+   ]
+  },
+  {
+   "text": " avec",
+   "timestamp": [
+    8.8,
+    9.04
+   ]
+  },
+  {
+   "text": " aisance",
+   "timestamp": [
+    9.26,
+    9.7
+   ]
+  },
+  {
+   "text": " est",
+   "timestamp": [
+    9.7,
+    10.36
+   ]
+  },
+  {
+   "text": " avec",
+   "timestamp": [
+    10.36,
+    10.54
+   ]
+  },
+  {
+   "text": " les",
+   "timestamp": [
+    10.54,
+    10.76
+   ]
+  },
+  {
+   "text": " anges",
+   "timestamp": [
+    10.76,
+    11.18
+   ]
+  },
+  {
+   "text": " nobles",
+   "timestamp": [
+    11.18,
+    11.88
+   ]
+  },
+  {
+   "text": " et",
+   "timestamp": [
+    11.88,
+    12.32
+   ]
+  },
+  {
+   "text": " obéissants,",
+   "timestamp": [
+    12.32,
+    13.36
+   ]
+  },
+  {
+   "text": " et",
+   "timestamp": [
+    13.36,
+    13.76
+   ]
+  },
+  {
+   "text": " que",
+   "timestamp": [
+    13.76,
+    13.88
+   ]
+  },
+  {
+   "text": " celui",
+   "timestamp": [
+    13.88,
+    14.08
+   ]
+  },
+  {
+   "text": " qui",
+   "timestamp": [
+    14.08,
+    14.28
+   ]
+  },
+  {
+   "text": " le",
+   "timestamp": [
+    14.28,
+    14.4
+   ]
+  },
+  {
+   "text": " récite",
+   "timestamp": [
+    14.4,
+    14.76
+   ]
+  },
+  {
+   "text": " en",
+   "timestamp": [
+    14.76,
+    14.92
+   ]
+  },
+  {
+   "text": " n",
+   "timestamp": [
+    14.92,
+    15.12
+   ]
+  },
+  {
+   "text": "'hésitant",
+   "timestamp": [
+    15.12,
+    15.44
+   ]
+  },
+  {
+   "text": " avec",
+   "timestamp": [
+    15.68,
+    15.84
+   ]
+  },
+  {
+   "text": " difficulté",
+   "timestamp": [
+    15.84,
+    16.6
+   ]
+  },
+  {
+   "text": " a",
+   "timestamp": [
+    16.6,
+    17.12
+   ]
+  },
+  {
+   "text": " deux",
+   "timestamp": [
+    17.12,
+    17.34
+   ]
+  },
+  {
+   "text": " récompenses.",
+   "timestamp": [
+    17.34,
+    18.28
+   ]
+  },
+  {
+   "text": " Pas",
+   "timestamp": [
+    18.64,
+    18.82
+   ]
+  },
+  {
+   "text": " une,",
+   "timestamp": [
+    18.82,
+    19.54
+   ]
+  },
+  {
+   "text": " deux.",
+   "timestamp": [
+    19.54,
+    20.52
+   ]
+  },
+  {
+   "text": " Alors",
+   "timestamp": [
+    20.86,
+    20.98
+   ]
+  },
+  {
+   "text": " ne",
+   "timestamp": [
+    20.98,
+    21.14
+   ]
+  },
+  {
+   "text": " ferme",
+   "timestamp": [
+    21.14,
+    21.44
+   ]
+  },
+  {
+   "text": " pas",
+   "timestamp": [
+    21.44,
+    21.6
+   ]
+  },
+  {
+   "text": " ton",
+   "timestamp": [
+    21.6,
+    21.76
+   ]
+  },
+  {
+   "text": " Coran.",
+   "timestamp": [
+    21.76,
+    22.3
+   ]
+  },
+  {
+   "text": " Continues,",
+   "timestamp": [
+    22.56,
+    23.72
+   ]
+  },
+  {
+   "text": " même",
+   "timestamp": [
+    23.72,
+    24.06
+   ]
+  },
+  {
+   "text": " lentement.",
+   "timestamp": [
+    24.06,
+    29.22
+   ]
+  }
+ ]
+}

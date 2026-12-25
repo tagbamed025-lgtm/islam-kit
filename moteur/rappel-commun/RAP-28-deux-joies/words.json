@@ -1,0 +1,495 @@
+{
+ "text": " Cette joie au moment de rompre le gêne, tu la connais? Le prophète que l'appel de salut dans l'assoit sur lui a dit. Le jeuneur a deux joies. Quand il rompt son gêne, il se réjouit. Et quand il rencontrera son seigneur, il se réjouira de son gêne. La première, c'est chaque soir. Une date, un verre d'eau. La seconde, est encore devant toi. Tiens-bon.",
+ "chunks": [
+  {
+   "text": " Cette",
+   "timestamp": [
+    0,
+    0.22
+   ]
+  },
+  {
+   "text": " joie",
+   "timestamp": [
+    0.22,
+    0.52
+   ]
+  },
+  {
+   "text": " au",
+   "timestamp": [
+    0.52,
+    1.08
+   ]
+  },
+  {
+   "text": " moment",
+   "timestamp": [
+    1.08,
+    1.28
+   ]
+  },
+  {
+   "text": " de",
+   "timestamp": [
+    1.28,
+    1.44
+   ]
+  },
+  {
+   "text": " rompre",
+   "timestamp": [
+    1.44,
+    1.64
+   ]
+  },
+  {
+   "text": " le",
+   "timestamp": [
+    1.64,
+    1.88
+   ]
+  },
+  {
+   "text": " gêne,",
+   "timestamp": [
+    1.88,
+    2.42
+   ]
+  },
+  {
+   "text": " tu",
+   "timestamp": [
+    2.42,
+    2.58
+   ]
+  },
+  {
+   "text": " la",
+   "timestamp": [
+    2.58,
+    2.7
+   ]
+  },
+  {
+   "text": " connais?",
+   "timestamp": [
+    2.7,
+    3.92
+   ]
+  },
+  {
+   "text": " Le",
+   "timestamp": [
+    4.3,
+    4.48
+   ]
+  },
+  {
+   "text": " prophète",
+   "timestamp": [
+    4.48,
+    4.82
+   ]
+  },
+  {
+   "text": " que",
+   "timestamp": [
+    4.82,
+    4.96
+   ]
+  },
+  {
+   "text": " l",
+   "timestamp": [
+    4.96,
+    5.04
+   ]
+  },
+  {
+   "text": "'appel",
+   "timestamp": [
+    5.04,
+    5.2
+   ]
+  },
+  {
+   "text": " de",
+   "timestamp": [
+    5.2,
+    5.34
+   ]
+  },
+  {
+   "text": " salut",
+   "timestamp": [
+    5.34,
+    5.52
+   ]
+  },
+  {
+   "text": " dans",
+   "timestamp": [
+    5.52,
+    5.7
+   ]
+  },
+  {
+   "text": " l",
+   "timestamp": [
+    5.7,
+    5.84
+   ]
+  },
+  {
+   "text": "'assoit",
+   "timestamp": [
+    5.84,
+    6.06
+   ]
+  },
+  {
+   "text": " sur",
+   "timestamp": [
+    6.06,
+    6.22
+   ]
+  },
+  {
+   "text": " lui",
+   "timestamp": [
+    6.22,
+    6.38
+   ]
+  },
+  {
+   "text": " a",
+   "timestamp": [
+    6.38,
+    6.8
+   ]
+  },
+  {
+   "text": " dit.",
+   "timestamp": [
+    6.8,
+    7.94
+   ]
+  },
+  {
+   "text": " Le",
+   "timestamp": [
+    8.12,
+    8.24
+   ]
+  },
+  {
+   "text": " jeuneur",
+   "timestamp": [
+    8.24,
+    8.58
+   ]
+  },
+  {
+   "text": " a",
+   "timestamp": [
+    8.58,
+    8.66
+   ]
+  },
+  {
+   "text": " deux",
+   "timestamp": [
+    8.66,
+    8.84
+   ]
+  },
+  {
+   "text": " joies.",
+   "timestamp": [
+    8.84,
+    9.8
+   ]
+  },
+  {
+   "text": " Quand",
+   "timestamp": [
+    9.88,
+    9.94
+   ]
+  },
+  {
+   "text": " il",
+   "timestamp": [
+    9.94,
+    10.12
+   ]
+  },
+  {
+   "text": " rompt",
+   "timestamp": [
+    10.12,
+    10.38
+   ]
+  },
+  {
+   "text": " son",
+   "timestamp": [
+    10.38,
+    10.54
+   ]
+  },
+  {
+   "text": " gêne,",
+   "timestamp": [
+    10.54,
+    11.46
+   ]
+  },
+  {
+   "text": " il",
+   "timestamp": [
+    11.46,
+    11.48
+   ]
+  },
+  {
+   "text": " se",
+   "timestamp": [
+    11.48,
+    11.68
+   ]
+  },
+  {
+   "text": " réjouit.",
+   "timestamp": [
+    11.68,
+    12.62
+   ]
+  },
+  {
+   "text": " Et",
+   "timestamp": [
+    12.8,
+    12.92
+   ]
+  },
+  {
+   "text": " quand",
+   "timestamp": [
+    12.92,
+    13.04
+   ]
+  },
+  {
+   "text": " il",
+   "timestamp": [
+    13.04,
+    13.18
+   ]
+  },
+  {
+   "text": " rencontrera",
+   "timestamp": [
+    13.18,
+    13.74
+   ]
+  },
+  {
+   "text": " son",
+   "timestamp": [
+    13.74,
+    13.92
+   ]
+  },
+  {
+   "text": " seigneur,",
+   "timestamp": [
+    13.92,
+    14.88
+   ]
+  },
+  {
+   "text": " il",
+   "timestamp": [
+    14.88,
+    15.06
+   ]
+  },
+  {
+   "text": " se",
+   "timestamp": [
+    15.06,
+    15.26
+   ]
+  },
+  {
+   "text": " réjouira",
+   "timestamp": [
+    15.26,
+    15.7
+   ]
+  },
+  {
+   "text": " de",
+   "timestamp": [
+    15.7,
+    15.86
+   ]
+  },
+  {
+   "text": " son",
+   "timestamp": [
+    15.86,
+    16.02
+   ]
+  },
+  {
+   "text": " gêne.",
+   "timestamp": [
+    16.02,
+    16.88
+   ]
+  },
+  {
+   "text": " La",
+   "timestamp": [
+    17.88,
+    18.04
+   ]
+  },
+  {
+   "text": " première,",
+   "timestamp": [
+    18.04,
+    18.62
+   ]
+  },
+  {
+   "text": " c",
+   "timestamp": [
+    18.62,
+    18.8
+   ]
+  },
+  {
+   "text": "'est",
+   "timestamp": [
+    18.8,
+    18.82
+   ]
+  },
+  {
+   "text": " chaque",
+   "timestamp": [
+    18.82,
+    18.96
+   ]
+  },
+  {
+   "text": " soir.",
+   "timestamp": [
+    18.96,
+    19.86
+   ]
+  },
+  {
+   "text": " Une",
+   "timestamp": [
+    19.86,
+    20.06
+   ]
+  },
+  {
+   "text": " date,",
+   "timestamp": [
+    20.06,
+    20.64
+   ]
+  },
+  {
+   "text": " un",
+   "timestamp": [
+    20.64,
+    20.92
+   ]
+  },
+  {
+   "text": " verre",
+   "timestamp": [
+    20.92,
+    21.08
+   ]
+  },
+  {
+   "text": " d",
+   "timestamp": [
+    21.08,
+    21.18
+   ]
+  },
+  {
+   "text": "'eau.",
+   "timestamp": [
+    21.18,
+    22.18
+   ]
+  },
+  {
+   "text": " La",
+   "timestamp": [
+    22.36,
+    22.5
+   ]
+  },
+  {
+   "text": " seconde,",
+   "timestamp": [
+    22.5,
+    23.48
+   ]
+  },
+  {
+   "text": " est",
+   "timestamp": [
+    23.48,
+    23.74
+   ]
+  },
+  {
+   "text": " encore",
+   "timestamp": [
+    23.74,
+    23.94
+   ]
+  },
+  {
+   "text": " devant",
+   "timestamp": [
+    23.94,
+    24.18
+   ]
+  },
+  {
+   "text": " toi.",
+   "timestamp": [
+    24.18,
+    25.16
+   ]
+  },
+  {
+   "text": " Tiens",
+   "timestamp": [
+    25.3,
+    25.48
+   ]
+  },
+  {
+   "text": "-bon.",
+   "timestamp": [
+    25.48,
+    27.56
+   ]
+  }
+ ]
+}

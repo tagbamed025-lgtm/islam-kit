@@ -1,0 +1,516 @@
+{
+ "text": " Tu as lu le Coran pendant le ramadan. Et depuis combien de jours l'as-tu fermé? Le prophète que la paix et le salut dans l'âge soit sur lui a dit, entretenez ce Coran. Par celui qui tient mon âme dans sa main, il s'échappe plus vite que les chameaux de leurs entraves. Ce que tu as appris peut s'en aller. Même une page par jour. Mais rouvres-le.",
+ "chunks": [
+  {
+   "text": " Tu",
+   "timestamp": [
+    0,
+    0.14
+   ]
+  },
+  {
+   "text": " as",
+   "timestamp": [
+    0.14,
+    0.24
+   ]
+  },
+  {
+   "text": " lu",
+   "timestamp": [
+    0.24,
+    0.36
+   ]
+  },
+  {
+   "text": " le",
+   "timestamp": [
+    0.36,
+    0.48
+   ]
+  },
+  {
+   "text": " Coran",
+   "timestamp": [
+    0.48,
+    0.76
+   ]
+  },
+  {
+   "text": " pendant",
+   "timestamp": [
+    0.76,
+    0.94
+   ]
+  },
+  {
+   "text": " le",
+   "timestamp": [
+    0.94,
+    1.08
+   ]
+  },
+  {
+   "text": " ramadan.",
+   "timestamp": [
+    1.08,
+    1.92
+   ]
+  },
+  {
+   "text": " Et",
+   "timestamp": [
+    2.62,
+    2.72
+   ]
+  },
+  {
+   "text": " depuis",
+   "timestamp": [
+    2.72,
+    2.88
+   ]
+  },
+  {
+   "text": " combien",
+   "timestamp": [
+    2.88,
+    3.16
+   ]
+  },
+  {
+   "text": " de",
+   "timestamp": [
+    3.16,
+    3.3
+   ]
+  },
+  {
+   "text": " jours",
+   "timestamp": [
+    3.3,
+    3.46
+   ]
+  },
+  {
+   "text": " l",
+   "timestamp": [
+    3.46,
+    3.62
+   ]
+  },
+  {
+   "text": "'as",
+   "timestamp": [
+    3.62,
+    3.62
+   ]
+  },
+  {
+   "text": "-tu",
+   "timestamp": [
+    3.62,
+    3.76
+   ]
+  },
+  {
+   "text": " fermé?",
+   "timestamp": [
+    3.76,
+    4.66
+   ]
+  },
+  {
+   "text": " Le",
+   "timestamp": [
+    4.66,
+    4.8
+   ]
+  },
+  {
+   "text": " prophète",
+   "timestamp": [
+    4.8,
+    5.14
+   ]
+  },
+  {
+   "text": " que",
+   "timestamp": [
+    5.14,
+    5.26
+   ]
+  },
+  {
+   "text": " la",
+   "timestamp": [
+    5.26,
+    5.4
+   ]
+  },
+  {
+   "text": " paix",
+   "timestamp": [
+    5.4,
+    5.52
+   ]
+  },
+  {
+   "text": " et",
+   "timestamp": [
+    5.52,
+    5.6
+   ]
+  },
+  {
+   "text": " le",
+   "timestamp": [
+    5.6,
+    5.66
+   ]
+  },
+  {
+   "text": " salut",
+   "timestamp": [
+    5.66,
+    5.86
+   ]
+  },
+  {
+   "text": " dans",
+   "timestamp": [
+    5.86,
+    6.02
+   ]
+  },
+  {
+   "text": " l",
+   "timestamp": [
+    6.02,
+    6.14
+   ]
+  },
+  {
+   "text": "'âge",
+   "timestamp": [
+    6.14,
+    6.2
+   ]
+  },
+  {
+   "text": " soit",
+   "timestamp": [
+    6.2,
+    6.36
+   ]
+  },
+  {
+   "text": " sur",
+   "timestamp": [
+    6.36,
+    6.52
+   ]
+  },
+  {
+   "text": " lui",
+   "timestamp": [
+    6.52,
+    6.7
+   ]
+  },
+  {
+   "text": " a",
+   "timestamp": [
+    6.7,
+    6.84
+   ]
+  },
+  {
+   "text": " dit,",
+   "timestamp": [
+    6.84,
+    7.78
+   ]
+  },
+  {
+   "text": " entretenez",
+   "timestamp": [
+    7.78,
+    8.32
+   ]
+  },
+  {
+   "text": " ce",
+   "timestamp": [
+    8.32,
+    8.48
+   ]
+  },
+  {
+   "text": " Coran.",
+   "timestamp": [
+    8.48,
+    9.7
+   ]
+  },
+  {
+   "text": " Par",
+   "timestamp": [
+    9.72,
+    9.88
+   ]
+  },
+  {
+   "text": " celui",
+   "timestamp": [
+    9.88,
+    10.04
+   ]
+  },
+  {
+   "text": " qui",
+   "timestamp": [
+    10.04,
+    10.3
+   ]
+  },
+  {
+   "text": " tient",
+   "timestamp": [
+    10.3,
+    10.48
+   ]
+  },
+  {
+   "text": " mon",
+   "timestamp": [
+    10.48,
+    10.66
+   ]
+  },
+  {
+   "text": " âme",
+   "timestamp": [
+    10.66,
+    10.86
+   ]
+  },
+  {
+   "text": " dans",
+   "timestamp": [
+    10.86,
+    10.98
+   ]
+  },
+  {
+   "text": " sa",
+   "timestamp": [
+    10.98,
+    11.18
+   ]
+  },
+  {
+   "text": " main,",
+   "timestamp": [
+    11.18,
+    11.84
+   ]
+  },
+  {
+   "text": " il",
+   "timestamp": [
+    12.08,
+    12.2
+   ]
+  },
+  {
+   "text": " s",
+   "timestamp": [
+    12.2,
+    12.34
+   ]
+  },
+  {
+   "text": "'échappe",
+   "timestamp": [
+    12.34,
+    12.56
+   ]
+  },
+  {
+   "text": " plus",
+   "timestamp": [
+    12.56,
+    12.8
+   ]
+  },
+  {
+   "text": " vite",
+   "timestamp": [
+    12.8,
+    12.98
+   ]
+  },
+  {
+   "text": " que",
+   "timestamp": [
+    12.98,
+    13.1
+   ]
+  },
+  {
+   "text": " les",
+   "timestamp": [
+    13.1,
+    13.24
+   ]
+  },
+  {
+   "text": " chameaux",
+   "timestamp": [
+    13.24,
+    13.52
+   ]
+  },
+  {
+   "text": " de",
+   "timestamp": [
+    13.52,
+    13.64
+   ]
+  },
+  {
+   "text": " leurs",
+   "timestamp": [
+    13.64,
+    13.78
+   ]
+  },
+  {
+   "text": " entraves.",
+   "timestamp": [
+    13.78,
+    15.12
+   ]
+  },
+  {
+   "text": " Ce",
+   "timestamp": [
+    15.34,
+    15.58
+   ]
+  },
+  {
+   "text": " que",
+   "timestamp": [
+    15.58,
+    15.68
+   ]
+  },
+  {
+   "text": " tu",
+   "timestamp": [
+    15.68,
+    15.82
+   ]
+  },
+  {
+   "text": " as",
+   "timestamp": [
+    15.82,
+    15.92
+   ]
+  },
+  {
+   "text": " appris",
+   "timestamp": [
+    15.92,
+    16.14
+   ]
+  },
+  {
+   "text": " peut",
+   "timestamp": [
+    16.14,
+    16.3
+   ]
+  },
+  {
+   "text": " s",
+   "timestamp": [
+    16.3,
+    16.42
+   ]
+  },
+  {
+   "text": "'en",
+   "timestamp": [
+    16.42,
+    16.48
+   ]
+  },
+  {
+   "text": " aller.",
+   "timestamp": [
+    16.48,
+    17.36
+   ]
+  },
+  {
+   "text": " Même",
+   "timestamp": [
+    17.44,
+    17.62
+   ]
+  },
+  {
+   "text": " une",
+   "timestamp": [
+    17.62,
+    17.8
+   ]
+  },
+  {
+   "text": " page",
+   "timestamp": [
+    17.8,
+    17.96
+   ]
+  },
+  {
+   "text": " par",
+   "timestamp": [
+    17.96,
+    18.16
+   ]
+  },
+  {
+   "text": " jour.",
+   "timestamp": [
+    18.16,
+    18.84
+   ]
+  },
+  {
+   "text": " Mais",
+   "timestamp": [
+    19.12,
+    19.3
+   ]
+  },
+  {
+   "text": " rouvres",
+   "timestamp": [
+    19.3,
+    19.58
+   ]
+  },
+  {
+   "text": "-le.",
+   "timestamp": [
+    19.58,
+    22.94
+   ]
+  }
+ ]
+}

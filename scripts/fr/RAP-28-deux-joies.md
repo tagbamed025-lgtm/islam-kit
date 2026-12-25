@@ -1,5 +1,5 @@
 # RAP-28-deux-joies — Le jeûneur a deux joies… tu n'en connais qu'une
-Statut : script proposé le 25/12/2026, sujet validé par Mo, en attente de « ok voix ».
+Statut : MONTÉ le 25/12/2026 (34.4 s), script et voix validés par Mo, vidéo à valider, relecture avant publication. Dossier : `Ramadan 2027/2 Pendant le Ramadan/RAP-28-deux-joies/`.
 Format : #RAPPEL · 9:16 · cible 35–40 s (69 mots dits, « ﷺ » prononcé en entier) · publication 2027-02-10 · lot Ramadan 2027
 **Source :** Sahîh al-Bukhârî 1904 (Abû Hurayra) — vérifiée le 25/12/2026 (sunnah.com/bukhari:1904).
 **Titre :** Le jeûneur a deux joies… tu n'en connais qu'une – Rappel
@@ -13,3 +13,6 @@ Comme RAP-06 à RAP-20 : crème + objet détouré pour l'accroche et la morale ;
 ## Images
 Objets de la banque : pain-dattes, porte-lumiere.
 - `RAP-28-deux-joies_S01_dattes-eau_01` (demandée le 25/12/2026 pour varier) : a small emerald-and-gold ceramic plate with three dates next to a clear glass full of water, on a small round wooden tray. Minimalist cutout object photography, single object centered, fully visible with margin on all sides, on a plain seamless light-grey background for easy background removal, soft warm natural lighting, no people, no faces, no text, no letters, no logo, emerald-green and antique-gold palette, realistic photographic style, high detail, vertical 9:16.
+
+**MP4 :** `Le jeûneur a deux joies… tu n'en connais qu'une – Rappel.mp4`
+**Description :** Le jeûneur a deux joies. La première, tu la vis chaque soir. Connais-tu la seconde ? Source : Sahîh al-Bukhârî 1904. Une histoire chaque vendredi sur @sabilnour. #islam #hadith #ramadan #sabilnour #shorts

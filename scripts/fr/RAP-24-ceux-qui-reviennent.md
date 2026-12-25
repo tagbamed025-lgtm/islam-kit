@@ -1,5 +1,5 @@
 # RAP-24-ceux-qui-reviennent — Trop de péchés pour accueillir le Ramadan ?
-Statut : script proposé le 25/12/2026, sujet validé par Mo, en attente de « ok voix ».
+Statut : MONTÉ le 25/12/2026 (29.2 s), script et voix validés par Mo, vidéo à valider, relecture avant publication. Dossier : `Ramadan 2027/1 Preparation Ramadan/RAP-24-ceux-qui-reviennent/`.
 Format : #RAPPEL · 9:16 · cible 35–40 s (72 mots dits, « ﷺ » prononcé en entier) · publication 2027-01-26 · lot Ramadan 2027
 **Source :** Sunan Ibn Mâjah 4251 (Anas ibn Mâlik), hasan — vérifiée le 25/12/2026 (sunnah.com/ibnmajah:4251).
 **Titre :** Trop de péchés pour accueillir le Ramadan ? – Rappel
@@ -12,3 +12,6 @@ Comme RAP-06 à RAP-20 : crème + objet détouré pour l'accroche et la morale ;
 
 ## Images
 Aucune image nouvelle. Objets de la banque : verre-fissure, porte-lumiere.
+
+**MP4 :** `Trop de péchés pour accueillir le Ramadan – Rappel.mp4`
+**Description :** Tu te crois trop loin pour bien accueillir le Ramadan ? Écoute ce que le Prophète ﷺ a dit de ceux qui reviennent. Source : Sunan Ibn Mâjah 4251. Une histoire chaque vendredi sur @sabilnour. #islam #hadith #ramadan #sabilnour #shorts

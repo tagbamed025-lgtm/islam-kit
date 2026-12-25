@@ -1,0 +1,7 @@
+ID = 'RAP-34-il-s-echappe'
+TAG = '34'
+TITLE = 'Tu as fermé ton Coran depuis combien de jours ? – Rappel'
+VOICE = "Tu as lu le Coran pendant le Ramadan. Et depuis combien de jours l'as-tu fermé ? Le Prophète que la paix et le salut d'Allah soient sur lui a dit : « Entretenez ce Coran. Par Celui qui tient mon âme dans Sa main, il s'échappe plus vite que les chameaux de leurs entraves. » Ce que tu as appris peut s'en aller. Même une page par jour… mais rouvre-le."
+SCENES = [{'kind': 'c', 'obj': 'livre', 'anim': 'drop', 'lines': ['TU AS LU LE *CORAN', 'PENDANT LE RAMADAN.']}, {'kind': 'c', 'obj': 'livref', 'anim': 'drop', 'lines': ['ET DEPUIS COMBIEN', 'DE JOURS', "L'AS-TU *FERMÉ\xa0?"]}, {'kind': 'q', 'chip': 'HADITH', 'ar': 'تَعَاهَدُوا الْقُرْآنَ<br>فَوَالَّذِي نَفْسِي بِيَدِهِ', 'lines': ['~Le Prophète ﷺ|paix a|a dit\xa0:', '*«\xa0Entretenez ce Coran.', 'Par Celui qui tient mon', 'âme dans Sa main,']}, {'kind': 'q', 'chip': 'HADITH', 'ar': 'لَهُوَ أَشَدُّ تَفَصِّيًا<br>مِنَ الإِبِلِ فِي عُقُلِهَا', 'lines': ["il *s'échappe plus vite", 'que les *chameaux', 'de leurs entraves.\xa0»'], 'src': 'Sahîh al-Bukhârî 5033'}, {'kind': 'c', 'obj': 'corde', 'anim': 'drop', 'lines': ['CE QUE TU AS APPRIS', "PEUT *S'EN *ALLER."]}, {'kind': 'c', 'obj': 'livre', 'anim': 'rise', 'lines': ['MÊME UNE *PAGE', 'PAR JOUR…', 'MAIS *ROUVRE-LE.']}]
+SOURCES = "Sahîh al-Bukhârî 5033<br><span style='font-size:42px;opacity:.8'>rapporté par Abû Mûsâ al-Ash'arî</span>"
+THUMB = {'obj': 'livref', 'l1': 'TON CORAN', 'l2': 'FERMÉ DEPUIS QUAND ?', 'l3': "ROUVRE-LE AUJOURD'HUI"}

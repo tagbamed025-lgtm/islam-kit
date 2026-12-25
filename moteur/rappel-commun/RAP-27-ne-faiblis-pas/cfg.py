@@ -1,0 +1,7 @@
+ID = 'RAP-27-ne-faiblis-pas'
+TAG = '27'
+TITLE = 'Le Ramadan arrive… tu as peur de ne pas tenir ? – Rappel'
+VOICE = "Le Ramadan arrive. Tu as peur de ne pas tenir ? Le Prophète que la paix et le salut d'Allah soient sur lui a dit : « Attache-toi à ce qui t'est utile, demande l'aide d'Allah, et ne baisse pas les bras. » Fais ce qui t'est utile. Demande-Lui la force. Et si un jour est plus dur que les autres… relève-toi le lendemain. Tu n'es pas seul : demande Son aide."
+SCENES = [{'kind': 'c', 'obj': 'lanterne', 'anim': 'drop', 'lines': ['LE *RAMADAN ARRIVE.', 'TU AS PEUR', 'DE NE PAS *TENIR\xa0?']}, {'kind': 'q', 'chip': 'HADITH', 'ar': 'احْرِصْ عَلَى مَا يَنْفَعُكَ<br>وَاسْتَعِنْ بِاللَّهِ<br>وَلاَ تَعْجِزْ', 'lines': ['~Le Prophète ﷺ|paix a|a dit\xa0:', '«\xa0Attache-toi à ce qui', "t'est *utile, demande", "*l'aide d'Allah, et ne", '*baisse *pas les bras.\xa0»'], 'src': 'Sahîh Muslim 2664'}, {'kind': 'c', 'obj': 'tapis2', 'anim': 'drop', 'lines': ['FAIS CE QUI', "T'EST *UTILE.", 'DEMANDE-LUI', 'LA *FORCE.']}, {'kind': 'c', 'obj': 'escalier', 'anim': 'drop', 'lines': ['ET SI UN JOUR EST', 'PLUS DUR QUE LES AUTRES…', '*RELÈVE-TOI', 'LE LENDEMAIN.']}, {'kind': 'c', 'obj': 'ciel', 'anim': 'rise', 'lines': ["TU N'ES PAS *SEUL\xa0:", 'DEMANDE', 'SON *AIDE.']}]
+SOURCES = "Sahîh Muslim 2664<br><span style='font-size:42px;opacity:.8'>rapporté par Abû Hurayra</span>"
+THUMB = {'obj': 'escalier', 'l1': 'PEUR DE', 'l2': 'NE PAS TENIR ?', 'l3': 'LE RAMADAN ARRIVE'}

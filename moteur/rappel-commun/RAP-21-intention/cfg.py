@@ -1,0 +1,7 @@
+ID = 'RAP-21-intention'
+TAG = '21'
+TITLE = 'Dans quelques semaines, tu vas jeûner… mais pour qui ? – Rappel'
+VOICE = "Dans quelques semaines, tu vas jeûner. Mais pour qui ? Le Prophète que la paix et le salut d'Allah soient sur lui a dit : « Les actes ne valent que par les intentions, et chacun n'aura que ce qu'il a eu l'intention de faire. » Avant de penser aux repas, avant de penser à la fatigue… prépare ton intention. Dis-toi pourquoi tu le fais, et pour Qui."
+SCENES = [{'kind': 'c', 'obj': 'fenetre', 'anim': 'drop', 'lines': ['DANS QUELQUES SEMAINES,', 'TU VAS *JEÛNER.', 'MAIS POUR *QUI\xa0?']}, {'kind': 'q', 'chip': 'HADITH', 'ar': 'إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ،<br>وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى', 'lines': ['~Le Prophète ﷺ|paix a|a dit\xa0:', '«\xa0Les actes ne valent que', 'par les *intentions,', "et chacun n'aura que", "ce qu'il a eu", "*l'intention de faire.\xa0»"], 'src': 'Sahîh al-Bukhârî 1'}, {'kind': 'c', 'obj': 'pain', 'anim': 'pop', 'lines': ['AVANT DE PENSER', 'AUX *REPAS,', 'AVANT DE PENSER', 'À LA FATIGUE…']}, {'kind': 'c', 'obj': 'lampe', 'anim': 'rise', 'lines': ['PRÉPARE', 'TON *INTENTION.'], 'glow': 'INTENTION'}, {'kind': 'c', 'obj': 'ciel', 'anim': 'rise', 'lines': ['DIS-TOI *POURQUOI', 'TU LE FAIS,', 'ET POUR *QUI.']}]
+SOURCES = "Sahîh al-Bukhârî 1<br><span style='font-size:42px;opacity:.8'>rapporté par 'Umar ibn al-Khattâb</span>"
+THUMB = {'obj': 'fenetre', 'l1': 'POUR QUI', 'l2': 'VAS-TU JEÛNER ?', 'l3': 'PRÉPARE TON INTENTION'}

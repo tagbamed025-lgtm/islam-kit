@@ -1,0 +1,488 @@
+{
+ "text": " On t'énerve pendant que tu jeunes? Au travail, sur la route, à la maison, le prophète que l'appel « Salut d'Allah » soit sur lui a dit que si quelqu'un insulte le jeuneur, ou cherche à se battre avec lui, qu'il dise « Je suis en train de jeûner. Pas de cris, pas de revanche. Une seule phrase, et tu restes maître de toi.",
+ "chunks": [
+  {
+   "text": " On",
+   "timestamp": [
+    0,
+    0.16
+   ]
+  },
+  {
+   "text": " t",
+   "timestamp": [
+    0.16,
+    0.26
+   ]
+  },
+  {
+   "text": "'énerve",
+   "timestamp": [
+    0.26,
+    0.52
+   ]
+  },
+  {
+   "text": " pendant",
+   "timestamp": [
+    0.52,
+    0.66
+   ]
+  },
+  {
+   "text": " que",
+   "timestamp": [
+    0.66,
+    0.84
+   ]
+  },
+  {
+   "text": " tu",
+   "timestamp": [
+    0.84,
+    0.92
+   ]
+  },
+  {
+   "text": " jeunes?",
+   "timestamp": [
+    0.92,
+    2.18
+   ]
+  },
+  {
+   "text": " Au",
+   "timestamp": [
+    2.38,
+    2.54
+   ]
+  },
+  {
+   "text": " travail,",
+   "timestamp": [
+    2.54,
+    3.16
+   ]
+  },
+  {
+   "text": " sur",
+   "timestamp": [
+    3.16,
+    3.3
+   ]
+  },
+  {
+   "text": " la",
+   "timestamp": [
+    3.3,
+    3.42
+   ]
+  },
+  {
+   "text": " route,",
+   "timestamp": [
+    3.42,
+    4.04
+   ]
+  },
+  {
+   "text": " à",
+   "timestamp": [
+    4.04,
+    4.08
+   ]
+  },
+  {
+   "text": " la",
+   "timestamp": [
+    4.08,
+    4.2
+   ]
+  },
+  {
+   "text": " maison,",
+   "timestamp": [
+    4.2,
+    5.3
+   ]
+  },
+  {
+   "text": " le",
+   "timestamp": [
+    5.62,
+    5.8
+   ]
+  },
+  {
+   "text": " prophète",
+   "timestamp": [
+    5.8,
+    6.16
+   ]
+  },
+  {
+   "text": " que",
+   "timestamp": [
+    6.16,
+    6.3
+   ]
+  },
+  {
+   "text": " l",
+   "timestamp": [
+    6.3,
+    6.4
+   ]
+  },
+  {
+   "text": "'appel",
+   "timestamp": [
+    6.4,
+    6.52
+   ]
+  },
+  {
+   "text": " «",
+   "timestamp": [
+    6.52,
+    6.7
+   ]
+  },
+  {
+   "text": " Salut",
+   "timestamp": [
+    6.7,
+    6.88
+   ]
+  },
+  {
+   "text": " d",
+   "timestamp": [
+    6.88,
+    7.04
+   ]
+  },
+  {
+   "text": "'Allah",
+   "timestamp": [
+    7.04,
+    7.14
+   ]
+  },
+  {
+   "text": " »",
+   "timestamp": [
+    7.14,
+    7.28
+   ]
+  },
+  {
+   "text": " soit",
+   "timestamp": [
+    7.28,
+    7.42
+   ]
+  },
+  {
+   "text": " sur",
+   "timestamp": [
+    7.42,
+    7.64
+   ]
+  },
+  {
+   "text": " lui",
+   "timestamp": [
+    7.64,
+    7.82
+   ]
+  },
+  {
+   "text": " a",
+   "timestamp": [
+    8.38,
+    8.46
+   ]
+  },
+  {
+   "text": " dit",
+   "timestamp": [
+    8.46,
+    8.56
+   ]
+  },
+  {
+   "text": " que",
+   "timestamp": [
+    8.56,
+    8.7
+   ]
+  },
+  {
+   "text": " si",
+   "timestamp": [
+    8.7,
+    8.84
+   ]
+  },
+  {
+   "text": " quelqu",
+   "timestamp": [
+    8.84,
+    9.04
+   ]
+  },
+  {
+   "text": "'un",
+   "timestamp": [
+    9.04,
+    9.26
+   ]
+  },
+  {
+   "text": " insulte",
+   "timestamp": [
+    9.26,
+    9.72
+   ]
+  },
+  {
+   "text": " le",
+   "timestamp": [
+    9.72,
+    9.86
+   ]
+  },
+  {
+   "text": " jeuneur,",
+   "timestamp": [
+    9.86,
+    10.48
+   ]
+  },
+  {
+   "text": " ou",
+   "timestamp": [
+    10.72,
+    10.82
+   ]
+  },
+  {
+   "text": " cherche",
+   "timestamp": [
+    10.82,
+    11
+   ]
+  },
+  {
+   "text": " à",
+   "timestamp": [
+    11,
+    11.2
+   ]
+  },
+  {
+   "text": " se",
+   "timestamp": [
+    11.2,
+    11.28
+   ]
+  },
+  {
+   "text": " battre",
+   "timestamp": [
+    11.28,
+    11.5
+   ]
+  },
+  {
+   "text": " avec",
+   "timestamp": [
+    11.5,
+    11.7
+   ]
+  },
+  {
+   "text": " lui,",
+   "timestamp": [
+    11.7,
+    12.5
+   ]
+  },
+  {
+   "text": " qu",
+   "timestamp": [
+    12.58,
+    12.74
+   ]
+  },
+  {
+   "text": "'il",
+   "timestamp": [
+    12.74,
+    12.82
+   ]
+  },
+  {
+   "text": " dise",
+   "timestamp": [
+    12.82,
+    13.16
+   ]
+  },
+  {
+   "text": " «",
+   "timestamp": [
+    13.16,
+    14.04
+   ]
+  },
+  {
+   "text": " Je",
+   "timestamp": [
+    14.04,
+    14.28
+   ]
+  },
+  {
+   "text": " suis",
+   "timestamp": [
+    14.28,
+    14.44
+   ]
+  },
+  {
+   "text": " en",
+   "timestamp": [
+    14.44,
+    14.66
+   ]
+  },
+  {
+   "text": " train",
+   "timestamp": [
+    14.66,
+    14.74
+   ]
+  },
+  {
+   "text": " de",
+   "timestamp": [
+    14.74,
+    14.9
+   ]
+  },
+  {
+   "text": " jeûner.",
+   "timestamp": [
+    14.9,
+    15.74
+   ]
+  },
+  {
+   "text": " Pas",
+   "timestamp": [
+    16.44,
+    16.52
+   ]
+  },
+  {
+   "text": " de",
+   "timestamp": [
+    16.52,
+    16.68
+   ]
+  },
+  {
+   "text": " cris,",
+   "timestamp": [
+    16.68,
+    17.62
+   ]
+  },
+  {
+   "text": " pas",
+   "timestamp": [
+    17.62,
+    17.9
+   ]
+  },
+  {
+   "text": " de",
+   "timestamp": [
+    17.9,
+    18.04
+   ]
+  },
+  {
+   "text": " revanche.",
+   "timestamp": [
+    18.04,
+    19.26
+   ]
+  },
+  {
+   "text": " Une",
+   "timestamp": [
+    19.4,
+    19.66
+   ]
+  },
+  {
+   "text": " seule",
+   "timestamp": [
+    19.66,
+    19.86
+   ]
+  },
+  {
+   "text": " phrase,",
+   "timestamp": [
+    19.86,
+    20.7
+   ]
+  },
+  {
+   "text": " et",
+   "timestamp": [
+    20.7,
+    21.32
+   ]
+  },
+  {
+   "text": " tu",
+   "timestamp": [
+    21.32,
+    21.42
+   ]
+  },
+  {
+   "text": " restes",
+   "timestamp": [
+    21.42,
+    21.68
+   ]
+  },
+  {
+   "text": " maître",
+   "timestamp": [
+    21.68,
+    22.02
+   ]
+  },
+  {
+   "text": " de",
+   "timestamp": [
+    22.02,
+    22.18
+   ]
+  },
+  {
+   "text": " toi.",
+   "timestamp": [
+    22.18,
+    26.56
+   ]
+  }
+ ]
+}

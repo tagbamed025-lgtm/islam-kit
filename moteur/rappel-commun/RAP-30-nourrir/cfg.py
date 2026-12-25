@@ -1,0 +1,7 @@
+ID = 'RAP-30-nourrir'
+TAG = '30'
+TITLE = "Gagne la récompense d'un jeûneur… en plus de la tienne – Rappel"
+VOICE = "Tu peux gagner aujourd'hui la récompense d'un autre jeûneur… sans rien lui enlever. Le Prophète que la paix et le salut d'Allah soient sur lui a dit : « Celui qui donne à un jeûneur de quoi rompre son jeûne a la même récompense que lui, sans que rien ne soit retiré de celle du jeûneur. » Un voisin. Un étudiant seul. Quelqu'un que tu croises. Ce soir… ajoute une assiette."
+SCENES = [{'kind': 'c', 'obj': 'pain', 'anim': 'drop', 'lines': ['TU PEUX GAGNER', "AUJOURD'HUI LA *RÉCOMPENSE", "D'UN AUTRE *JEÛNEUR…", 'SANS RIEN LUI ENLEVER.']}, {'kind': 'q', 'chip': 'HADITH', 'ar': 'مَنْ فَطَّرَ صَائِمًا<br>كَانَ لَهُ مِثْلُ أَجْرِهِ', 'lines': ['~Le Prophète ﷺ|paix a|a dit\xa0:', '«\xa0Celui qui donne à un', 'jeûneur de quoi *rompre', 'son jeûne a la même', '*récompense que lui,']}, {'kind': 'q', 'chip': 'HADITH', 'ar': 'غَيْرَ أَنَّهُ لاَ يَنْقُصُ<br>مِنْ أَجْرِ الصَّائِمِ شَيْئًا', 'lines': ['sans que *rien', 'ne soit *retiré', 'de celle du jeûneur.\xa0»'], 'src': "Jâmi' at-Tirmidhî 807"}, {'kind': 'c', 'obj': 'the', 'anim': 'drop', 'lines': ['UN *VOISIN.', 'UN ÉTUDIANT *SEUL.', "QUELQU'UN QUE TU CROISES."]}, {'kind': 'c', 'obj': 'assiette', 'anim': 'pop', 'lines': ['CE SOIR…', 'AJOUTE UNE', '*ASSIETTE.']}]
+SOURCES = "Jâmi' at-Tirmidhî 807<br><span style='font-size:42px;opacity:.8'>rapporté par Zayd ibn Khâlid al-Juhanî · hasan sahîh</span>"
+THUMB = {'obj': 'assiette', 'l1': 'NOURRIS', 'l2': 'UN JEÛNEUR', 'l3': 'ET GAGNE LA MÊME RÉCOMPENSE'}

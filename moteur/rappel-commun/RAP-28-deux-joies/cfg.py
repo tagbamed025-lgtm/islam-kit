@@ -1,0 +1,7 @@
+ID = 'RAP-28-deux-joies'
+TAG = '28'
+TITLE = "Le jeûneur a deux joies… tu n'en connais qu'une – Rappel"
+VOICE = "Cette joie, au moment de rompre le jeûne… tu la connais ? Le Prophète que la paix et le salut d'Allah soient sur lui a dit : « Le jeûneur a deux joies : quand il rompt son jeûne, il se réjouit, et quand il rencontrera son Seigneur, il se réjouira de son jeûne. » La première, c'est chaque soir : une datte, un verre d'eau. La seconde… est encore devant toi. Tiens bon."
+SCENES = [{'kind': 'c', 'obj': 'pain', 'anim': 'drop', 'lines': ['CETTE *JOIE,', 'AU MOMENT DE ROMPRE', 'LE JEÛNE…', 'TU LA *CONNAIS\xa0?']}, {'kind': 'q', 'chip': 'HADITH', 'ar': 'لِلصَّائِمِ فَرْحَتَانِ يَفْرَحُهُمَا<br>إِذَا أَفْطَرَ فَرِحَ،', 'lines': ['~Le Prophète ﷺ|paix a|a dit\xa0:', '«\xa0Le jeûneur a deux *joies\xa0:', 'quand il *rompt son jeûne,', 'il se réjouit,']}, {'kind': 'q', 'chip': 'HADITH', 'ar': 'وَإِذَا لَقِيَ رَبَّهُ<br>فَرِحَ بِصَوْمِهِ', 'lines': ['et quand il *rencontrera', 'son *Seigneur,', 'il se réjouira', 'de son jeûne.\xa0»'], 'src': 'Sahîh al-Bukhârî 1904'}, {'kind': 'c', 'obj': 'dattes', 'anim': 'pop', 'lines': ['LA *PREMIÈRE,', "C'EST CHAQUE SOIR\xa0:", 'UNE DATTE,', "UN VERRE D'EAU."]}, {'kind': 'c', 'obj': 'porte', 'anim': 'door', 'lines': ['LA *SECONDE…', 'EST ENCORE', 'DEVANT TOI.', '*TIENS *BON.']}]
+SOURCES = "Sahîh al-Bukhârî 1904<br><span style='font-size:42px;opacity:.8'>rapporté par Abû Hurayra</span>"
+THUMB = {'obj': 'dattes', 'l1': 'DEUX JOIES', 'l2': 'POUR LE JEÛNEUR', 'l3': 'CONNAIS-TU LA SECONDE ?'}

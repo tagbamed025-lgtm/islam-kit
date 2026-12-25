@@ -1,0 +1,502 @@
+{
+ "text": " Dans quelques semaines, tu vas jeûner. Mais pour qui? Le prophète que la paix et le salut de l'Allah soient sur lui a dit, « Les actes ne valquent par les intentions, et chacun n'aura que ce qu'il a eu l'intention de faire. Avant de penser au repas, avant de penser à la fatigue, prépare ton intention. Dis-toi pourquoi tu le fais et pour qui? »",
+ "chunks": [
+  {
+   "text": " Dans",
+   "timestamp": [
+    0,
+    0.14
+   ]
+  },
+  {
+   "text": " quelques",
+   "timestamp": [
+    0.14,
+    0.34
+   ]
+  },
+  {
+   "text": " semaines,",
+   "timestamp": [
+    0.34,
+    1.02
+   ]
+  },
+  {
+   "text": " tu",
+   "timestamp": [
+    1.02,
+    1.2
+   ]
+  },
+  {
+   "text": " vas",
+   "timestamp": [
+    1.2,
+    1.32
+   ]
+  },
+  {
+   "text": " jeûner.",
+   "timestamp": [
+    1.32,
+    2.28
+   ]
+  },
+  {
+   "text": " Mais",
+   "timestamp": [
+    2.36,
+    2.44
+   ]
+  },
+  {
+   "text": " pour",
+   "timestamp": [
+    2.44,
+    2.6
+   ]
+  },
+  {
+   "text": " qui?",
+   "timestamp": [
+    2.6,
+    3.42
+   ]
+  },
+  {
+   "text": " Le",
+   "timestamp": [
+    3.72,
+    3.88
+   ]
+  },
+  {
+   "text": " prophète",
+   "timestamp": [
+    3.88,
+    4.18
+   ]
+  },
+  {
+   "text": " que",
+   "timestamp": [
+    4.18,
+    4.32
+   ]
+  },
+  {
+   "text": " la",
+   "timestamp": [
+    4.32,
+    4.44
+   ]
+  },
+  {
+   "text": " paix",
+   "timestamp": [
+    4.44,
+    4.56
+   ]
+  },
+  {
+   "text": " et",
+   "timestamp": [
+    4.56,
+    4.64
+   ]
+  },
+  {
+   "text": " le",
+   "timestamp": [
+    4.64,
+    4.72
+   ]
+  },
+  {
+   "text": " salut",
+   "timestamp": [
+    4.72,
+    4.9
+   ]
+  },
+  {
+   "text": " de",
+   "timestamp": [
+    4.9,
+    5.04
+   ]
+  },
+  {
+   "text": " l",
+   "timestamp": [
+    5.04,
+    5.16
+   ]
+  },
+  {
+   "text": "'Allah",
+   "timestamp": [
+    5.16,
+    5.24
+   ]
+  },
+  {
+   "text": " soient",
+   "timestamp": [
+    5.24,
+    5.42
+   ]
+  },
+  {
+   "text": " sur",
+   "timestamp": [
+    5.42,
+    5.62
+   ]
+  },
+  {
+   "text": " lui",
+   "timestamp": [
+    5.62,
+    5.82
+   ]
+  },
+  {
+   "text": " a",
+   "timestamp": [
+    5.82,
+    6.18
+   ]
+  },
+  {
+   "text": " dit,",
+   "timestamp": [
+    6.18,
+    6.94
+   ]
+  },
+  {
+   "text": " «",
+   "timestamp": [
+    6.98,
+    7.06
+   ]
+  },
+  {
+   "text": " Les",
+   "timestamp": [
+    7.06,
+    7.14
+   ]
+  },
+  {
+   "text": " actes",
+   "timestamp": [
+    7.14,
+    7.56
+   ]
+  },
+  {
+   "text": " ne",
+   "timestamp": [
+    7.56,
+    7.82
+   ]
+  },
+  {
+   "text": " valquent",
+   "timestamp": [
+    7.82,
+    8.06
+   ]
+  },
+  {
+   "text": " par",
+   "timestamp": [
+    8.06,
+    8.26
+   ]
+  },
+  {
+   "text": " les",
+   "timestamp": [
+    8.26,
+    8.4
+   ]
+  },
+  {
+   "text": " intentions,",
+   "timestamp": [
+    8.4,
+    9.44
+   ]
+  },
+  {
+   "text": " et",
+   "timestamp": [
+    9.44,
+    9.62
+   ]
+  },
+  {
+   "text": " chacun",
+   "timestamp": [
+    9.62,
+    9.84
+   ]
+  },
+  {
+   "text": " n",
+   "timestamp": [
+    9.84,
+    10.04
+   ]
+  },
+  {
+   "text": "'aura",
+   "timestamp": [
+    10.04,
+    10.12
+   ]
+  },
+  {
+   "text": " que",
+   "timestamp": [
+    10.12,
+    10.3
+   ]
+  },
+  {
+   "text": " ce",
+   "timestamp": [
+    10.3,
+    10.46
+   ]
+  },
+  {
+   "text": " qu",
+   "timestamp": [
+    10.46,
+    10.58
+   ]
+  },
+  {
+   "text": "'il",
+   "timestamp": [
+    10.58,
+    10.62
+   ]
+  },
+  {
+   "text": " a",
+   "timestamp": [
+    10.62,
+    10.72
+   ]
+  },
+  {
+   "text": " eu",
+   "timestamp": [
+    10.72,
+    10.78
+   ]
+  },
+  {
+   "text": " l",
+   "timestamp": [
+    10.78,
+    10.88
+   ]
+  },
+  {
+   "text": "'intention",
+   "timestamp": [
+    10.88,
+    11.14
+   ]
+  },
+  {
+   "text": " de",
+   "timestamp": [
+    11.14,
+    11.32
+   ]
+  },
+  {
+   "text": " faire.",
+   "timestamp": [
+    11.32,
+    11.86
+   ]
+  },
+  {
+   "text": " Avant",
+   "timestamp": [
+    12.68,
+    12.84
+   ]
+  },
+  {
+   "text": " de",
+   "timestamp": [
+    12.84,
+    13.02
+   ]
+  },
+  {
+   "text": " penser",
+   "timestamp": [
+    13.02,
+    13.22
+   ]
+  },
+  {
+   "text": " au",
+   "timestamp": [
+    13.22,
+    13.42
+   ]
+  },
+  {
+   "text": " repas,",
+   "timestamp": [
+    13.42,
+    14.22
+   ]
+  },
+  {
+   "text": " avant",
+   "timestamp": [
+    14.22,
+    14.42
+   ]
+  },
+  {
+   "text": " de",
+   "timestamp": [
+    14.42,
+    14.58
+   ]
+  },
+  {
+   "text": " penser",
+   "timestamp": [
+    14.58,
+    14.8
+   ]
+  },
+  {
+   "text": " à",
+   "timestamp": [
+    14.8,
+    14.96
+   ]
+  },
+  {
+   "text": " la",
+   "timestamp": [
+    14.96,
+    15.02
+   ]
+  },
+  {
+   "text": " fatigue,",
+   "timestamp": [
+    15.02,
+    16.16
+   ]
+  },
+  {
+   "text": " prépare",
+   "timestamp": [
+    16.16,
+    16.42
+   ]
+  },
+  {
+   "text": " ton",
+   "timestamp": [
+    16.42,
+    16.58
+   ]
+  },
+  {
+   "text": " intention.",
+   "timestamp": [
+    16.58,
+    17.32
+   ]
+  },
+  {
+   "text": " Dis",
+   "timestamp": [
+    18.06,
+    18.22
+   ]
+  },
+  {
+   "text": "-toi",
+   "timestamp": [
+    18.22,
+    18.38
+   ]
+  },
+  {
+   "text": " pourquoi",
+   "timestamp": [
+    18.38,
+    18.64
+   ]
+  },
+  {
+   "text": " tu",
+   "timestamp": [
+    18.64,
+    18.88
+   ]
+  },
+  {
+   "text": " le",
+   "timestamp": [
+    18.88,
+    19
+   ]
+  },
+  {
+   "text": " fais",
+   "timestamp": [
+    19,
+    19.18
+   ]
+  },
+  {
+   "text": " et",
+   "timestamp": [
+    19.18,
+    19.92
+   ]
+  },
+  {
+   "text": " pour",
+   "timestamp": [
+    19.92,
+    20.12
+   ]
+  },
+  {
+   "text": " qui?",
+   "timestamp": [
+    20.12,
+    29.24
+   ]
+  },
+  {
+   "text": " »",
+   "timestamp": [
+    29.24,
+    29.24
+   ]
+  }
+ ]
+}

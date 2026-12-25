@@ -1,0 +1,7 @@
+ID = 'RAP-31-dix-nuits'
+TAG = '31'
+TITLE = "Quand les autres ralentissent… lui redoublait d'efforts – Rappel"
+VOICE = "Le mois avance… et la fatigue arrive ? C'est là que le Prophète que la paix et le salut d'Allah soient sur lui redoublait d'efforts. 'Â'icha raconte que lorsque les dix dernières nuits commençaient, il s'appliquait davantage, il veillait la nuit… et il réveillait sa famille. Les plus belles nuits ne sont pas derrière toi. Cette nuit, ne te lève pas seul… réveille ceux que tu aimes."
+SCENES = [{'kind': 'c', 'obj': 'bougie', 'anim': 'drop', 'lines': ['LE MOIS AVANCE…', 'ET LA *FATIGUE', 'ARRIVE\xa0?']}, {'kind': 'c', 'obj': 'lanterne', 'anim': 'pop', 'lines': ["C'EST LÀ QUE", 'LE PROPHÈTE ﷺ|paix', '*REDOUBLAIT', "D'EFFORTS."]}, {'kind': 'q', 'chip': 'HADITH', 'ar': 'إِذَا دَخَلَ الْعَشْرُ<br>شَدَّ مِئْزَرَهُ، وَأَحْيَا لَيْلَهُ،<br>وَأَيْقَظَ أَهْلَهُ', 'lines': ["~'Â'icha raconte que lorsque", 'les dix *dernières *nuits', 'commençaient,', "il s'appliquait davantage,", 'il *veillait la nuit… et il', '*réveillait sa famille.'], 'src': 'Sahîh al-Bukhârî 2024'}, {'kind': 'c', 'obj': 'fenetre', 'anim': 'rise', 'lines': ['LES PLUS BELLES *NUITS', 'NE SONT PAS', 'DERRIÈRE TOI.']}, {'kind': 'c', 'obj': 'tapis', 'anim': 'drop', 'lines': ['CETTE NUIT, NE TE', 'LÈVE PAS SEUL…', '*RÉVEILLE', 'CEUX QUE TU AIMES.']}]
+SOURCES = "Sahîh al-Bukhârî 2024<br><span style='font-size:42px;opacity:.8'>rapporté par 'Â'icha</span>"
+THUMB = {'obj': 'lanterne', 'l1': 'DIX NUITS', 'l2': 'NE RALENTIS PAS', 'l3': 'RÉVEILLE CEUX QUE TU AIMES'}

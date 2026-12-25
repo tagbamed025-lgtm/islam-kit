@@ -1,0 +1,7 @@
+ID = 'RAP-29-je-jeune'
+TAG = '29'
+TITLE = "On t'énerve pendant que tu jeûnes ? Réponds ceci – Rappel"
+VOICE = "On t'énerve pendant que tu jeûnes ? Au travail, sur la route, à la maison… Le Prophète que la paix et le salut d'Allah soient sur lui a dit que si quelqu'un insulte le jeûneur, ou cherche à se battre avec lui, qu'il dise : « Je suis en train de jeûner. » Pas de cri. Pas de revanche. Une seule phrase… et tu restes maître de toi."
+SCENES = [{'kind': 'c', 'obj': 'smart', 'anim': 'drop', 'lines': ["ON *T'ÉNERVE", 'PENDANT QUE', 'TU *JEÛNES\xa0?']}, {'kind': 'c', 'obj': 'verre', 'anim': 'drop', 'lines': ['AU TRAVAIL,', 'SUR LA ROUTE,', 'À LA MAISON…']}, {'kind': 'q', 'chip': 'HADITH', 'ar': 'فَإِنْ سَابَّهُ أَحَدٌ، أَوْ قَاتَلَهُ<br>فَلْيَقُلْ إِنِّي امْرُؤٌ صَائِمٌ', 'lines': ['~Le Prophète ﷺ|paix a|a dit que', "si quelqu'un *insulte", 'le jeûneur, ou cherche', 'à se battre avec lui,', "qu'il dise\xa0: «\xa0Je suis", 'en train de *jeûner.\xa0»'], 'src': 'Sahîh al-Bukhârî 1904'}, {'kind': 'c', 'obj': 'main', 'anim': 'open', 'lines': ['PAS DE *CRI.', 'PAS DE *REVANCHE.']}, {'kind': 'c', 'obj': 'lampe', 'anim': 'pop', 'lines': ['UNE SEULE *PHRASE…', 'ET TU RESTES', '*MAÎTRE DE TOI.'], 'glow': 'MAÎTRE'}]
+SOURCES = "Sahîh al-Bukhârî 1904<br><span style='font-size:42px;opacity:.8'>rapporté par Abû Hurayra</span>"
+THUMB = {'obj': 'main', 'l1': "ON T'ÉNERVE ?", 'l2': 'JE SUIS EN TRAIN DE JEÛNER', 'l3': 'UNE SEULE PHRASE SUFFIT'}

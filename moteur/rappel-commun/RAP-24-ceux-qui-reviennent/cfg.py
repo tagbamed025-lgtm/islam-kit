@@ -1,0 +1,7 @@
+ID = 'RAP-24-ceux-qui-reviennent'
+TAG = '24'
+TITLE = 'Trop de péchés pour accueillir le Ramadan ? – Rappel'
+VOICE = "Tu te dis que tu as trop fauté pour bien accueillir le Ramadan ? Le Prophète que la paix et le salut d'Allah soient sur lui a dit : « Tous les fils d'Adam commettent des fautes, et les meilleurs de ceux qui en commettent sont ceux qui se repentent. » Il n'a pas parlé de ceux qui ne tombent jamais. Il a parlé de ceux qui reviennent. N'attends pas le premier jour du mois… reviens maintenant."
+SCENES = [{'kind': 'c', 'obj': 'verre', 'anim': 'drop', 'lines': ['TU TE DIS QUE TU AS', 'TROP *FAUTÉ', 'POUR BIEN ACCUEILLIR', 'LE *RAMADAN\xa0?']}, {'kind': 'q', 'chip': 'HADITH', 'ar': 'كُلُّ بَنِي آدَمَ خَطَّاءٌ<br>وَخَيْرُ الْخَطَّائِينَ التَّوَّابُونَ', 'lines': ['~Le Prophète ﷺ|paix a|a dit\xa0:', "«\xa0Tous les fils d'Adam", 'commettent des *fautes,', 'et les *meilleurs de ceux', 'qui en commettent sont', 'ceux qui se *repentent.\xa0»'], 'src': 'Sunan Ibn Mâjah 4251'}, {'kind': 'c', 'obj': 'miroir', 'anim': 'pop', 'lines': ["IL N'A PAS PARLÉ", 'DE CEUX QUI NE', '*TOMBENT JAMAIS.']}, {'kind': 'c', 'obj': 'porte', 'anim': 'door', 'lines': ['IL A PARLÉ', 'DE CEUX QUI', '*REVIENNENT.']}, {'kind': 'c', 'obj': 'mains', 'anim': 'rise', 'lines': ["N'ATTENDS PAS", 'LE PREMIER JOUR DU MOIS…', 'REVIENS *MAINTENANT.']}]
+SOURCES = "Sunan Ibn Mâjah 4251<br><span style='font-size:42px;opacity:.8'>rapporté par Anas ibn Mâlik · hasan</span>"
+THUMB = {'obj': 'porte', 'l1': 'TROP DE FAUTES ?', 'l2': 'REVIENS MAINTENANT', 'l3': 'AVANT LE RAMADAN'}
