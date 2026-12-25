@@ -2534,8 +2534,9 @@
       "publication": "02/02/2027",
       "sources": "Sahîh al-Bukhârî 5052 ('Abdullâh ibn 'Amr ibn al-'Âs)",
       "script": "scripts/fr/COMP-23-abdullah-amr.md",
-      "statut": "script écrit, voix en attente du « ok voix »",
-      "lot": "Ramadan 2027"
+      "statut": "voix FR déposée ; images en attente",
+      "lot": "Ramadan 2027",
+      "voix": "voix/fr/COMP-23-abdullah-amr.mp3"
     },
     {
       "id": "COMP-28-juwayriya",
@@ -2545,8 +2546,9 @@
       "publication": "07/03/2027",
       "sources": "Sahîh Muslim 2726a (Juwayriya bint al-Hârith)",
       "script": "scripts/fr/COMP-28-juwayriya.md",
-      "statut": "script écrit, voix en attente du « ok voix »",
-      "lot": "Ramadan 2027"
+      "statut": "voix FR déposée ; images en attente",
+      "lot": "Ramadan 2027",
+      "voix": "voix/fr/COMP-28-juwayriya.mp3"
     },
     {
       "id": "RAP-21-intention",
