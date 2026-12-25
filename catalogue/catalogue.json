@@ -1280,6 +1280,321 @@
       "miniatures": "miniatures/RAP-20-invoquez-moi/",
       "reference_mp4": "references/videos/RAP-01-peches.mp4",
       "mp4_final": null
+    },
+    {
+      "id": "COMP-07-sad-muadh",
+      "type": "COMP",
+      "titre": "À sa mort, le Trône d'Allah a tremblé – Sa'd ibn Mu'âdh",
+      "statut": "script écrit, voix lancée (25/12/2026) — MP3 et images attendus de Mo",
+      "date": "2026-12-25",
+      "duree_s": null,
+      "format": "9:16",
+      "style": "apparition (moteur apparition-commun)",
+      "sources": "Sahîh al-Bukhârî 3803 et 463",
+      "script": "scripts/fr/COMP-07-sad-muadh.md",
+      "voix": null,
+      "images": "images/par_contenu/COMP-07-sad-muadh/",
+      "miniatures": null,
+      "reference_mp4": "references/videos/COMP-02-lampe-ansar.mp4",
+      "mp4_final": null,
+      "voix_elevenlabs": {
+        "flow_id": "jhESqmAGn9G9yKrXOM4S",
+        "session_id": "7l0KcTfFG6QtDuaXIZ8B"
+      }
+    },
+    {
+      "id": "COMP-08-abderrahman",
+      "type": "COMP",
+      "titre": "On lui offre la moitié d'une fortune… il refuse – 'Abd ar-Rahmân ibn 'Awf",
+      "statut": "script écrit, voix lancée (25/12/2026) — MP3 et images attendus de Mo",
+      "date": "2026-12-25",
+      "duree_s": null,
+      "format": "9:16",
+      "style": "apparition (moteur apparition-commun)",
+      "sources": "Sahîh al-Bukhârî 3780",
+      "script": "scripts/fr/COMP-08-abderrahman.md",
+      "voix": null,
+      "images": "images/par_contenu/COMP-08-abderrahman/",
+      "miniatures": null,
+      "reference_mp4": "references/videos/COMP-02-lampe-ansar.mp4",
+      "mp4_final": null,
+      "voix_elevenlabs": {
+        "flow_id": "jhESqmAGn9G9yKrXOM4S",
+        "session_id": "P0g8sExbV6c6umTUgDgb"
+      }
+    },
+    {
+      "id": "COMP-09-talha",
+      "type": "COMP",
+      "titre": "Il a protégé le Prophète ﷺ avec sa propre main – Talha",
+      "statut": "script écrit, voix lancée (25/12/2026) — MP3 et images attendus de Mo",
+      "date": "2026-12-25",
+      "duree_s": null,
+      "format": "9:16",
+      "style": "apparition (moteur apparition-commun)",
+      "sources": "Sahîh al-Bukhârî 4063 et 3724",
+      "script": "scripts/fr/COMP-09-talha.md",
+      "voix": null,
+      "images": "images/par_contenu/COMP-09-talha/",
+      "miniatures": null,
+      "reference_mp4": "references/videos/COMP-02-lampe-ansar.mp4",
+      "mp4_final": null,
+      "voix_elevenlabs": {
+        "flow_id": "jhESqmAGn9G9yKrXOM4S",
+        "session_id": "mcFvLQv50WG8qCVQoOfb"
+      }
+    },
+    {
+      "id": "COMP-10-khubayb",
+      "type": "COMP",
+      "titre": "Avant d'être exécuté, il demande deux rak'as – Khubayb ibn 'Adî",
+      "statut": "script écrit, voix lancée (25/12/2026) — MP3 et images attendus de Mo",
+      "date": "2026-12-25",
+      "duree_s": null,
+      "format": "9:16",
+      "style": "apparition (moteur apparition-commun)",
+      "sources": "Sahîh al-Bukhârî 3045",
+      "script": "scripts/fr/COMP-10-khubayb.md",
+      "voix": null,
+      "images": "images/par_contenu/COMP-10-khubayb/",
+      "miniatures": null,
+      "reference_mp4": "references/videos/COMP-02-lampe-ansar.mp4",
+      "mp4_final": null,
+      "voix_elevenlabs": {
+        "flow_id": "jhESqmAGn9G9yKrXOM4S",
+        "session_id": "YvEKNqy60M9eXEsRQFau"
+      }
+    },
+    {
+      "id": "COMP-11-hudhayfa",
+      "type": "COMP",
+      "titre": "Seul vers le camp ennemi, une nuit glaciale – Hudhayfa",
+      "statut": "script écrit, voix lancée (25/12/2026) — MP3 et images attendus de Mo",
+      "date": "2026-12-25",
+      "duree_s": null,
+      "format": "9:16",
+      "style": "apparition (moteur apparition-commun)",
+      "sources": "Sahîh Muslim 1788",
+      "script": "scripts/fr/COMP-11-hudhayfa.md",
+      "voix": null,
+      "images": "images/par_contenu/COMP-11-hudhayfa/",
+      "miniatures": null,
+      "reference_mp4": "references/videos/COMP-02-lampe-ansar.mp4",
+      "mp4_final": null,
+      "voix_elevenlabs": {
+        "flow_id": "jhESqmAGn9G9yKrXOM4S",
+        "session_id": "n6PDDfZxe7gV6Ej1PcTT"
+      }
+    },
+    {
+      "id": "COMP-12-usayd",
+      "type": "COMP",
+      "titre": "Il récite le Coran la nuit… et son cheval s'affole – Usayd ibn Hudayr",
+      "statut": "script écrit, voix lancée (25/12/2026) — MP3 et images attendus de Mo",
+      "date": "2026-12-25",
+      "duree_s": null,
+      "format": "9:16",
+      "style": "apparition (moteur apparition-commun)",
+      "sources": "Sahîh al-Bukhârî 5018",
+      "script": "scripts/fr/COMP-12-usayd.md",
+      "voix": null,
+      "images": "images/par_contenu/COMP-12-usayd/",
+      "miniatures": null,
+      "reference_mp4": "references/videos/COMP-02-lampe-ansar.mp4",
+      "mp4_final": null,
+      "voix_elevenlabs": {
+        "flow_id": "jhESqmAGn9G9yKrXOM4S",
+        "session_id": "CTfQUhKCFriE0K3n02Ja"
+      }
+    },
+    {
+      "id": "COMP-13-ubayy",
+      "type": "COMP",
+      "titre": "Allah l'a cité par son nom… et il a pleuré – Ubayy ibn Ka'b",
+      "statut": "script écrit, voix lancée (25/12/2026) — MP3 et images attendus de Mo",
+      "date": "2026-12-25",
+      "duree_s": null,
+      "format": "9:16",
+      "style": "apparition (moteur apparition-commun)",
+      "sources": "Sahîh al-Bukhârî 3809",
+      "script": "scripts/fr/COMP-13-ubayy.md",
+      "voix": null,
+      "images": "images/par_contenu/COMP-13-ubayy/",
+      "miniatures": null,
+      "reference_mp4": "references/videos/COMP-02-lampe-ansar.mp4",
+      "mp4_final": null,
+      "voix_elevenlabs": {
+        "flow_id": "jhESqmAGn9G9yKrXOM4S",
+        "session_id": "AK6h6Ci5zakF7TmnGPZS"
+      }
+    },
+    {
+      "id": "COMP-14-ukkacha",
+      "type": "COMP",
+      "titre": "70 000 entreront au Paradis sans compte… il a osé demander – 'Ukkâcha",
+      "statut": "script écrit, voix lancée (25/12/2026) — MP3 et images attendus de Mo",
+      "date": "2026-12-25",
+      "duree_s": null,
+      "format": "9:16",
+      "style": "apparition (moteur apparition-commun)",
+      "sources": "Sahîh al-Bukhârî 5705",
+      "script": "scripts/fr/COMP-14-ukkacha.md",
+      "voix": null,
+      "images": "images/par_contenu/COMP-14-ukkacha/",
+      "miniatures": null,
+      "reference_mp4": "references/videos/COMP-02-lampe-ansar.mp4",
+      "mp4_final": null,
+      "voix_elevenlabs": {
+        "flow_id": "jhESqmAGn9G9yKrXOM4S",
+        "session_id": "VpX9JOcBu9NgNIACIikY"
+      }
+    },
+    {
+      "id": "COMP-15-rabia",
+      "type": "COMP",
+      "titre": "« Demande. » Il pouvait tout demander – Rabî'a ibn Ka'b",
+      "statut": "script écrit, voix lancée (25/12/2026) — MP3 et images attendus de Mo",
+      "date": "2026-12-25",
+      "duree_s": null,
+      "format": "9:16",
+      "style": "apparition (moteur apparition-commun)",
+      "sources": "Sahîh Muslim 489",
+      "script": "scripts/fr/COMP-15-rabia.md",
+      "voix": null,
+      "images": "images/par_contenu/COMP-15-rabia/",
+      "miniatures": null,
+      "reference_mp4": "references/videos/COMP-02-lampe-ansar.mp4",
+      "mp4_final": null,
+      "voix_elevenlabs": {
+        "flow_id": "jhESqmAGn9G9yKrXOM4S",
+        "session_id": "UeA6eYvWwUguXuAvWtTg"
+      }
+    },
+    {
+      "id": "COMP-16-umayr",
+      "type": "COMP",
+      "titre": "Il jette ses dattes : la vie est trop longue – 'Umayr ibn al-Humâm",
+      "statut": "script écrit, voix lancée (25/12/2026) — MP3 et images attendus de Mo",
+      "date": "2026-12-25",
+      "duree_s": null,
+      "format": "9:16",
+      "style": "apparition (moteur apparition-commun)",
+      "sources": "Sahîh Muslim 1901",
+      "script": "scripts/fr/COMP-16-umayr.md",
+      "voix": null,
+      "images": "images/par_contenu/COMP-16-umayr/",
+      "miniatures": null,
+      "reference_mp4": "references/videos/COMP-02-lampe-ansar.mp4",
+      "mp4_final": null,
+      "voix_elevenlabs": {
+        "flow_id": "jhESqmAGn9G9yKrXOM4S",
+        "session_id": "SgCm7o7CKgNuL7Tp34LF"
+      }
+    },
+    {
+      "id": "COMP-17-abu-talha",
+      "type": "COMP",
+      "titre": "Il donne le jardin qu'il aime le plus – Abû Talha",
+      "statut": "script écrit, voix lancée (25/12/2026) — MP3 et images attendus de Mo",
+      "date": "2026-12-25",
+      "duree_s": null,
+      "format": "9:16",
+      "style": "apparition (moteur apparition-commun)",
+      "sources": "Sahîh al-Bukhârî 1461 ; Coran 3:92 (trad. Hamidullah)",
+      "script": "scripts/fr/COMP-17-abu-talha.md",
+      "voix": null,
+      "images": "images/par_contenu/COMP-17-abu-talha/",
+      "miniatures": null,
+      "reference_mp4": "references/videos/COMP-02-lampe-ansar.mp4",
+      "mp4_final": null,
+      "voix_elevenlabs": {
+        "flow_id": "jhESqmAGn9G9yKrXOM4S",
+        "session_id": "xbTPNeqBPPnfCqUq5AjC"
+      }
+    },
+    {
+      "id": "COMP-18-khadija",
+      "type": "COMP",
+      "titre": "Allah lui a envoyé Son salut – Khadîja",
+      "statut": "script écrit, voix lancée (25/12/2026) — MP3 et images attendus de Mo",
+      "date": "2026-12-25",
+      "duree_s": null,
+      "format": "9:16",
+      "style": "apparition (moteur apparition-commun)",
+      "sources": "Sahîh al-Bukhârî 3820",
+      "script": "scripts/fr/COMP-18-khadija.md",
+      "voix": null,
+      "images": "images/par_contenu/COMP-18-khadija/",
+      "miniatures": null,
+      "reference_mp4": "references/videos/COMP-02-lampe-ansar.mp4",
+      "mp4_final": null,
+      "voix_elevenlabs": {
+        "flow_id": "jhESqmAGn9G9yKrXOM4S",
+        "session_id": "MN1IzQOhPxv1YorOU6pO"
+      }
+    },
+    {
+      "id": "COMP-19-asma",
+      "type": "COMP",
+      "titre": "Elle coupe sa ceinture en deux pour l'Hégire – Asmâ' bint Abî Bakr",
+      "statut": "script écrit, voix lancée (25/12/2026) — MP3 et images attendus de Mo",
+      "date": "2026-12-25",
+      "duree_s": null,
+      "format": "9:16",
+      "style": "apparition (moteur apparition-commun)",
+      "sources": "Sahîh al-Bukhârî 2979",
+      "script": "scripts/fr/COMP-19-asma.md",
+      "voix": null,
+      "images": "images/par_contenu/COMP-19-asma/",
+      "miniatures": null,
+      "reference_mp4": "references/videos/COMP-02-lampe-ansar.mp4",
+      "mp4_final": null,
+      "voix_elevenlabs": {
+        "flow_id": "jhESqmAGn9G9yKrXOM4S",
+        "session_id": "U5bKKITlYsuSj8Rzg0cY"
+      }
+    },
+    {
+      "id": "COMP-20-thabit",
+      "type": "COMP",
+      "titre": "Il s'enferme chez lui, persuadé d'être perdu – Thâbit ibn Qays",
+      "statut": "script écrit, voix lancée (25/12/2026) — MP3 et images attendus de Mo",
+      "date": "2026-12-25",
+      "duree_s": null,
+      "format": "9:16",
+      "style": "apparition (moteur apparition-commun)",
+      "sources": "Sahîh al-Bukhârî 4846",
+      "script": "scripts/fr/COMP-20-thabit.md",
+      "voix": null,
+      "images": "images/par_contenu/COMP-20-thabit/",
+      "miniatures": null,
+      "reference_mp4": "references/videos/COMP-02-lampe-ansar.mp4",
+      "mp4_final": null,
+      "voix_elevenlabs": {
+        "flow_id": "jhESqmAGn9G9yKrXOM4S",
+        "session_id": "AMuq9cRFIY98DgWl1cVR"
+      }
+    },
+    {
+      "id": "COMP-21-fatima",
+      "type": "COMP",
+      "titre": "Elle demande un serviteur… et reçoit bien mieux – Fâtima",
+      "statut": "script écrit, voix lancée (25/12/2026) — MP3 et images attendus de Mo",
+      "date": "2026-12-25",
+      "duree_s": null,
+      "format": "9:16",
+      "style": "apparition (moteur apparition-commun)",
+      "sources": "Sahîh al-Bukhârî 5361",
+      "script": "scripts/fr/COMP-21-fatima.md",
+      "voix": null,
+      "images": "images/par_contenu/COMP-21-fatima/",
+      "miniatures": null,
+      "reference_mp4": "references/videos/COMP-02-lampe-ansar.mp4",
+      "mp4_final": null,
+      "voix_elevenlabs": {
+        "flow_id": "jhESqmAGn9G9yKrXOM4S",
+        "session_id": "pr3hqVmLfHDTxBuD9xhl"
+      }
     }
   ]
 }
