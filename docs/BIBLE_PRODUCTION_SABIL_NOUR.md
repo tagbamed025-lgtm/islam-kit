@@ -139,8 +139,8 @@ Total : 2 vidéos du vendredi, 2 reels compagnons, 2 reels hadith, 2 récitation
 - **Modèle validé** : épisode 01 « Le Nuage » (Muslim 2984, 72 s, étiquette « RÉCITS · 01 »), sur le PC de Mo : `01 SABIL NOUR\Recits 3D\01 Le Nuage\` (vidéo, miniatures, textes, `Sources\Le Nuage V9 sources.zip`). Épisode 02 « Les mille dinars » (Bukhârî 2291) : script de tournage prêt dans `Recits 3D\02 Les mille dinars\`.
 - **Méthode** : Claude écrit le script sourcé et le découpage à la seconde → ChatGPT fait la scène 3D en partant des sources de l'épisode précédent → Claude finit (décors, voix, son, charte, miniature).
 - **Rythme annoncé par Mo** : format plus lent, 4 ou 5 vidéos en 2 jours.
-- **Personnages** : seulement des anonymes. Jamais le Prophète ﷺ, un prophète, un ange ni un compagnon reconnaissable (§8). Coller au hadith, rien ajouter.
-- **Doublons à éviter** : HAD-12 raconte la même histoire que l'épisode 01, HAD-11 la même que l'épisode 02.
+- **Personnages** : **visages nets pour les personnages anonymes (décision de Mo, 25/12/2026)**. Seulement des anonymes. Jamais le Prophète ﷺ, un prophète, un ange ni un compagnon reconnaissable (§8). Coller au hadith, rien ajouter.
+- **Doublons** : HAD-12 raconte la même histoire que l'épisode 01, HAD-11 la même que l'épisode 02. Décision de Mo (25/12/2026) : « Le Nuage » en 3D sort le 25/12/2026, le même jour que VID-09 ; HAD-12 reste au 31/12/2026. Pour les prochains épisodes, espacer les deux versions.
 
 ## 6. Code couleur des scripts (validé le 09/10/2026)
 Dans les scripts remis par Claude :
@@ -375,8 +375,7 @@ Deux extraits de Mus'ab en reel : faits puis mis de côté (décision du 30/09).
 - Rappel RAP-01 : avec les seuls minimums du §3, la voix ne passe que de 24,7 s à 25,6 s (+0,94 s) ; si Mo la trouve encore rapide, proposer `atempo` −4/5 % ou des minimums plus longs.
 - Format quiz YouTube : proposé (1 par cycle, à la place d'une photo, une seule bonne réponse, explication sourcée) — en attente du « go » de Mo.
 - Horaires de publication : à tester 2 semaines.
-- **Récits 3D** : visages des personnages anonymes, nets ou flous ? À décider avec Mo (« Le Nuage » a des visages nets, validé par lui). Identifiant du format à fixer (proposé : `R3D-01-nuage`).
-- **Récits 3D / hadiths en double** : quelle version publier pour Le Nuage et Les mille dinars ?
+- **Récits 3D** : identifiant du format à fixer (proposé : `R3D-01-nuage`).
 - Le reel Anas fait 56 s pour un objectif de 45 s : à trancher.
 
 ## 14. Historique
