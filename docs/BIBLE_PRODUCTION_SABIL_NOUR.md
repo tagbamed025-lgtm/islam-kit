@@ -113,9 +113,23 @@ Total : 2 vidéos du vendredi, 2 reels compagnons, 2 reels hadith, 2 récitation
 
 ### Plan Ramadan 2027 (demandé par Mo le 25/12/2026) — À NE PAS OUBLIER
 - **Dates prévues** : début lundi 8 février 2027 (à un jour près, selon le croissant) ; Aïd el-Fitr le 9 ou 10 mars. À confirmer début février.
-- **Décision de Mo** : pendant tout le Ramadan, des reels sur le Ramadan : motivation à jeûner, Coran, zikr, invocations.
-- **Où** : dans le lot 2 (prévu à partir du vendredi 01/01/2027). **Tout doit être monté et relu avant le 31 janvier.**
-- **Proposition de Claude (à valider par Mo)** : environ 26 reels, un par jour du 8 février au 9 mars, sauf les vendredis (vidéo longue maintenue). Les reels du lot 1 datés du 8 février au 4 mars sont décalés après l'Aïd, pas supprimés. Quelques reels « préparation » la semaine d'avant.
+- **Décision de Mo** : ne pas attendre le début du Ramadan. Trois temps : préparation dès mi-janvier, Ramadan, puis quelques jours après.
+- **Nombre de vidéos (calculé par Claude à la demande de Mo)** : 58, une par jour.
+
+| | Préparation (15/01–07/02) | Pendant (08/02–09/03) | Après (10–18/03) | Total |
+|---|---|---|---|---|
+| Hadith | 6 | 6 | 2 | 14 |
+| Rappel (dont zikr) | 7 | 5 | 2 | 14 |
+| Récitation | 4 | 7 | 1 | 12 |
+| Compagnon | 2 | 5 | 2 | 9 |
+| Récit 3D | 1 | 3 | 1 | 5 |
+| Vidéo du vendredi | lot 1 | 4 | lot 1 | 4 |
+
+- **Thèmes donnés par Mo** : préparation = lecture du Coran, jeûne, paroles inutiles, rattrapage des jours avant le nouveau Ramadan, tawba ; pendant = motivation à jeûner, Coran, zikr.
+- **Ne pas numéroter les vidéos « Jour 1, Jour 2… »** (conseil de Claude) : le début peut différer d'un jour selon les pays.
+- **Production** : la préparation d'abord, prête et relue avant le 12 janvier ; le reste avant le 31 janvier. Si un récit 3D n'est pas prêt, un hadith le remplace.
+- **Dossiers** : `3 mois a venir\FR\Ramadan 2027\` → `1 Preparation Ramadan`, `2 Pendant le Ramadan`, `3 Apres le Ramadan` ; un sous-dossier par vidéo.
+- **Lot 1 décalé** : il sort normalement jusqu'au 14 janvier (vendredis jusqu'au 5 février), reprend le 12 mars pour les vidéos longues et le 20 mars pour les reels, et finit le 6 mai 2027. Calendrier à jour : `docs/PLANNING_YOUTUBE.csv`.
 - **Contenu** : mêmes règles que §8. Pas de fiqh (ce qui annule le jeûne, cas particuliers) ni d'avis. Beaucoup de hadiths faibles circulent pendant le Ramadan : vérifier chaque texte et son degré sur sunnah.com avant d'écrire.
 - **Application de Mo (Kalima Adhkar, rappels de zikr)** : Mo veut la finaliser et la relancer avant le Ramadan, et en faire la publicité pendant ce mois. Forme de la publicité : à décider avec Mo ; jamais pendant une récitation du Coran.
 
@@ -363,7 +377,6 @@ Deux extraits de Mus'ab en reel : faits puis mis de côté (décision du 30/09).
 - Horaires de publication : à tester 2 semaines.
 - **Récits 3D** : visages des personnages anonymes, nets ou flous ? À décider avec Mo (« Le Nuage » a des visages nets, validé par lui). Identifiant du format à fixer (proposé : `R3D-01-nuage`).
 - **Récits 3D / hadiths en double** : quelle version publier pour Le Nuage et Les mille dinars ?
-- **Ramadan** : valider le nombre de reels et le décalage du lot 1.
 - Le reel Anas fait 56 s pour un objectif de 45 s : à trancher.
 
 ## 14. Historique
@@ -416,7 +429,7 @@ Deux extraits de Mus'ab en reel : faits puis mis de côté (décision du 30/09).
 - 25/12/2026 : **VID-15 corrigée** : le verset 4:41, muet dans la 1re version, est récité par Mishary Alafasy (`audio/recitations/VID-15-ibn-masud.mp3`) ; carte allongée de 7 s, crédit du récitateur sous l'arche, chapitre « Ce qui reste » à 02:19. Durée 165,3 s.
 - 25/12/2026 : **5 vidéos du vendredi VID-19 à VID-23 montées (FR)** avec `moteur/video-longue-commun/` : scripts validés par Mo, voix Sébastien (1 prise chacune, flow ElevenLabs « Videos du vendredi VID-19 a VID-23 »), 71 images ChatGPT fournies par Mo. Même rangement que VID-09 à VID-18. VID-23 (Hâtib) est le sujet le plus délicat : à faire relire en premier. Relecture par une personne de confiance avant publication ; rien n'est publié.
 - 25/12/2026 : moteur vidéo longue : carte Coran avec texte réduit pour les longs versets, durée d'attente réglable (`gap` dans `QURAN`), et `decoupe_objet.py` pour détourer l'image objet (fond crème, trous intérieurs). Ne pas mettre un chapitre sur la ligne du titre (les deux cartes se superposent).
-- 25/12/2026 : **décision de Mo — une publication par jour, tous les jours**, avec les 75 vidéos (60 reels + 15 vidéos du vendredi). Remplace le cycle de 14 jours pour ce lot. Le vendredi reste réservé à la vidéo longue (9h) ; reels 18h30, récitations 20h (Dakar) ; jamais deux fois le même format de suite. Calendrier : `catalogue/calendrier_2026-12-25.csv` (**départ vendredi 25/12/2026, décision de Mo**, 70 jours sans interruption jusqu'au 04/03/2027, puis 5 vidéos du vendredi jusqu'au 02/04).
+- 25/12/2026 : **décision de Mo — une publication par jour, tous les jours**, avec les 75 vidéos (60 reels + 15 vidéos du vendredi). Remplace le cycle de 14 jours pour ce lot. Le vendredi reste réservé à la vidéo longue (9h) ; reels 18h30, récitations 20h (Dakar) ; jamais deux fois le même format de suite. Calendrier : `docs/PLANNING_YOUTUBE.csv` (d'abord `catalogue/calendrier_2026-12-25.csv`, remplacé) (**départ vendredi 25/12/2026, décision de Mo**, dates modifiées le même jour pour le Ramadan, voir §5).
 - 25/12/2026 : **méthode des récitations mise à jour à la demande de Mo** (§8) : Claude récupère l'audio, découpe, monte et range tout seul ; Mo n'envoie plus d'audio.
 - 25/12/2026 : **heure de publication unique : 18h (Dakar) tous les jours, tous formats**, vendredi compris (choix confié à Claude par Mo ; YouTube n'a pas encore assez de données d'audience). Remplace les heures de §5 pour ce lot. À revoir quand « Quand vos spectateurs sont-ils sur YouTube ? » affichera des données. France : +1 h en hiver, +2 h en été.
 - 25/12/2026 : **mise en ligne YouTube** : Claude peut piloter YouTube Studio dans le Chrome de Mo (titres, descriptions, dates), mais ne peut pas envoyer les MP4 (limite d'envoi 3,8 Mo) : Mo les sélectionne lui-même. Toujours vérifier que la chaîne active est **Sabil Nour** : le même Chrome contient aussi PMI Sénégal et Ohlefoot ENG.

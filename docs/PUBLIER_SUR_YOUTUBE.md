@@ -34,7 +34,7 @@ Ne pas modifier, renommer, déplacer ni supprimer ces fichiers.
 3. Continuer ensuite dans l'ordre du planning, par petits lots.
 4. Après chaque vidéo : vérifier dans YouTube Studio le titre, la date et l'heure, puis écrire dans le CSV `PROGRAMMÉE` et le lien. Ainsi, une session coupée reprend au bon endroit.
 5. Si YouTube affiche une limite d'envoi quotidienne, s'arrêter, dire où on en est et reprendre le lendemain.
-6. **Ne pas programmer les lignes `EN ATTENTE (Ramadan)`** : ces dates sont gardées pour les reels du Ramadan, et ces vidéos recevront une nouvelle date plus tard. Les vidéos du vendredi, elles, restent à leur date.
+6. **Les dates ont changé le 25/12/2026** : à partir du 15 janvier, 50 vidéos ont été déplacées pour laisser la place au Ramadan. `PLANNING_YOUTUBE.csv` fait foi. Si une vidéo est déjà programmée sur YouTube, comparer sa date avec le CSV et la corriger si elle est différente. Ne rien mettre sur les dates absentes du CSV : elles sont gardées pour les vidéos du Ramadan.
 7. Si une date est déjà passée, demander à Mo au lieu de choisir.
 
 ## À signaler à Mo, sans décider à sa place
