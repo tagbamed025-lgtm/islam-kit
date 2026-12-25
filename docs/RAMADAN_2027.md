@@ -31,3 +31,11 @@ Ramadan prévu le lundi 8 février 2027 (à un jour près), Aïd le 9 ou 10 mars
 
 ## Sujets retenus
 (à remplir par chaque discussion après validation de Mo)
+
+### Vidéos du vendredi (validé par Mo le 25/12/2026 : les 6 sujets proposés)
+- VID-24-talha (12/02) : rêve de Talha, les deux amis, un Ramadan de plus — Ibn Mâjah 3925
+- VID-25-zayd-coran (19/02) : Zayd ibn Thâbit rassemble le Coran — Bukhârî 4986, Coran 9:128
+- VID-26-abu-said (26/02) : la nuit de pluie, Laylat al-Qadr — Bukhârî 2018, Coran 97:3
+- VID-27-fatima (05/03) : le secret de Fâtima — Bukhârî 6285-6286 et 4998
+- VID-28-qays (en plus, date à fixer) : Qays ibn Sirma et 'Adî ibn Hâtim — Bukhârî 1915, 1916, Coran 2:187
+- VID-29-umm-hani (en plus, date à fixer) : Umm Hâni' à la conquête de La Mecque — Bukhârî 357, 4276
