@@ -210,21 +210,21 @@ Script sourcé → texte voix off → (Claude) voix ElevenLabs v3 → calcul des
 | COMP-04-julaybib | Personne ne voulait de lui… le Prophète ﷺ l'a porté dans ses bras – Julaybîb | monté (11/10, apparition, 84,8 s) — relecture (Muslim 2472) |
 | COMP-05-abu-ayyub | Sa chamelle s'est arrêtée devant cette maison… par hasard – Abû Ayyûb al-Ansârî | monté (11/10, apparition, 70,6 s) — relecture (Sîra) |
 | COMP-06-zayd | Son père est venu le libérer… il a choisi de rester esclave – Zayd ibn Hârithah | monté (11/10, apparition, 80,2 s) — relecture (Sîra d'Ibn Hishâm) |
-| COMP-07-sad-muadh | À sa mort, le Trône d'Allah a tremblé – Sa'd ibn Mu'âdh | monté (25/12, 35.7 s) — à valider (Sahîh al-Bukhârî 3803 et 463) |
-| COMP-08-abderrahman | On lui offre la moitié d'une fortune… il refuse – 'Abd ar-Rahmân ibn 'Awf | monté (25/12, 45.0 s) — à valider (Sahîh al-Bukhârî 3780) |
-| COMP-09-talha | Il a protégé le Prophète ﷺ avec sa propre main – Talha | monté (25/12, 38.2 s) — à valider (Sahîh al-Bukhârî 4063 et 3724) |
-| COMP-10-khubayb | Avant d'être exécuté, il demande deux rak'as – Khubayb ibn 'Adî | monté (25/12, 40.6 s) — à valider (Sahîh al-Bukhârî 3045) |
-| COMP-11-hudhayfa | Seul vers le camp ennemi, une nuit glaciale – Hudhayfa | monté (25/12, 39.0 s) — à valider (Sahîh Muslim 1788) |
-| COMP-12-usayd | Il récite le Coran la nuit… et son cheval s'affole – Usayd ibn Hudayr | monté (25/12, 39.8 s) — à valider (Sahîh al-Bukhârî 5018) |
-| COMP-13-ubayy | Allah l'a cité par son nom… et il a pleuré – Ubayy ibn Ka'b | monté (25/12, 36.3 s) — à valider (Sahîh al-Bukhârî 3809) |
-| COMP-14-ukkacha | 70 000 entreront au Paradis sans compte… il a osé demander – 'Ukkâcha | monté (25/12, 42.3 s) — à valider (Sahîh al-Bukhârî 5705) |
-| COMP-15-rabia | « Demande. » Il pouvait tout demander – Rabî'a ibn Ka'b | monté (25/12, 40.5 s) — à valider (Sahîh Muslim 489) |
-| COMP-16-umayr | Il jette ses dattes : la vie est trop longue – 'Umayr ibn al-Humâm | monté (25/12, 43.2 s) — à valider (Sahîh Muslim 1901) |
-| COMP-17-abu-talha | Il donne le jardin qu'il aime le plus – Abû Talha | monté (25/12, 36.3 s) — à valider (Sahîh al-Bukhârî 1461 ; Coran 3:92 (trad. Hamidullah)) |
-| COMP-18-khadija | Allah lui a envoyé Son salut – Khadîja | monté (25/12, 38.4 s) — à valider (Sahîh al-Bukhârî 3820) |
-| COMP-19-asma | Elle coupe sa ceinture en deux pour l'Hégire – Asmâ' bint Abî Bakr | monté (25/12, 40.8 s) — à valider (Sahîh al-Bukhârî 2979) |
-| COMP-20-thabit | Il s'enferme chez lui, persuadé d'être perdu – Thâbit ibn Qays | monté (25/12, 35.7 s) — à valider (Sahîh al-Bukhârî 4846) |
-| COMP-21-fatima | Elle demande un serviteur… et reçoit bien mieux – Fâtima | monté (25/12, 42.3 s) — à valider (Sahîh al-Bukhârî 5361) |
+| COMP-07-sad-muadh | À sa mort, le Trône d'Allah a tremblé – Sa'd ibn Mu'âdh | monté (25/12, 35.7 s) — validé par Mo le 25/12 (Sahîh al-Bukhârî 3803 et 463) |
+| COMP-08-abderrahman | On lui offre la moitié d'une fortune… il refuse – 'Abd ar-Rahmân ibn 'Awf | monté (25/12, 45.0 s) — validé par Mo le 25/12 (Sahîh al-Bukhârî 3780) |
+| COMP-09-talha | Il a protégé le Prophète ﷺ avec sa propre main – Talha | monté (25/12, 38.2 s) — validé par Mo le 25/12 (Sahîh al-Bukhârî 4063 et 3724) |
+| COMP-10-khubayb | Avant d'être exécuté, il demande deux rak'as – Khubayb ibn 'Adî | monté (25/12, 40.6 s) — validé par Mo le 25/12 (Sahîh al-Bukhârî 3045) |
+| COMP-11-hudhayfa | Seul vers le camp ennemi, une nuit glaciale – Hudhayfa | monté (25/12, 39.0 s) — validé par Mo le 25/12 (Sahîh Muslim 1788) |
+| COMP-12-usayd | Il récite le Coran la nuit… et son cheval s'affole – Usayd ibn Hudayr | monté (25/12, 39.8 s) — validé par Mo le 25/12 (Sahîh al-Bukhârî 5018) |
+| COMP-13-ubayy | Allah l'a cité par son nom… et il a pleuré – Ubayy ibn Ka'b | monté (25/12, 36.3 s) — validé par Mo le 25/12 (Sahîh al-Bukhârî 3809) |
+| COMP-14-ukkacha | 70 000 entreront au Paradis sans compte… il a osé demander – 'Ukkâcha | monté (25/12, 42.3 s) — validé par Mo le 25/12 (Sahîh al-Bukhârî 5705) |
+| COMP-15-rabia | « Demande. » Il pouvait tout demander – Rabî'a ibn Ka'b | monté (25/12, 40.5 s) — validé par Mo le 25/12 (Sahîh Muslim 489) |
+| COMP-16-umayr | Il jette ses dattes : la vie est trop longue – 'Umayr ibn al-Humâm | monté (25/12, 43.2 s) — validé par Mo le 25/12 (Sahîh Muslim 1901) |
+| COMP-17-abu-talha | Il donne le jardin qu'il aime le plus – Abû Talha | monté (25/12, 36.3 s) — validé par Mo le 25/12 (Sahîh al-Bukhârî 1461 ; Coran 3:92 (trad. Hamidullah)) |
+| COMP-18-khadija | Allah lui a envoyé Son salut – Khadîja | monté (25/12, 38.4 s) — validé par Mo le 25/12 (Sahîh al-Bukhârî 3820) |
+| COMP-19-asma | Elle coupe sa ceinture en deux pour l'Hégire – Asmâ' bint Abî Bakr | monté (25/12, 40.8 s) — validé par Mo le 25/12 (Sahîh al-Bukhârî 2979) |
+| COMP-20-thabit | Il s'enferme chez lui, persuadé d'être perdu – Thâbit ibn Qays | monté (25/12, 35.7 s) — validé par Mo le 25/12 (Sahîh al-Bukhârî 4846) |
+| COMP-21-fatima | Elle demande un serviteur… et reçoit bien mieux – Fâtima | monté (25/12, 42.3 s) — validé par Mo le 25/12 (Sahîh al-Bukhârî 5361) |
 | REC-01-hadid-57-20 | La vie d'ici-bas n'est qu'un jeu… \| Sourate Al-Hadîd 57:20 | livré |
 | REC-02-kahf-18-46 | Tes biens, tes enfants… et ce qui dure vraiment \| Sourate Al-Kahf 18:46 | livré |
 | PHO-S1 (×5) | Photos semaine 1 + invocation 2721 + richesse 6446 + verset 33:23 | livrées |
@@ -257,21 +257,21 @@ Script sourcé → texte voix off → (Claude) voix ElevenLabs v3 → calcul des
 | REC-09-ikhlas-112 | Une sourate qui vaut le tiers du Coran \| Sourate Al-Ikhlas | audio déposé (Alafasy), script à valider |
 | REC-10-yunus-10-62 | Les alliés d'Allah n'ont ni crainte ni chagrin \| Sourate Yunus 10:62 | audio déposé (Wadee' Al-Yamani), script à valider |
 | REC-11-takathur-102 | Tout ce que tu as reçu… on t'en demandera \| Sourate At-Takâthur | livré (11/10, sourate entière, Wadee' Al-Yamani, 43,2 s) |
-| REC-12-fatiha-1 | La sourate que tu lis dans chaque prière… la comprends-tu ? \| Sourate Al-Fâtiha 1:1-7 | monté (25/12, Abou Bakr Ash-Shâtirî, 58.6 s) — à valider |
-| REC-13-duha-93-1-5 | Ton Seigneur ne t'a pas abandonné \| Sourate Ad-Duhâ 93:1-5 | monté (25/12, Wadee' Al-Yamani, 24.9 s) — à valider |
-| REC-14-kursi-2-255 | Âyat al-Kursî… le verset du Trône \| Sourate Al-Baqarah 2:255 | monté (25/12, Mishary Alafasy, 57.4 s) — à valider |
-| REC-15-falaq-113 | Cherche protection auprès du Seigneur de l'aube \| Sourate Al-Falaq 113 | monté (25/12, Abou Bakr Ash-Shâtirî, 25.4 s) — à valider |
-| REC-16-nas-114 | Contre les mauvaises pensées… récite ceci \| Sourate An-Nâs 114 | monté (25/12, Wadee' Al-Yamani, 40.0 s) — à valider |
-| REC-17-fajr-89-27-30 | « Ô toi, âme apaisée »… retourne vers ton Seigneur \| Sourate Al-Fajr 89:27-30 | monté (25/12, Mishary Alafasy, 28.8 s) — à valider |
-| REC-18-zalzala-99-6-8 | Le poids d'un atome… et tu le verras \| Sourate Az-Zalzala 99:6-8 | monté (25/12, Wadee' Al-Yamani, 30.6 s) — à valider |
-| REC-19-ibrahim-14-7 | « Si vous êtes reconnaissants »… la promesse d'Allah \| Sourate Ibrâhîm 14:7 | monté (25/12, Mishary Alafasy, 21.0 s) — à valider |
-| REC-20-qaf-50-16 | Plus près de toi que ta veine jugulaire \| Sourate Qâf 50:16 | monté (25/12, Abou Bakr Ash-Shâtirî, 18.4 s) — à valider |
-| REC-21-imran-3-185 | Toute âme goûtera la mort… qui aura vraiment réussi ? \| Sourate Âl 'Imrân 3:185 | monté (25/12, Mishary Alafasy, 41.9 s) — à valider |
-| REC-22-fussilat-41-30 | « N'ayez pas peur et ne soyez pas affligés » \| Sourate Fussilat 41:30 | monté (25/12, Abou Bakr Ash-Shâtirî, 34.5 s) — à valider |
-| REC-23-hujurat-49-13 | Qui est le plus noble d'entre vous ? \| Sourate Al-Hujurât 49:13 | monté (25/12, Mishary Alafasy, 41.2 s) — à valider |
-| REC-24-infitar-82-6-8 | Ô homme… qu'est-ce qui t'a trompé ? \| Sourate Al-Infitâr 82:6-8 | monté (25/12, Wadee' Al-Yamani, 29.7 s) — à valider |
-| REC-25-hachr-59-22 | C'est Lui Allah… nulle divinité autre que Lui \| Sourate Al-Hachr 59:22 | monté (25/12, Abou Bakr Ash-Shâtirî, 18.0 s) — à valider |
-| REC-26-tawba-9-51 | Rien ne nous atteindra… en dehors de ce qu'Allah a prescrit \| Sourate At-Tawba 9:51 | monté (25/12, Mishary Alafasy, 24.5 s) — à valider |
+| REC-12-fatiha-1 | La sourate que tu lis dans chaque prière… la comprends-tu ? \| Sourate Al-Fâtiha 1:1-7 | monté (25/12, Abou Bakr Ash-Shâtirî, 58.6 s) — validé par Mo le 25/12 |
+| REC-13-duha-93-1-5 | Ton Seigneur ne t'a pas abandonné \| Sourate Ad-Duhâ 93:1-5 | monté (25/12, Wadee' Al-Yamani, 24.9 s) — validé par Mo le 25/12 |
+| REC-14-kursi-2-255 | Âyat al-Kursî… le verset du Trône \| Sourate Al-Baqarah 2:255 | monté (25/12, Mishary Alafasy, 57.4 s) — validé par Mo le 25/12 |
+| REC-15-falaq-113 | Cherche protection auprès du Seigneur de l'aube \| Sourate Al-Falaq 113 | monté (25/12, Abou Bakr Ash-Shâtirî, 25.4 s) — validé par Mo le 25/12 |
+| REC-16-nas-114 | Contre les mauvaises pensées… récite ceci \| Sourate An-Nâs 114 | monté (25/12, Wadee' Al-Yamani, 40.0 s) — validé par Mo le 25/12 |
+| REC-17-fajr-89-27-30 | « Ô toi, âme apaisée »… retourne vers ton Seigneur \| Sourate Al-Fajr 89:27-30 | monté (25/12, Mishary Alafasy, 28.8 s) — validé par Mo le 25/12 |
+| REC-18-zalzala-99-6-8 | Le poids d'un atome… et tu le verras \| Sourate Az-Zalzala 99:6-8 | monté (25/12, Wadee' Al-Yamani, 30.6 s) — validé par Mo le 25/12 |
+| REC-19-ibrahim-14-7 | « Si vous êtes reconnaissants »… la promesse d'Allah \| Sourate Ibrâhîm 14:7 | monté (25/12, Mishary Alafasy, 21.0 s) — validé par Mo le 25/12 |
+| REC-20-qaf-50-16 | Plus près de toi que ta veine jugulaire \| Sourate Qâf 50:16 | monté (25/12, Abou Bakr Ash-Shâtirî, 18.4 s) — validé par Mo le 25/12 |
+| REC-21-imran-3-185 | Toute âme goûtera la mort… qui aura vraiment réussi ? \| Sourate Âl 'Imrân 3:185 | monté (25/12, Mishary Alafasy, 41.9 s) — validé par Mo le 25/12 |
+| REC-22-fussilat-41-30 | « N'ayez pas peur et ne soyez pas affligés » \| Sourate Fussilat 41:30 | monté (25/12, Abou Bakr Ash-Shâtirî, 34.5 s) — validé par Mo le 25/12 |
+| REC-23-hujurat-49-13 | Qui est le plus noble d'entre vous ? \| Sourate Al-Hujurât 49:13 | monté (25/12, Mishary Alafasy, 41.2 s) — validé par Mo le 25/12 |
+| REC-24-infitar-82-6-8 | Ô homme… qu'est-ce qui t'a trompé ? \| Sourate Al-Infitâr 82:6-8 | monté (25/12, Wadee' Al-Yamani, 29.7 s) — validé par Mo le 25/12 |
+| REC-25-hachr-59-22 | C'est Lui Allah… nulle divinité autre que Lui \| Sourate Al-Hachr 59:22 | monté (25/12, Abou Bakr Ash-Shâtirî, 18.0 s) — validé par Mo le 25/12 |
+| REC-26-tawba-9-51 | Rien ne nous atteindra… en dehors de ce qu'Allah a prescrit \| Sourate At-Tawba 9:51 | monté (25/12, Mishary Alafasy, 24.5 s) — validé par Mo le 25/12 |
 | PHO-lot-02-oct-dec (PHO-02 à PHO-19, ×18) | Lot de photos, 2/semaine du 13/10 au 10/12/2026 (hadiths + versets + 1 invocation) | livré (18 images rendues), relecture sources à faire |
 | VID-04-jafar | Il a fait pleurer un roi… avec un seul discours \| Ja'far ibn Abi Talib | **monté (FR), 4 min 58, livré le 10/10** — relecture avant publication ; voix EN prête |
 | VID-05-umar | Le Prophète a prié pour que cet homme devienne musulman… et Allah a répondu \| Umar ibn al-Khattab | **monté (FR), 2 min 40, livré le 10/10** — relecture avant publication ; voix EN prête |
