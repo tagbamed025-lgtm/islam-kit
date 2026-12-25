@@ -152,6 +152,27 @@ Une discussion = une tâche. Le modèle est choisi au début et ne change plus. 
 - Découpage selon les pauses réelles du récitateur ; ne pas couper un verset en plein milieu.
 - Structure : (1) la vidéo s'ouvre directement sur la récitation ; (2) carte de la sourate ~2,5 s, silencieuse ; (3) écran « Abonne-toi — UN VERSET, UNE LUMIÈRE », silencieux.
 
+**Méthode actuelle (validée par Mo le 25/12/2026) : Claude fait la récitation de A à Z.** Avant, Mo téléchargeait ou enregistrait l'audio, le découpait et l'envoyait. Ce n'est plus nécessaire : **ne pas demander d'audio à Mo**.
+
+*Ce que Mo fait* : il valide la liste (sourate, versets, récitateur), puis les vidéos finales. Rien d'autre.
+
+*Ce que Claude fait* :
+1. **Proposer la liste** : versets, récitateur, titre, accroche de miniature. Regarder d'abord `audio/recitations/` et le catalogue pour ne pas refaire un verset.
+2. **Alterner les trois récitateurs de Mo**, jamais deux fois le même de suite : Mishary Alafasy (le plus souvent), Abou Bakr Ash-Shâtirî, Wadee' Al-Yamani. Pas d'autre récitateur sans l'accord de Mo.
+3. **Télécharger l'audio** (SSS = sourate, VVV = verset, sur 3 chiffres) :
+   - Alafasy, par verset : `https://everyayah.com/data/Alafasy_128kbps/SSSVVV.mp3`
+   - Ash-Shâtirî, par verset : `https://everyayah.com/data/Abu_Bakr_Ash-Shaatree_128kbps/SSSVVV.mp3`
+   - Al-Yamani, sourate entière seulement : `https://cdn.mp3quran.net/audio/wadee-yamani/r1/SSS.mp3`, puis couper les versets voulus dans un silence.
+   - Si un site est refusé (403) : Mo doit l'autoriser dans les paramètres de Claude sur le web (Capabilities / « Sites web autorisés »). Domaines nécessaires : `everyayah.com` et `cdn.mp3quran.net`. Ne pas essayer d'autres sites.
+4. **Copier les textes** : arabe Uthmani et traduction Hamidullah (n° 31) via quran.com, sans rien modifier.
+5. **Découper** : repérer les silences et transcrire l'arabe pour savoir quel mot tombe où ; vérifier que l'audio est complet et correspond au verset. Dire à Mo ce qui n'a pas pu être vérifié.
+6. **Monter** avec `moteur/recitation-commun/` (lire son README ; un seul fichier de configuration pour tout un lot). Son : volume réglé à −14 LUFS, rien d'autre.
+7. **Contrôler** : images clés, miniature, durée, volume, aucune coupure de mot.
+8. **Livrer** : vidéos dans le chat, puis sur l'ordinateur de Mo, un sous-dossier par ID dans `3 mois a venir\FR\Recitations_Coran\` (MP4 nommé avec le titre, `Miniature_<ID>.png`, `Titre et description.txt`).
+9. **Ranger** : audio dans `audio/recitations/<ID>.mp3`, script, miniatures, catalogue, bible, puis GitHub.
+
+La même méthode sert à **insérer un verset récité dans une vidéo du vendredi** (exemple : 4:41 dans VID-15) : aucun autre son pendant le verset, nom du récitateur affiché. Premier lot fait ainsi : REC-12 à REC-26. La durée suit la récitation (18 à 59 s dans ce lot) : ne pas couper un verset pour tenir dans 40 s.
+
 ## 9. Stockage et nommage
 
 ### Principe
@@ -167,7 +188,7 @@ islam-kit/
   scripts/en/  <ID>.md   version anglaise (plus tard)
   voix/fr/     <ID>.mp3  voix off ElevenLabs
   voix/en/     <ID>.mp3
-  audio/recitations/  <ID>.mp3  audio du récitateur (récitations du Coran — déposé par Mo, pas ElevenLabs)
+  audio/recitations/  <ID>.mp3  audio du récitateur (récitations du Coran — téléchargé par Claude depuis le 25/12/2026, voir §8 ; jamais ElevenLabs)
   images/par_contenu/<ID>/   <ID>_S<scène>_<sujet>_<n°>.png   (+ cut_*.png détourées)
   images/banque/<thème>/     images réutilisables (maison, désert, nuit, pain, lampe…)
   moteur/      modèles HTML, scripts de montage, rendu, mixage
@@ -369,10 +390,11 @@ Deux extraits de Mus'ab en reel : faits puis mis de côté (décision du 30/09).
 - 25/12/2026 : **COMP-07 à COMP-21 montés** en apparition (35 à 45 s, 43 images ChatGPT détourées + objets de la banque). Moteur `apparition-commun` amélioré : `align.py` cale chaque phrase sur les vrais silences de la voix (comparé aux temps ElevenLabs : écart < 0,1 s) ; fondus de 12 ms aux raccords, jamais de pause insérée dans la parole ; option `coran=True` sur une scène = aucun son sous le verset ; `LEAD`, `RETAIN_HOLD`, `SUB_CARD` réglables dans `cfg.py` ; miniatures ajustées à la largeur ; interlignes élargis pour les accents. Whisper en deux morceaux < 30 s (`asr3.mjs`).
 - 25/12/2026 : **10 vidéos du vendredi VID-09 à VID-18 montées (FR)** avec `moteur/video-longue-commun/` : scripts relus sur sunnah.com, voix Sébastien (1 prise chacune), 151 images ChatGPT fournies par Mo (15 scènes environ + 1 objet détouré par vidéo). Titre, sources, miniatures et moteur : voir `catalogue/catalogue.json` et `scripts/fr/<ID>.md`. Dossier de Mo : `01 SABIL NOUR\3 mois a venir\FR\Histoire_long_video_vendredi\<ID>\` (MP4 + miniature 1280×720 + `Titre et description.txt`). Relecture par une personne de confiance avant publication ; rien n'est publié.
 - 25/12/2026 : moteur vidéo longue amélioré : reconnaissance des mots segment par segment (`asr_seg.mjs`) puis calage de chaque ponctuation sur un vrai silence ; plans écrits en une ligne (`PLAN` + `FOC` dans `cfg.py`) ; carte Coran arabe + Hamidullah sans aucun son (`QURAN`) ; source du hadith affichée pendant le récit (`SRC`) ; jamais deux sous-titres à la fois ; coupe franche entre deux plans de la même image ; rendu par tronçons de 15 s avec reprise (`rend.py`). Aucun personnage à l'écran quand le Prophète ﷺ parle ou agit.
-- 25/12/2026 : à savoir : VID-10 dure 5 min 54 (gardée entière, au-delà des 4–5 min habituelles) ; VID-15 affiche le verset 4:41 en silence, faute de MP3 de la récitation (à remplacer si Mo le dépose dans `audio/recitations/`).
+- 25/12/2026 : à savoir : VID-10 dure 5 min 54 (gardée entière, au-delà des 4–5 min habituelles) ; VID-15 affiche le verset 4:41 en silence, faute de MP3 de la récitation (corrigé le même jour, voir plus bas).
 - 25/12/2026 : **15 récitations REC-12 à REC-26 validées par Mo**, avec alternance des récitateurs (jamais deux fois le même de suite, Alafasy le plus présent) : 12 Al-Fâtiha 1:1-7 (Ash-Shâtirî) · 13 Ad-Duhâ 93:1-5 (Al-Yamani) · 14 Al-Baqarah 2:255 (Alafasy) · 15 Al-Falaq 113 (Ash-Shâtirî) · 16 An-Nâs 114 (Al-Yamani) · 17 Al-Fajr 89:27-30 (Alafasy) · 18 Az-Zalzala 99:6-8 (Al-Yamani) · 19 Ibrâhîm 14:7 (Alafasy) · 20 Qâf 50:16 (Ash-Shâtirî) · 21 Âl 'Imrân 3:185 (Alafasy) · 22 Fussilat 41:30 (Ash-Shâtirî) · 23 Al-Hujurât 49:13 (Alafasy) · 24 Al-Infitâr 82:6-8 (Al-Yamani) · 25 Al-Hachr 59:22 (Ash-Shâtirî) · 26 At-Tawba 9:51 (Alafasy). Sources audio : everyayah.com (dossiers `Alafasy_128kbps`, `Abu_Bakr_Ash-Shaatree_128kbps`, fichiers SSSVVV.mp3) et `https://cdn.mp3quran.net/audio/wadee-yamani/r1/` (sourates entières). Domaines à autoriser par Mo dans Réglages > Capacités. À récupérer aussi : 4:41 pour VID-15.
 - 25/12/2026 : **REC-12 à REC-26 montés** avec le moteur unique `moteur/recitation-commun/` (remplace les copies par sourate). Audios : everyayah.com (Alafasy, Ash-Shâtirî) et cdn.mp3quran.net (Al-Yamani), domaines autorisés par Mo.
 - 25/12/2026 : **VID-15 corrigée** : le verset 4:41, muet dans la 1re version, est récité par Mishary Alafasy (`audio/recitations/VID-15-ibn-masud.mp3`) ; carte allongée de 7 s, crédit du récitateur sous l'arche, chapitre « Ce qui reste » à 02:19. Durée 165,3 s.
 - 25/12/2026 : **5 vidéos du vendredi VID-19 à VID-23 montées (FR)** avec `moteur/video-longue-commun/` : scripts validés par Mo, voix Sébastien (1 prise chacune, flow ElevenLabs « Videos du vendredi VID-19 a VID-23 »), 71 images ChatGPT fournies par Mo. Même rangement que VID-09 à VID-18. VID-23 (Hâtib) est le sujet le plus délicat : à faire relire en premier. Relecture par une personne de confiance avant publication ; rien n'est publié.
 - 25/12/2026 : moteur vidéo longue : carte Coran avec texte réduit pour les longs versets, durée d'attente réglable (`gap` dans `QURAN`), et `decoupe_objet.py` pour détourer l'image objet (fond crème, trous intérieurs). Ne pas mettre un chapitre sur la ligne du titre (les deux cartes se superposent).
 - 25/12/2026 : **décision de Mo — une publication par jour, tous les jours**, avec les 75 vidéos (60 reels + 15 vidéos du vendredi). Remplace le cycle de 14 jours pour ce lot. Le vendredi reste réservé à la vidéo longue (9h) ; reels 18h30, récitations 20h (Dakar) ; jamais deux fois le même format de suite. Calendrier : `catalogue/calendrier_2026-12-28.csv` (départ proposé lundi 28/12/2026, 70 jours sans interruption jusqu'au 07/03/2027, puis 5 vidéos du vendredi jusqu'au 09/04). Date de départ à confirmer par Mo.
+- 25/12/2026 : **méthode des récitations mise à jour à la demande de Mo** (§8) : Claude récupère l'audio, découpe, monte et range tout seul ; Mo n'envoie plus d'audio.

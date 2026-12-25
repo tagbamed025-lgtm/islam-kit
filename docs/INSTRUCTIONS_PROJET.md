@@ -47,3 +47,5 @@ Si le message ne contient pas de code, demande lequel.
 
 ## 8. Calendrier (bible §5)
 Cycle de 14 jours, vidéo du vendredi fixe ; 2 reels compagnons, 2 reels hadith, 2 récitations, 4 photos, 1 rappel, 1 jour de repos. Heures de publication (Dakar) : photos 7h30, reels 18h30, récitation samedi 20h, vidéo du vendredi 9h.
+
+Récitations (mise à jour du 25/12/2026) : Claude télécharge lui-même l'audio du récitateur, découpe, monte et range (méthode complète : bible §8). Ne pas demander d'audio à Mo.

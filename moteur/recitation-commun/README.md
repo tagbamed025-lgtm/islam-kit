@@ -6,5 +6,5 @@ Ouverture directe sur la récitation, carte sourate 2,5 s puis « Abonne-toi »,
 3. `python3 render.py <dossier> snap 1 5 10` : images de contrôle ; `thumb` : miniatures.
 4. `bash final.sh <dossier>` : rendu, −14 LUFS (volume seul), MP4 et miniatures dans `out/`.
 
-Audios : `https://everyayah.com/data/Alafasy_128kbps/SSSVVV.mp3`, `Abu_Bakr_Ash-Shaatree_128kbps` ; Al-Yamani par sourate entière sur `cdn.mp3quran.net`.
+Audios : adresses exactes et méthode complète dans la bible, §8 « Récitations du Coran ».
 Contrôler chaque coupe à l'oreille ou par transcription avant le rendu.
