@@ -32,6 +32,22 @@ Ramadan prévu le lundi 8 février 2027 (à un jour près), Aïd le 9 ou 10 mars
 ## Sujets retenus
 (à remplir par chaque discussion après validation de Mo)
 
+### Hadiths (HAD-26 à HAD-39)
+- HAD-26-chaban · 17/01/2027 · Le mois que les gens négligent… le Prophète ﷺ y jeûnait le plus · Sunan an-Nasâ'î 2357, Usâma ibn Zayd, hasan (Darussalam) (validé par Mo le 25/12/2026)
+- HAD-27-coran-intercesseur · 21/01/2027 · Le Jour dernier, le Coran viendra plaider pour toi · Sahîh Muslim 804a, Abû Umâma al-Bâhilî (validé par Mo le 25/12/2026)
+- HAD-28-faux-langage · 25/01/2027 · Allah n'a pas besoin que tu laisses ta nourriture si… · Sahîh al-Bukhârî 1903, Abû Hurayra (validé par Mo le 25/12/2026)
+- HAD-29-aicha-chaban · 28/01/2027 · Elle rattrapait ses jours juste avant le Ramadan – 'Â'icha · Sahîh al-Bukhârî 1950, 'Â'icha (validé par Mo le 25/12/2026)
+- HAD-30-main-tendue · 01/02/2027 · Allah tend Sa main chaque nuit… pour celui qui a fauté le jour · Sahîh Muslim 2759a, Abû Mûsâ al-Ash'arî (validé par Mo le 25/12/2026)
+- HAD-31-portes-ouvertes · 06/02/2027 · Quand le Ramadan arrive, trois choses changent · Sahîh al-Bukhârî 1899, Abû Hurayra (validé par Mo le 25/12/2026)
+- HAD-32-foi-esperance · 09/02/2027 · Jeûne ce mois ainsi… et ton passé est pardonné · Sahîh al-Bukhârî 38, Abû Hurayra (validé par Mo le 25/12/2026)
+- HAD-33-rayyan · 15/02/2027 · Une porte du Paradis réservée à ceux qui jeûnent · Sahîh al-Bukhârî 1896, Sahl ibn Sa'd (validé par Mo le 25/12/2026)
+- HAD-34-jibril-ramadan · 20/02/2027 · Chaque nuit de Ramadan, Jibrîl venait le voir · Sahîh al-Bukhârî 6, Ibn 'Abbâs (validé par Mo le 25/12/2026)
+- HAD-35-tresor · 25/02/2027 · Une phrase qui est un trésor du Paradis · Sahîh al-Bukhârî 6384, Abû Mûsâ al-Ash'arî (validé par Mo le 25/12/2026)
+- HAD-36-laylat-al-qadr · 02/03/2027 · Elle a demandé quoi dire cette nuit-là… voici la réponse · Jâmi' at-Tirmidhî 3513, 'Â'icha, sahîh (Darussalam) (validé par Mo le 25/12/2026)
+- HAD-37-dernier-tiers · 08/03/2027 · Chaque nuit, à cette heure… « Qui M'invoque ? » · Sahîh al-Bukhârî 1145, Abû Hurayra (validé par Mo le 25/12/2026)
+- HAD-38-ne-sois-pas · 10/03/2027 · « Ne sois pas comme un tel… » : la mise en garde après le Ramadan · Sahîh al-Bukhârî 1152, 'Abdullâh ibn 'Amr ibn al-'Âs (validé par Mo le 25/12/2026)
+- HAD-39-six-jours · 16/03/2027 · Six jours après le Ramadan… comme une année entière · Sahîh Muslim 1164, Abû Ayyûb al-Ansârî (validé par Mo le 25/12/2026)
+
 ### Vidéos du vendredi (validé par Mo le 25/12/2026 : les 6 sujets proposés)
 - VID-24-talha (12/02) : rêve de Talha, les deux amis, un Ramadan de plus — Ibn Mâjah 3925
 - VID-25-zayd-coran (19/02) : Zayd ibn Thâbit rassemble le Coran — Bukhârî 4986, Coran 9:128
