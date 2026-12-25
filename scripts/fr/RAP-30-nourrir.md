@@ -11,4 +11,5 @@ Tu peux gagner aujourd'hui la récompense d'un autre jeûneur… sans rien lui e
 Comme RAP-06 à RAP-20 : crème + objet détouré pour l'accroche et la morale ; émeraude + arche dorée pour la citation ; fin : source + Abonne-toi.
 
 ## Images
-Aucune image nouvelle. Objets de la banque : pain-dattes, tasse-the.
+Objets de la banque : pain-dattes, tasse-the.
+- `RAP-30-nourrir_S04_assiette_01` (demandée le 25/12/2026 pour varier) : a generous plate of steaming rice with vegetables and chicken in an emerald ceramic dish with a gold rim, a wooden spoon beside it. Minimalist cutout object photography, single object centered, fully visible with margin on all sides, on a plain seamless light-grey background for easy background removal, soft warm natural lighting, no people, no faces, no text, no letters, no logo, emerald-green and antique-gold palette, realistic photographic style, high detail, vertical 9:16.

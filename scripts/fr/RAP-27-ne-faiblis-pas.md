@@ -11,4 +11,5 @@ Le Ramadan arrive. Tu as peur de ne pas tenir ? Le Prophète ﷺ a dit : « Atta
 Comme RAP-06 à RAP-20 : crème + objet détouré pour l'accroche et la morale ; émeraude + arche dorée pour la citation ; fin : source + Abonne-toi.
 
 ## Images
-Aucune image nouvelle. Objets de la banque : tapis-aube, mains-ciel.
+Objets de la banque : tapis-aube, mains-ciel.
+- `RAP-27-ne-faiblis-pas_S03_escalier_01` (demandée le 25/12/2026 pour varier) : a short flight of old stone stairs going up, warm golden light glowing on the top step, small touches of green moss. Minimalist cutout object photography, single object centered, fully visible with margin on all sides, on a plain seamless light-grey background for easy background removal, soft warm natural lighting, no people, no faces, no text, no letters, no logo, emerald-green and antique-gold palette, realistic photographic style, high detail, vertical 9:16.

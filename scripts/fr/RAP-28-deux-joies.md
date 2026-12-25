@@ -11,4 +11,5 @@ Cette joie, au moment de rompre le jeûne… tu la connais ? Le Prophète ﷺ a 
 Comme RAP-06 à RAP-20 : crème + objet détouré pour l'accroche et la morale ; émeraude + arche dorée pour la citation ; fin : source + Abonne-toi.
 
 ## Images
-Aucune image nouvelle. Objets de la banque : pain-dattes, porte-lumiere.
+Objets de la banque : pain-dattes, porte-lumiere.
+- `RAP-28-deux-joies_S01_dattes-eau_01` (demandée le 25/12/2026 pour varier) : a small emerald-and-gold ceramic plate with three dates next to a clear glass full of water, on a small round wooden tray. Minimalist cutout object photography, single object centered, fully visible with margin on all sides, on a plain seamless light-grey background for easy background removal, soft warm natural lighting, no people, no faces, no text, no letters, no logo, emerald-green and antique-gold palette, realistic photographic style, high detail, vertical 9:16.

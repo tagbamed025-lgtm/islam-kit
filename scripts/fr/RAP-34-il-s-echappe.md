@@ -11,4 +11,6 @@ Tu as lu le Coran pendant le Ramadan. Et depuis combien de jours l'as-tu fermé 
 Comme RAP-06 à RAP-20 : crème + objet détouré pour l'accroche et la morale ; émeraude + arche dorée pour la citation ; fin : source + Abonne-toi.
 
 ## Images
-Aucune image nouvelle. Objets de la banque : livre-lumiere, oiseau-vol.
+Objets de la banque : livre-lumiere, oiseau-vol.
+- `RAP-34-il-s-echappe_S02_livre-ferme_01` (demandée le 25/12/2026 pour varier) : a closed thick antique book with a plain dark green leather cover and gold geometric border, no writing at all, covered with a visible layer of dust, lying on a small carved wooden stand. Minimalist cutout object photography, single object centered, fully visible with margin on all sides, on a plain seamless light-grey background for easy background removal, soft warm natural lighting, no people, no faces, no text, no letters, no logo, emerald-green and antique-gold palette, realistic photographic style, high detail, vertical 9:16.
+- `RAP-34-il-s-echappe_S04_corde_01` (demandée le 25/12/2026 pour varier) : a thick old camel rope tether with its knot coming undone, loose end trailing, natural fibre, a small brass ring attached. Minimalist cutout object photography, single object centered, fully visible with margin on all sides, on a plain seamless light-grey background for easy background removal, soft warm natural lighting, no people, no faces, no text, no letters, no logo, emerald-green and antique-gold palette, realistic photographic style, high detail, vertical 9:16.

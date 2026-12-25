@@ -11,4 +11,5 @@ Un message envoyé trop vite. Une moquerie. Un mot oublié aussitôt. Le Prophè
 Comme RAP-06 à RAP-20 : crème + objet détouré pour l'accroche et la morale ; émeraude + arche dorée pour la citation ; fin : source + Abonne-toi.
 
 ## Images
-Aucune image nouvelle. Objets de la banque : telephone, balance.
+Objets de la banque : telephone, balance.
+- `RAP-25-un-mot_S01_smartphone_01` (demandée le 25/12/2026 pour varier) : a modern smartphone standing upright, dark blank screen with one single empty glowing emerald message bubble, thin gold edges. Minimalist cutout object photography, single object centered, fully visible with margin on all sides, on a plain seamless light-grey background for easy background removal, soft warm natural lighting, no people, no faces, no text, no letters, no logo, emerald-green and antique-gold palette, realistic photographic style, high detail, vertical 9:16.

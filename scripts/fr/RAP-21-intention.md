@@ -11,4 +11,5 @@ Dans quelques semaines, tu vas jeûner. Mais pour qui ? Le Prophète ﷺ a dit :
 Comme RAP-06 à RAP-20 : crème + objet détouré pour l'accroche et la morale ; émeraude + arche dorée pour la citation ; fin : source + Abonne-toi.
 
 ## Images
-Aucune image nouvelle. Objets de la banque : lanterne, coeur-lumiere.
+Objets de la banque : lanterne, coeur-lumiere.
+- `RAP-21-intention_S01_fenetre-lune_01` (demandée le 25/12/2026 pour varier) : a small carved wooden arched window frame with emerald and gold details, a thin crescent moon and a few stars visible in the night sky through it. Minimalist cutout object photography, single object centered, fully visible with margin on all sides, on a plain seamless light-grey background for easy background removal, soft warm natural lighting, no people, no faces, no text, no letters, no logo, emerald-green and antique-gold palette, realistic photographic style, high detail, vertical 9:16.

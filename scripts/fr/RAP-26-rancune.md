@@ -11,4 +11,5 @@ Il y a quelqu'un à qui tu ne parles plus ? Le Prophète ﷺ a dit que les porte
 Comme RAP-06 à RAP-20 : crème + objet détouré pour l'accroche et la morale ; émeraude + arche dorée pour la citation ; fin : source + Abonne-toi.
 
 ## Images
-Aucune image nouvelle. Objets de la banque : cle-cassee, porte-lumiere.
+Objets de la banque : cle-cassee, porte-lumiere.
+- `RAP-26-rancune_S01_deux-chaises_01` (demandée le 25/12/2026 pour varier) : two simple empty wooden chairs placed back to back, turned away from each other, emerald cushions with fine gold trim. Minimalist cutout object photography, single object centered, fully visible with margin on all sides, on a plain seamless light-grey background for easy background removal, soft warm natural lighting, no people, no faces, no text, no letters, no logo, emerald-green and antique-gold palette, realistic photographic style, high detail, vertical 9:16.
