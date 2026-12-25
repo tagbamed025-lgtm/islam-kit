@@ -67,3 +67,10 @@ Ramadan prévu le lundi 8 février 2027 (à un jour près), Aïd le 9 ou 10 mars
 - COMP-29-abu-bakr-tout (13/03/2027) — Il voulait le dépasser… l'autre a tout donné – Abû Bakr — Sunan Abî Dâwud 1678 ('Umar ibn al-Khattâb), hasan (al-Albânî)
 - COMP-30-abu-hurayra (18/03/2027) — Trois choses qu'il n'a jamais laissées – Abû Hurayra — Sahîh al-Bukhârî 1981 (Abû Hurayra)
 - ⚠️ COMP-24 et COMP-25 racontent les mêmes histoires que VID-28-qays (Bukhârî 1915, 1916) : à trancher par Mo.
+
+### Rappels (RAP-21 à RAP-34) — PROPOSÉS le 25/12/2026, à valider par Mo
+- 16/01 intention (Bukhârî 1) · 20/01 une lettre du Coran (Tirmidhî 2910) · 23/01 lire avec difficulté (Muslim 798a) · 26/01 le meilleur des pécheurs (Ibn Mâjah 4251) · 31/01 un mot dit sans réfléchir (Bukhârî 6478) · 03/02 rancune (Muslim 2565a) · 07/02 ne faiblis pas (Muslim 2664)
+- 10/02 deux joies (Bukhârî 1904) · 16/02 « je jeûne » (Bukhârî 1904) · 22/02 nourrir un jeûneur (Tirmidhî 807) · 28/02 dix dernières nuits (Bukhârî 2024) · 06/03 zikr, vivant et mort (Bukhârî 6407)
+- 11/03 reste droit (Muslim 38) · 17/03 le Coran s'échappe (Bukhârî 5033)
+- Écarté : Tirmidhî 2317 (« laisser ce qui ne le regarde pas ») : da'îf selon Darussalam.
+- ⚠️ Doublons entre discussions, à trancher par Mo : HAD-29 et COMP-23 (Bukhârî 1950) ; HAD-36 et COMP-28 (Tirmidhî 3513) ; COMP-24, COMP-25 et VID-28 (Bukhârî 1915, 1916).
