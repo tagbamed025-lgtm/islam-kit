@@ -2218,8 +2218,9 @@
       "publication": "01/03/2027",
       "sources": "Sahîh al-Bukhârî 1121-1122 ('Abdullâh ibn 'Umar)",
       "script": "scripts/fr/COMP-27-ibn-umar-reve.md",
-      "statut": "voix FR générée (25/12/2026, 1 prise, flow ElevenLabs ygPfgDL5KFvRZe4oU8BJ) ; MP3 et images à déposer",
-      "lot": "Ramadan 2027"
+      "statut": "voix FR déposée ; images en attente",
+      "lot": "Ramadan 2027",
+      "voix": "voix/fr/COMP-27-ibn-umar-reve.mp3"
     },
     {
       "id": "COMP-29-abu-bakr-tout",
