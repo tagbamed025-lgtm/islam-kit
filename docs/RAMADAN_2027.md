@@ -9,7 +9,7 @@ Ramadan prévu le lundi 8 février 2027 (à un jour près), Aïd le 9 ou 10 mars
 | Vidéos du vendredi (4) | VID-24 à VID-27 | — | 4 : 12/02 19/02 26/02 05/03 | — |
 | Rappels (14) | RAP-21 à RAP-34 | 7 : 16/01 20/01 23/01 26/01 31/01 03/02 07/02 | 5 : 10/02 16/02 22/02 28/02 06/03 | 2 : 11/03 17/03 |
 | Récitations (14) | REC-27 à REC-40 | **montées le 25/12/2026** : 4 avant | 9 pendant | 1 après |
-| Récits 3D (5) | à fixer | 1 : 27/01 | 3 : 13/02 21/02 04/03 | 1 : 15/03 |
+| Récits 3D (4) | à fixer | 1 : 27/01 | 2 : 13/02 04/03 | 1 : 15/03 |
 
 ## Thèmes demandés par Mo
 - **Avant** : lecture du Coran, jeûne, paroles inutiles, rattrapage des jours avant le nouveau Ramadan, tawba.
@@ -54,7 +54,7 @@ Ramadan prévu le lundi 8 février 2027 (à un jour près), Aïd le 9 ou 10 mars
 - VID-26-abu-said (26/02) : la nuit de pluie, Laylat al-Qadr — Bukhârî 2018, Coran 97:3
 - VID-27-fatima (05/03) : le secret de Fâtima — Bukhârî 6285-6286 et 4998
 - VID-28 : **abandonné** (décision de Mo, 25/12/2026) : histoires gardées en reels, COMP-24 et COMP-25. Identifiant non utilisé.
-- VID-29-umm-hani (en plus, date à fixer) : Umm Hâni' à la conquête de La Mecque — Bukhârî 357, 4276
+- VID-29-umm-hani (21/02, à la place d'un récit 3D) : Umm Hâni' à la conquête de La Mecque — Bukhârî 357, 4276
 
 ### Compagnons (validés par Mo le 25/12/2026)
 - COMP-22-abu-darda (19/01/2027) — Il jeûnait chaque jour… son frère l'a arrêté – Abû ad-Dardâ' — Sahîh al-Bukhârî 1968 (Abû Juhayfa)
